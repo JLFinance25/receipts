@@ -1,0 +1,2973 @@
+[
+ {
+  "model": "gemma4:e4b",
+  "sample": "biology-photosynthesis",
+  "repeat": 0,
+  "seconds": 5.3,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "Where do the light-dependent reactions of photosynthesis take place?",
+    "options": [
+     "The outer layer of the leaf cells",
+     "The stroma, the fluid around the thylakoids",
+     "The thylakoid membranes",
+     "The chloroplasts, mostly in the cells of the leaf"
+    ],
+    "answer_index": 2,
+    "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+    "explanation": "The notes specify that the light-dependent reactions occur within the thylakoid membranes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      497,
+      561
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the role of chlorophyll in relation to the color of leaves?",
+    "options": [
+     "It is the enzyme that captures carbon dioxide during the Calvin cycle.",
+     "It converts light energy into chemical energy stored in glucose.",
+     "It reflects green light, which is why leaves look green.",
+     "It absorbs mostly red and blue light and reflects green light."
+    ],
+    "answer_index": 2,
+    "source_quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+    "explanation": "The notes state that chlorophyll reflects green light, causing leaves to appear green.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      365,
+      459
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the primary function of the Calvin cycle?",
+    "options": [
+     "To use light to make ATP and NADPH for the next stage.",
+     "To allow carbon dioxide in and oxygen out through the stomata.",
+     "To split water molecules, releasing oxygen as a by-product.",
+     "To fix carbon dioxide from the air into sugar using ATP and NADPH."
+    ],
+    "answer_index": 3,
+    "source_quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+    "explanation": "The notes describe the Calvin cycle's function as fixing carbon dioxide into sugar.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      864,
+      946
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.875
+    }
+   },
+   {
+    "question": "Which of the following is listed as a main limiting factor for photosynthesis?",
+    "options": [
+     "The opening and closing of guard cells",
+     "The presence of ATP and NADPH",
+     "The concentration of carbon dioxide",
+     "The amount of oxygen released by the thylakoids"
+    ],
+    "answer_index": 2,
+    "source_quote": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+    "explanation": "The notes explicitly list carbon dioxide concentration as one of the three main limiting factors.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1064,
+      1162
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the relationship between photosynthesis and cellular respiration?",
+    "options": [
+     "Both processes occur only in the chloroplasts, utilizing light energy.",
+     "Photosynthesis provides the enzyme rubisco, which respiration then uses to fix carbon dioxide.",
+     "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+     "Photosynthesis uses glucose and oxygen, while respiration produces carbon dioxide and water."
+    ],
+    "answer_index": 2,
+    "source_quote": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+    "explanation": "The notes detail that the outputs of respiration are the inputs for photosynthesis.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1558,
+      1692
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "biology-photosynthesis",
+  "repeat": 1,
+  "seconds": 4.8,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "Where does the light-dependent reactions take place during photosynthesis?",
+    "options": [
+     "The pores on the underside of leaves",
+     "The stroma, the fluid around the thylakoids",
+     "The thylakoid membranes",
+     "The chloroplasts, mostly in the cells of the leaf"
+    ],
+    "answer_index": 2,
+    "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+    "explanation": "The notes specify that the light-dependent reactions occur in the thylakoid membranes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      497,
+      561
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the primary function of chlorophyll within the chloroplasts?",
+    "options": [
+     "To open and close the stomata to regulate gas exchange",
+     "To release oxygen as a by-product during the light-dependent reactions",
+     "To fix carbon dioxide from the air into sugar",
+     "To absorb mostly red and blue light and reflect green light"
+    ],
+    "answer_index": 3,
+    "source_quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+    "explanation": "Chlorophyll absorbs specific light colors and reflects green light.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      365,
+      459
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.714
+    }
+   },
+   {
+    "question": "What is the role of ATP and NADPH in the process of photosynthesis?",
+    "options": [
+     "They are used by rubisco to capture carbon dioxide",
+     "They are the final products, along with glucose, in the overall equation",
+     "They are released as a by-product when water molecules are split",
+     "They carry energy to the next stage after the light-dependent reactions"
+    ],
+    "answer_index": 3,
+    "source_quote": "These reactions also make ATP and NADPH, which carry energy to the next stage.",
+    "explanation": "ATP and NADPH are created in the first stage and carry energy to the second stage.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      642,
+      720
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.625
+    }
+   },
+   {
+    "question": "What is the enzyme responsible for capturing carbon dioxide during the Calvin cycle?",
+    "options": [
+     "Chlorophyll",
+     "Guard cells",
+     "Rubisco",
+     "ATP"
+    ],
+    "answer_index": 2,
+    "source_quote": "The enzyme that captures carbon dioxide is called rubisco.",
+    "explanation": "The notes explicitly name rubisco as the enzyme that captures carbon dioxide.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      947,
+      1005
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How does closing the stomata affect the rate of photosynthesis on hot, dry days?",
+    "options": [
+     "It causes the thylakoid membranes to break down, stopping the reactions.",
+     "It slows photosynthesis because less carbon dioxide can enter.",
+     "It speeds up the process because less carbon dioxide is required.",
+     "It increases the rate because it conserves water while allowing more light in."
+    ],
+    "answer_index": 1,
+    "source_quote": "On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.",
+    "explanation": "Closing the stomata restricts carbon dioxide entry, thereby slowing photosynthesis.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1388,
+      1504
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "history-us-constitution",
+  "repeat": 0,
+  "seconds": 5.2,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What was a key limitation of the Articles of Confederation regarding commerce?",
+    "options": [
+     "Congress could not regulate trade between states.",
+     "Congress could not establish a national court system.",
+     "Congress could not collect taxes from the states.",
+     "All 13 states had to agree to any change."
+    ],
+    "answer_index": 0,
+    "source_quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+    "explanation": "The notes explicitly state that under the Articles, Congress could not regulate trade between states.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      369
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Who is credited with drafting the Virginia Plan and maintaining detailed notes during the Constitutional Convention?",
+    "options": [
+     "Daniel Shays, who led the rebellion.",
+     "James Madison, who is called the \"Father of the Constitution\".",
+     "Alexander Hamilton, who supported ratification.",
+     "George Washington, who led the convention."
+    ],
+    "answer_index": 1,
+    "source_quote": "George Washington was chosen to lead the convention, and James Madison is called the \"Father of the Constitution\" because he drafted the Virginia Plan and kept detailed notes.",
+    "explanation": "The notes state that James Madison is called the \"Father of the Constitution\" because he drafted the Virginia Plan and kept detailed notes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      797,
+      972
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What did the New Jersey Plan advocate for regarding state representation?",
+    "options": [
+     "Representation determined by the number of enslaved people.",
+     "Equal representation for every state.",
+     "A two-house Congress with proportional representation.",
+     "Representation based on population, favoring large states."
+    ],
+    "answer_index": 1,
+    "source_quote": "The New Jersey Plan wanted equal representation for every state, which favored small states.",
+    "explanation": "The notes specify that the New Jersey Plan wanted equal representation for every state.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1075,
+      1167
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How did the Great Compromise resolve the issue of representation in Congress?",
+    "options": [
+     "It established representation based solely on population.",
+     "It required all states to agree to the structure of the new government.",
+     "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+     "It allowed Southern states to count three out of every five enslaved people."
+    ],
+    "answer_index": 2,
+    "source_quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The notes describe the Great Compromise as creating a two-house Congress with specific representation rules for each house.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1168,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the primary concern of the Anti-Federalists regarding the new government?",
+    "options": [
+     "That Congress could not regulate trade between states.",
+     "That the President would become too powerful.",
+     "That the Articles of Confederation were too weak to function.",
+     "That the government would take away individual rights."
+    ],
+    "answer_index": 3,
+    "source_quote": "Anti-Federalists feared the new government would take away individual rights.",
+    "explanation": "The notes clearly state that Anti-Federalists feared the new government would take away individual rights.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1925,
+      2002
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "history-us-constitution",
+  "repeat": 1,
+  "seconds": 5.7,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What was a key limitation of the Articles of Confederation regarding financial matters?",
+    "options": [
+     "Under the Articles, Congress could not collect taxes.",
+     "Congress could not regulate trade between states.",
+     "The national government could not raise an army to stop uprisings.",
+     "Changing the Articles required only a majority of states to agree."
+    ],
+    "answer_index": 0,
+    "source_quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+    "explanation": "The notes explicitly state that Congress under the Articles could not collect taxes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      369
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the primary outcome of the Great Compromise?",
+    "options": [
+     "It allowed the president to veto laws without any possibility of override.",
+     "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+     "It mandated that all states receive equal representation in the legislature.",
+     "It established representation in Congress based solely on population."
+    ],
+    "answer_index": 1,
+    "source_quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The Great Compromise established a bicameral Congress with differing representation rules for each house.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1168,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Why did many leaders believe the Articles of Confederation needed replacement after Shays' Rebellion?",
+    "options": [
+     "Because the Virginia Plan was rejected by the small states.",
+     "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+     "Because the uprising was led by wealthy merchants in western Massachusetts.",
+     "Because the delegates decided to write a new constitution instead of fixing the Articles."
+    ],
+    "answer_index": 1,
+    "source_quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+    "explanation": "The inability of the national government to raise an army to quell the rebellion highlighted the Articles' weaknesses.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      537,
+      658
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What did the Federalists promise to do to gain the support of the Anti-Federalists?",
+    "options": [
+     "To ensure the Senate had equal representation for every state.",
+     "To allow Congress to collect taxes without state approval.",
+     "To add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+     "To limit the power of the president through checks and balances."
+    ],
+    "answer_index": 2,
+    "source_quote": "To win their support, Federalists promised to add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+    "explanation": "The promise of a Bill of Rights was the incentive used by Federalists to secure ratification.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2003,
+      2122
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How did the Three-Fifths Compromise affect the political standing of certain states?",
+    "options": [
+     "It led to the immediate creation of a two-house Congress.",
+     "It increased the political power of Southern states.",
+     "It allowed Congress to regulate trade between states freely.",
+     "It ensured that all states received equal representation in Congress."
+    ],
+    "answer_index": 1,
+    "source_quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the political power of Southern states.",
+    "explanation": "The notes state that the Three-Fifths Compromise resulted in an increase in the political power of Southern states.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1354,
+      1547
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-chem-bonding",
+  "repeat": 0,
+  "seconds": 5.3,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 17%)",
+   "correct answer not supported by the quoted passage (match 0%)"
+  ],
+  "questions": [
+   {
+    "question": "How are ionic bonds formed?",
+    "options": [
+     "Metal atoms in a sea of electrons",
+     "Two nonmetals sharing electrons",
+     "Two nonmetals sharing electrons unequally",
+     "Metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction"
+    ],
+    "answer_index": 3,
+    "source_quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+    "explanation": "The notes state that an ionic bond involves a metal giving electrons to a nonmetal.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      29,
+      158
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What characteristic describes metallic bonds?",
+    "options": [
+     "High melting points and brittleness",
+     "Electrons are shared unequally between two nonmetals",
+     "Metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+     "Electrons are transferred to form cations and anions"
+    ],
+    "answer_index": 1,
+    "source_quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+    "explanation": "Metallic bonds feature metal atoms within a freely moving sea of electrons.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 17%)"
+     ],
+     "span": [
+      934,
+      1054
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.167
+    }
+   },
+   {
+    "question": "What determines the shape of a molecule according to VSEPR theory?",
+    "options": [
+     "The number of lone pairs present on the central atom",
+     "The electronegativity difference between the bonded atoms",
+     "Electron pairs around central atom push apart as far as possible, this sets molecule shape",
+     "Whether the molecule is able to conduct electricity when dissolved"
+    ],
+    "answer_index": 1,
+    "source_quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+    "explanation": "VSEPR theory dictates that electron pairs around a central atom repel each other to maximize distance.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      1055,
+      1161
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What is the relationship between bond strength and bond length for covalent bonds?",
+    "options": [
+     "Single bonds are always shorter than triple bonds",
+     "The length is determined by the electronegativity difference",
+     "Double bonds are shorter and weaker than single bonds",
+     "Triple bonds are shortest + strongest, single bonds are longest + weakest"
+    ],
+    "answer_index": 3,
+    "source_quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+    "explanation": "The notes specify that triple bonds are the shortest and strongest, while single bonds are the longest and weakest.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      478,
+      553
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What causes water ($\text{H}_2\text{O}$) to be bent instead of having a different shape?",
+    "options": [
+     "The oxygen atom has a high electronegativity compared to hydrogen",
+     "The $\text{H}_2\text{O}$ molecule is nonpolar overall",
+     "The molecule has a large electronegativity difference",
+     "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5"
+    ],
+    "answer_index": 3,
+    "source_quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+    "explanation": "The notes explain that the presence of lone pairs causes the angle in water to be less than 109.5 degrees.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1286,
+      1372
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-chem-bonding",
+  "repeat": 1,
+  "seconds": 5.3,
+  "generated": 5,
+  "passed": 4,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 0%)"
+  ],
+  "questions": [
+   {
+    "question": "What characterizes a covalent bond?",
+    "options": [
+     "metal atoms are held together in a sea of electrons",
+     "metal gives e- to nonmetal resulting in ions",
+     "the bond is formed by electrostatic attraction between ions",
+     "2 nonmetals SHARE electrons"
+    ],
+    "answer_index": 3,
+    "source_quote": "covalent bond = 2 nonmetals SHARE electrons.",
+    "explanation": "The definition provided states that a covalent bond involves two nonmetals sharing electrons.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      367,
+      413
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which statement accurately describes the electrical conductivity of ionic compounds?",
+    "options": [
+     "they conduct electricity only when dissolved in water, regardless of state",
+     "they do not conduct electricity in any state because they are brittle",
+     "they conduct electricity when solid because ions are free to move",
+     "they conduct electricity when melted or dissolved in water but NOT as solids"
+    ],
+    "answer_index": 3,
+    "source_quote": "ionic compounds: high melting pts, brittle, conduct electricity when melted or dissolved in water but NOT as solids (ions cant move in solid)",
+    "explanation": "The notes specify that ionic compounds conduct electricity when melted or dissolved but not when solid.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      223,
+      366
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What determines the shape of a molecule according to VSEPR theory?",
+    "options": [
+     "the number of lone pairs pushing harder than bonding pairs",
+     "the electronegativity difference between the atoms involved",
+     "electron pairs around central atom push apart as far as possible",
+     "the strength of the bond, with triple bonds being the strongest"
+    ],
+    "answer_index": 1,
+    "source_quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+    "explanation": "VSEPR theory dictates that electron pairs around a central atom spread out as much as possible to determine the shape.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      1055,
+      1161
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What is the relationship between bond type and electronegativity difference?",
+    "options": [
+     "if EN difference is big (>1.7 roughly) bond is ionic",
+     "if EN difference is less than 1.7 bond is polar covalent",
+     "if EN difference is less than 0.4 bond is polar covalent",
+     "if EN difference is between about 0.4 and 1.7 bond is nonpolar covalent"
+    ],
+    "answer_index": 0,
+    "source_quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+    "explanation": "The notes state that an electronegativity difference greater than 1.7 roughly indicates an ionic bond.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      669,
+      798
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the nature of a metallic bond?",
+    "options": [
+     "it involves the sharing of electrons between two nonmetals",
+     "it results in a molecule that is nonpolar overall",
+     "it is characterized by a sea of electrons that move freely among metal atoms",
+     "it is formed by the electrostatic attraction between a cation and an anion"
+    ],
+    "answer_index": 2,
+    "source_quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+    "explanation": "The notes define a metallic bond as metal atoms existing in a freely moving 'sea of electrons'.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      934,
+      1054
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.75
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "psychology-memory",
+  "repeat": 0,
+  "seconds": 5.1,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the Atkinson-Shiffrin model, what is the characteristic duration of information held in sensory memory?",
+    "options": [
+     "for years",
+     "a nearly unlimited amount of information",
+     "for less than a few seconds",
+     "about 15 to 30 seconds unless it is rehearsed"
+    ],
+    "answer_index": 2,
+    "source_quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+    "explanation": "The notes state that sensory memory holds information for less than a few seconds.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      320
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What does chunking allow people to do regarding short-term memory?",
+    "options": [
+     "group items into meaningful units, lets people hold more information in short-term memory",
+     "improve the speed of retrieval from long-term memory",
+     "reduce the amount of information held by separating digits",
+     "increase the amount of information held by making it more active"
+    ],
+    "answer_index": 0,
+    "source_quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+    "explanation": "Chunking allows people to hold more information in short-term memory by grouping items.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      592,
+      707
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.917
+    }
+   },
+   {
+    "question": "How does the spacing effect relate to studying?",
+    "options": [
+     "studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session",
+     "old information makes it harder to learn new information",
+     "cramming the same amount of study into one session leads to better retention",
+     "practicing retrieval improves memory more than simply rereading notes"
+    ],
+    "answer_index": 0,
+    "source_quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+    "explanation": "The notes define the spacing effect as leading to better long-term retention when studying is spread out.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1451,
+      1615
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the primary function of the phonological loop and the visuospatial sketchpad within working memory?",
+    "options": [
+     "to cause forgetting when new information interferes with old information",
+     "to keep information over time after it has been encoded",
+     "to hold facts and events that you can consciously recall",
+     "to describe short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images"
+    ],
+    "answer_index": 3,
+    "source_quote": "It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.",
+    "explanation": "The notes state that working memory describes short-term memory as an active workspace containing these specific parts.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      860,
+      1018
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.929
+    }
+   },
+   {
+    "question": "When does retroactive interference occur?",
+    "options": [
+     "when new information makes it harder to remember old information",
+     "when old information makes it harder to learn new information",
+     "when information is getting in through encoding",
+     "when information is kept over time in storage"
+    ],
+    "answer_index": 0,
+    "source_quote": "Retroactive interference happens when new information makes it harder to remember old information.",
+    "explanation": "The notes define retroactive interference as when new information hinders the recall of old information.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1881,
+      1979
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "psychology-memory",
+  "repeat": 1,
+  "seconds": 5.3,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the Atkinson-Shiffrin model, what is the characteristic duration of information held in sensory memory?",
+    "options": [
+     "for years",
+     "a nearly unlimited amount of information",
+     "for less than a few seconds",
+     "about 15 to 30 seconds unless it is rehearsed"
+    ],
+    "answer_index": 2,
+    "source_quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+    "explanation": "The notes state that sensory memory holds information for less than a few seconds.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      320
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the function of chunking in relation to short-term memory, as discovered by George Miller?",
+    "options": [
+     "It is a component of working memory that handles images and spatial information.",
+     "It is the mechanism by which long-term memory stores facts and events.",
+     "It describes the process of getting information back out when needed.",
+     "It allows people to hold more information in short-term memory by grouping items into meaningful units."
+    ],
+    "answer_index": 3,
+    "source_quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+    "explanation": "Chunking enables people to retain more data within short-term memory by grouping items.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      592,
+      707
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.917
+    }
+   },
+   {
+    "question": "Which type of long-term memory involves skills and habits that are performed without conscious effort?",
+    "options": [
+     "Sensory memory",
+     "Short-term memory",
+     "Explicit (declarative) memory",
+     "Implicit (non-declarative) memory"
+    ],
+    "answer_index": 3,
+    "source_quote": "Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+    "explanation": "The notes define implicit memory as containing skills and habits performed without conscious effort.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1150,
+      1269
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How does the testing effect improve memory, according to the provided notes?",
+    "options": [
+     "It occurs when new information makes it harder to remember old information.",
+     "It means that studying spread out over several sessions leads to better long-term retention than cramming.",
+     "It shows that most forgetting happens quickly, soon after learning, and then levels off.",
+     "It improves memory more than simply rereading notes by practicing retrieval, such as taking practice quizzes."
+    ],
+    "answer_index": 3,
+    "source_quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+    "explanation": "The notes explicitly state that practicing retrieval improves memory more than just rereading.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1616,
+      1750
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the difference between proactive and retroactive interference?",
+    "options": [
+     "Proactive interference is related to the spacing effect, and retroactive interference is related to the testing effect.",
+     "Proactive interference happens when old information makes it harder to learn new information, while retroactive interference happens when new information makes it harder to remember old information.",
+     "Proactive interference occurs when information is stored in sensory memory, and retroactive interference occurs in short-term memory.",
+     "Proactive interference is a feature of working memory, and retroactive interference is a feature of long-term memory."
+    ],
+    "answer_index": 1,
+    "source_quote": "Proactive interference happens when old information makes it harder to learn new information. Retroactive interference happens when new information makes it harder to remember old information.",
+    "explanation": "The notes clearly define both types of interference based on which information is causing the difficulty.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1787,
+      1979
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.917
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "biology-photosynthesis",
+  "repeat": 0,
+  "seconds": 54.9,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "Which of the following best describes the overall equation for photosynthesis?",
+    "options": [
+     "Carbon dioxide + water -> glucose + oxygen",
+     "Carbon dioxide + water + light energy -> glucose + oxygen",
+     "Oxygen + glucose -> carbon dioxide + water + light energy",
+     "Glucose + oxygen -> carbon dioxide + water + light energy"
+    ],
+    "answer_index": 1,
+    "source_quote": "The overall equation is: carbon dioxide + water + light energy -> glucose + oxygen.",
+    "explanation": "The overall equation for photosynthesis includes all the reactants and products involved in the process.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      226,
+      309
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which of the following is true about chlorophyll?",
+    "options": [
+     "It absorbs mostly red and green light and reflects blue light.",
+     "It absorbs mostly red and blue light and reflects green light.",
+     "It absorbs mostly green light and reflects red and blue light.",
+     "It absorbs mostly green and blue light and reflects red light."
+    ],
+    "answer_index": 1,
+    "source_quote": "Chlorophyll is the green pigment inside chloroplasts. It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+    "explanation": "Chlorophyll's ability to absorb specific wavelengths of light is directly related to its role in photosynthesis.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      311,
+      459
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which of the following is a product of the light-dependent reactions?",
+    "options": [
+     "Carbon dioxide",
+     "Rubisco",
+     "Oxygen",
+     "Glucose"
+    ],
+    "answer_index": 2,
+    "source_quote": "The light-dependent reactions happen in the thylakoid membranes. They use light to split water molecules, which releases oxygen as a by-product. These reactions also make ATP and NADPH, which carry energy to the next stage.",
+    "explanation": "The light-dependent reactions produce oxygen as a by-product and also generate ATP and NADPH.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      497,
+      720
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which of the following is a limiting factor for the rate of photosynthesis?",
+    "options": [
+     "Stomata size",
+     "Light intensity",
+     "Rubisco concentration",
+     "Leaf color"
+    ],
+    "answer_index": 1,
+    "source_quote": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature. If temperature gets too high, enzymes like rubisco start to denature and the rate drops.",
+    "explanation": "Light intensity is a key factor that can limit the rate of photosynthesis.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1064,
+      1251
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which of the following is a function of stomata?",
+    "options": [
+     "They absorb light energy for photosynthesis.",
+     "They produce oxygen during the day.",
+     "They store glucose in the leaves.",
+     "They let carbon dioxide in and oxygen out."
+    ],
+    "answer_index": 3,
+    "source_quote": "Stomata are small pores on the underside of leaves. They let carbon dioxide in and oxygen out.",
+    "explanation": "Stomata are responsible for gas exchange during photosynthesis.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1253,
+      1347
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "biology-photosynthesis",
+  "repeat": 1,
+  "seconds": 39.4,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "Which of the following best describes the overall equation for photosynthesis?",
+    "options": [
+     "Carbon dioxide + glucose -> water + oxygen + light energy",
+     "Carbon dioxide + water + light energy -> glucose + oxygen",
+     "Oxygen + glucose -> carbon dioxide + water + light energy",
+     "Glucose + oxygen -> carbon dioxide + water + light energy"
+    ],
+    "answer_index": 1,
+    "source_quote": "The overall equation is: carbon dioxide + water + light energy -> glucose + oxygen.",
+    "explanation": "The overall equation for photosynthesis is given directly in the notes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      226,
+      309
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the role of chlorophyll in the process of photosynthesis?",
+    "options": [
+     "It absorbs mostly red and green light and reflects blue light",
+     "It absorbs mostly red and blue light and reflects green light",
+     "It absorbs mostly green light and reflects red and blue light",
+     "It absorbs mostly blue and green light and reflects red light"
+    ],
+    "answer_index": 1,
+    "source_quote": "Chlorophyll is the green pigment inside chloroplasts. It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+    "explanation": "The role of chlorophyll is described in the notes as absorbing red and blue light and reflecting green light.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      311,
+      459
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Where do the light-dependent reactions of photosynthesis take place?",
+    "options": [
+     "In the stroma",
+     "In the nucleus",
+     "In the thylakoid membranes",
+     "In the cytoplasm"
+    ],
+    "answer_index": 2,
+    "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+    "explanation": "The location of the light-dependent reactions is explicitly stated in the notes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      497,
+      561
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which enzyme is responsible for capturing carbon dioxide during the Calvin cycle?",
+    "options": [
+     "ATP synthase",
+     "Rubisco",
+     "NADP+ reductase",
+     "Phosphofructokinase"
+    ],
+    "answer_index": 1,
+    "source_quote": "The enzyme that captures carbon dioxide is called rubisco.",
+    "explanation": "The notes state that rubisco is the enzyme responsible for capturing carbon dioxide.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      947,
+      1005
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What happens to stomata on hot, dry days?",
+    "options": [
+     "They expand to increase surface area",
+     "They remain open to increase photosynthesis",
+     "They close to save water",
+     "They open to allow more carbon dioxide in"
+    ],
+    "answer_index": 2,
+    "source_quote": "On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.",
+    "explanation": "The notes explain that stomata close on hot, dry days to conserve water.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1388,
+      1504
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "history-us-constitution",
+  "repeat": 0,
+  "seconds": 48.8,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What was the main reason the Articles of Confederation created a weak national government?",
+    "options": [
+     "To make it easier for the national government to collect taxes.",
+     "To ensure all states had equal power.",
+     "Because Americans feared a strong central power after British rule.",
+     "To allow the national government to regulate trade between states."
+    ],
+    "answer_index": 2,
+    "source_quote": "They created a weak national government on purpose because Americans feared a strong central power after British rule.",
+    "explanation": "The Articles of Confederation intentionally created a weak national government due to fears of a strong central power following British rule.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      122,
+      240
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which event convinced many leaders that the Articles of Confederation were too weak?",
+    "options": [
+     "The drafting of the Virginia Plan.",
+     "Shays' Rebellion (1786-1787).",
+     "The ratification of the Articles in 1781.",
+     "The Constitutional Convention in 1787."
+    ],
+    "answer_index": 1,
+    "source_quote": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays. The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+    "explanation": "Shays' Rebellion demonstrated the weakness of the Articles of Confederation by showing the national government's inability to respond to an uprising.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      426,
+      658
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the main feature of the Virginia Plan?",
+    "options": [
+     "A single-house Congress with equal representation.",
+     "A two-house Congress with equal representation.",
+     "Representation in Congress based on population.",
+     "Equal representation for all states in Congress."
+    ],
+    "answer_index": 2,
+    "source_quote": "The Virginia Plan wanted representation in Congress based on population, which favored large states.",
+    "explanation": "The Virginia Plan proposed a system of representation in Congress based on population, which benefited larger states.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      974,
+      1074
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What did the Three-Fifths Compromise do?",
+    "options": [
+     "It increased the political power of Southern states.",
+     "It established the federal government's power to regulate trade.",
+     "It required all states to have equal representation in Congress.",
+     "It allowed for the complete abolition of slavery."
+    ],
+    "answer_index": 0,
+    "source_quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the political power of Southern states.",
+    "explanation": "The Three-Fifths Compromise increased the political power of Southern states by counting enslaved people towards state population for representation and taxes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1354,
+      1547
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the purpose of the Federalist Papers?",
+    "options": [
+     "To argue against the ratification of the Constitution.",
+     "To propose the New Jersey Plan.",
+     "To create the Bill of Rights.",
+     "To support the ratification of the Constitution."
+    ],
+    "answer_index": 3,
+    "source_quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+    "explanation": "The Federalist Papers were written to defend and support the ratification of the Constitution.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1783,
+      1924
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.667
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "history-us-constitution",
+  "repeat": 1,
+  "seconds": 52.0,
+  "generated": 5,
+  "passed": 4,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 17%)"
+  ],
+  "questions": [
+   {
+    "question": "Which of the following best describes the purpose of the Articles of Confederation?",
+    "options": [
+     "To create a federal system where states have equal power.",
+     "To create a strong central government with significant power over the states.",
+     "To create a weak national government to prevent a strong central power.",
+     "To create a system where the national government could easily regulate trade."
+    ],
+    "answer_index": 2,
+    "source_quote": "They created a weak national government on purpose because Americans feared a strong central power after British rule.",
+    "explanation": "The Articles of Confederation were designed to limit the power of the national government to prevent tyranny, as the colonists feared a strong central authority after British rule.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      122,
+      240
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.75
+    }
+   },
+   {
+    "question": "What was the main reason the Constitutional Convention decided to create a new constitution instead of amending the Articles of Confederation?",
+    "options": [
+     "Because the Articles were too strong and needed to be weakened.",
+     "Because the Articles were too weak and needed to be replaced.",
+     "Because the Articles were perfect and needed to be kept as is.",
+     "Because the Articles were too complicated and needed to be simplified."
+    ],
+    "answer_index": 1,
+    "source_quote": "Delegates decided to write a new constitution instead of fixing the Articles.",
+    "explanation": "The delegates at the Constitutional Convention believed that the Articles of Confederation were fundamentally flawed and needed to be replaced with a new framework for government.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 17%)"
+     ],
+     "span": [
+      719,
+      796
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.167
+    }
+   },
+   {
+    "question": "Which of the following best describes the Great Compromise?",
+    "options": [
+     "A plan that gave more power to the executive branch.",
+     "A plan that created a two-house Congress with representation based on population in one house and equal representation in the other.",
+     "A plan that gave representation based on population in both houses of Congress.",
+     "A plan that gave equal representation to all states in both houses of Congress."
+    ],
+    "answer_index": 1,
+    "source_quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The Great Compromise resolved the debate over representation by creating a two-house Congress with different methods of representation for each house.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1168,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.545
+    }
+   },
+   {
+    "question": "What was the main purpose of the Three-Fifths Compromise?",
+    "options": [
+     "To increase the political power of Western states by counting enslaved people in the population for representation and taxes.",
+     "To increase the political power of Northern states by counting enslaved people in the population for representation and taxes.",
+     "To decrease the political power of Southern states by not counting enslaved people in the population for representation and taxes.",
+     "To increase the political power of Southern states by counting enslaved people in the population for representation and taxes."
+    ],
+    "answer_index": 3,
+    "source_quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the political power of Southern states.",
+    "explanation": "The Three-Fifths Compromise was a way to increase the political power of Southern states by counting enslaved people in the population for representation and taxes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1354,
+      1547
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.818
+    }
+   },
+   {
+    "question": "Which of the following best describes the role of the Federalist Papers?",
+    "options": [
+     "To argue against the ratification of the Constitution and warn about its dangers.",
+     "To argue against the ratification of the Constitution and defend its principles.",
+     "To argue for the ratification of the Constitution and warn about its dangers.",
+     "To argue for the ratification of the Constitution and defend its principles."
+    ],
+    "answer_index": 3,
+    "source_quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+    "explanation": "The Federalist Papers were written to support the ratification of the Constitution and to explain its structure and principles to the public.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1783,
+      1924
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.6
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "messy-chem-bonding",
+  "repeat": 0,
+  "seconds": 45.8,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 40%)",
+   "correct answer not supported by the quoted passage (match 17%)"
+  ],
+  "questions": [
+   {
+    "question": "Which of the following best describes an ionic bond?",
+    "options": [
+     "It is formed when two nonmetals share electrons.",
+     "It is formed when a metal transfers electrons to a nonmetal.",
+     "It is formed when electrons are shared unequally between atoms.",
+     "It is formed when atoms share a pair of electrons."
+    ],
+    "answer_index": 1,
+    "source_quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+    "explanation": "The quote explains that ionic bonds form when a metal transfers electrons to a nonmetal, creating ions that are attracted to each other.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 40%)"
+     ],
+     "span": [
+      29,
+      158
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.4
+    }
+   },
+   {
+    "question": "Which of the following is true about covalent bonds?",
+    "options": [
+     "They are formed when two nonmetals share electrons.",
+     "They are formed when a metal transfers electrons to a nonmetal.",
+     "They are formed when atoms share electrons unequally.",
+     "They are formed when electrons are transferred between atoms."
+    ],
+    "answer_index": 0,
+    "source_quote": "covalent bond = 2 nonmetals SHARE electrons. single bond = 1 shared pair, double = 2 pairs, triple = 3 pairs",
+    "explanation": "The quote states that covalent bonds are formed when two nonmetals share electrons, which is the definition of a covalent bond.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      367,
+      477
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.6
+    }
+   },
+   {
+    "question": "Which of the following is true about electronegativity?",
+    "options": [
+     "It is the ability of an atom to form ionic bonds.",
+     "It is the ability of an atom to form covalent bonds.",
+     "It is the ability of an atom to lose electrons.",
+     "It is the ability of an atom to pull on shared electrons."
+    ],
+    "answer_index": 3,
+    "source_quote": "electronegativity = how strongly an atom pulls on shared electrons. fluorine is the most electronegative element",
+    "explanation": "The quote defines electronegativity as the ability of an atom to pull on shared electrons, which is the correct definition.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      554,
+      668
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.6
+    }
+   },
+   {
+    "question": "Which of the following is true about polar covalent bonds?",
+    "options": [
+     "They are formed when the electronegativity difference is greater than 1.7.",
+     "They are formed when the electronegativity difference is less than 0.4.",
+     "They are formed when electrons are shared unequally between atoms.",
+     "They are formed when the electronegativity difference is exactly 0.4."
+    ],
+    "answer_index": 2,
+    "source_quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+    "explanation": "The quote states that polar covalent bonds are formed when the electronegativity difference is between 0.4 and 1.7, which means electrons are shared unequally.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 17%)"
+     ],
+     "span": [
+      669,
+      798
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.167
+    }
+   },
+   {
+    "question": "Which of the following is true about the shape of a molecule according to VSEPR theory?",
+    "options": [
+     "The shape is determined by the number of bonding pairs only.",
+     "The shape is determined by the number of atoms in the molecule.",
+     "The shape is determined by the number of electron pairs around the central atom.",
+     "The shape is determined by the number of lone pairs only."
+    ],
+    "answer_index": 2,
+    "source_quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+    "explanation": "The quote states that VSEPR theory determines the shape of a molecule based on the number of electron pairs around the central atom.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1055,
+      1161
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.75
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "messy-chem-bonding",
+  "repeat": 1,
+  "seconds": 43.6,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 40%)",
+   "correct answer not supported by the quoted passage (match 43%)"
+  ],
+  "questions": [
+   {
+    "question": "Which of the following best describes an ionic bond?",
+    "options": [
+     "It is formed when two nonmetals share electrons.",
+     "It is formed when a metal transfers electrons to a nonmetal.",
+     "It is formed when atoms share electrons unequally.",
+     "It is formed when electrons are shared equally between atoms."
+    ],
+    "answer_index": 1,
+    "source_quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+    "explanation": "The quote explains that an ionic bond forms when a metal transfers electrons to a nonmetal, creating ions that are held together by electrostatic attraction.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 40%)"
+     ],
+     "span": [
+      29,
+      158
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.4
+    }
+   },
+   {
+    "question": "Which of the following is true about covalent bonds?",
+    "options": [
+     "They are formed when two nonmetals share electrons.",
+     "They are formed when a metal transfers electrons to a nonmetal.",
+     "They are formed when atoms share electrons but not equally.",
+     "They are formed when electrons are transferred unequally between atoms."
+    ],
+    "answer_index": 0,
+    "source_quote": "covalent bond = 2 nonmetals SHARE electrons. single bond = 1 shared pair, double = 2 pairs, triple = 3 pairs",
+    "explanation": "The quote states that covalent bonds are formed when two nonmetals share electrons, which is the definition of a covalent bond.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      367,
+      477
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.6
+    }
+   },
+   {
+    "question": "Which of the following is true about electronegativity?",
+    "options": [
+     "It is the ability of an atom to share electrons equally.",
+     "It is the ability of an atom to transfer electrons to another atom.",
+     "It is the ability of an atom to lose electrons.",
+     "It is the ability of an atom to pull on shared electrons."
+    ],
+    "answer_index": 3,
+    "source_quote": "electronegativity = how strongly an atom pulls on shared electrons. fluorine is the most electronegative element",
+    "explanation": "The quote defines electronegativity as the ability of an atom to pull on shared electrons, which is the correct definition.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      554,
+      668
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.6
+    }
+   },
+   {
+    "question": "Which of the following is true about polar covalent bonds?",
+    "options": [
+     "Electrons are shared equally between atoms.",
+     "Electrons are not shared between atoms.",
+     "Electrons are shared unequally between atoms.",
+     "Electrons are transferred completely from one atom to another."
+    ],
+    "answer_index": 2,
+    "source_quote": "polar covalent: electrons shared unequally, partial charges (delta+ / delta-). water (H2O) is polar bc O pulls electrons more than H",
+    "explanation": "The quote states that in polar covalent bonds, electrons are shared unequally, which is the definition of a polar covalent bond.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      799,
+      933
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.6
+    }
+   },
+   {
+    "question": "Which of the following is true about VSEPR theory?",
+    "options": [
+     "It predicts the number of valence electrons in a molecule.",
+     "It predicts the shape of a molecule based on electron pair repulsion.",
+     "It predicts the melting point of a molecule.",
+     "It predicts the type of bond formed between atoms."
+    ],
+    "answer_index": 1,
+    "source_quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+    "explanation": "The quote explains that VSEPR theory predicts the shape of a molecule based on the repulsion between electron pairs around the central atom.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 43%)"
+     ],
+     "span": [
+      1055,
+      1161
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.429
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "psychology-memory",
+  "repeat": 0,
+  "seconds": 41.7,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the Atkinson-Shiffrin model, which memory store holds a large amount of information for less than a few seconds?",
+    "options": [
+     "Long-term memory",
+     "Working memory",
+     "Sensory memory",
+     "Short-term memory"
+    ],
+    "answer_index": 2,
+    "source_quote": "The Atkinson-Shiffrin model describes three memory stores. Sensory memory holds a large amount of information for less than a few seconds.",
+    "explanation": "The Atkinson-Shiffrin model identifies sensory memory as the store that holds a large amount of information for less than a few seconds.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      182,
+      320
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What did George Miller discover about the capacity of short-term memory?",
+    "options": [
+     "Short-term memory can hold an unlimited amount of information.",
+     "Short-term memory can hold information for about 15 to 30 seconds.",
+     "Short-term memory can hold information for years.",
+     "Short-term memory can hold about seven items, plus or minus two."
+    ],
+    "answer_index": 3,
+    "source_quote": "George Miller found that short-term memory holds about seven items, plus or minus two.",
+    "explanation": "George Miller's research showed that short-term memory has a capacity of about seven items, plus or minus two.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      505,
+      591
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.9
+    }
+   },
+   {
+    "question": "Which of the following is an example of chunking?",
+    "options": [
+     "Remembering a phone number as ten separate digits",
+     "Remembering a phone number as two chunks",
+     "Remembering a phone number as three chunks",
+     "Remembering a phone number as one chunk"
+    ],
+    "answer_index": 2,
+    "source_quote": "For example, a phone number is easier to remember as three chunks than as ten separate digits.",
+    "explanation": "Chunking is demonstrated by remembering a phone number as three chunks rather than ten separate digits.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      708,
+      802
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "What is the main difference between explicit and implicit memory?",
+    "options": [
+     "Implicit memory is memory of skills and habits that you do with conscious effort.",
+     "Implicit memory is memory of facts and events that you can consciously recall.",
+     "Explicit memory is memory of facts and events that you can consciously recall.",
+     "Explicit memory is memory of skills and habits that you do without conscious effort."
+    ],
+    "answer_index": 2,
+    "source_quote": "Explicit (declarative) memory is memory of facts and events that you can consciously recall.",
+    "explanation": "Explicit memory is defined as memory of facts and events that you can consciously recall.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1057,
+      1149
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What does the spacing effect refer to?",
+    "options": [
+     "Studying in one session leads to better long-term retention.",
+     "Studying spread out over several sessions leads to better long-term retention.",
+     "Studying spread out over several sessions leads to worse long-term retention.",
+     "Studying in one session leads to better short-term retention."
+    ],
+    "answer_index": 1,
+    "source_quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+    "explanation": "The spacing effect refers to the idea that studying over multiple sessions improves long-term retention.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1451,
+      1615
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "qwen3:8b",
+  "sample": "psychology-memory",
+  "repeat": 1,
+  "seconds": 51.2,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the Atkinson-Shiffrin model, which memory store holds a large amount of information for less than a few seconds?",
+    "options": [
+     "Long-term memory",
+     "Working memory",
+     "Sensory memory",
+     "Short-term memory"
+    ],
+    "answer_index": 2,
+    "source_quote": "The Atkinson-Shiffrin model describes three memory stores. Sensory memory holds a large amount of information for less than a few seconds.",
+    "explanation": "Sensory memory is described as holding a large amount of information for less than a few seconds according to the Atkinson-Shiffrin model.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      182,
+      320
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What did George Miller discover about short-term memory?",
+    "options": [
+     "Short-term memory can hold about seven items, plus or minus two.",
+     "Short-term memory can hold information for about 15 to 30 seconds unless it is rehearsed.",
+     "Short-term memory can hold information for years.",
+     "Short-term memory can hold an unlimited amount of information."
+    ],
+    "answer_index": 0,
+    "source_quote": "George Miller found that short-term memory holds about seven items, plus or minus two.",
+    "explanation": "George Miller discovered that short-term memory holds about seven items, plus or minus two.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      505,
+      591
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.9
+    }
+   },
+   {
+    "question": "Which of the following is an example of chunking?",
+    "options": [
+     "Remembering a phone number as ten separate digits",
+     "Remembering a phone number as a sequence of letters",
+     "Remembering a phone number as three chunks",
+     "Remembering a phone number as a single chunk"
+    ],
+    "answer_index": 2,
+    "source_quote": "For example, a phone number is easier to remember as three chunks than as ten separate digits.",
+    "explanation": "Chunking is demonstrated by remembering a phone number as three chunks rather than ten separate digits.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      708,
+      802
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "Which type of memory is described as an active workspace with parts such as the phonological loop and the visuospatial sketchpad?",
+    "options": [
+     "Sensory memory",
+     "Long-term memory",
+     "Short-term memory",
+     "Working memory"
+    ],
+    "answer_index": 3,
+    "source_quote": "Working memory is a newer idea from Baddeley and Hitch. It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.",
+    "explanation": "Working memory is described as an active workspace with parts such as the phonological loop and the visuospatial sketchpad.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      804,
+      1018
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "According to Hermann Ebbinghaus, what does the forgetting curve show about forgetting?",
+    "options": [
+     "Forgetting happens quickly, soon after learning, and then levels off",
+     "Forgetting happens slowly over time",
+     "Forgetting happens equally over time",
+     "Forgetting happens only after a long time"
+    ],
+    "answer_index": 0,
+    "source_quote": "Hermann Ebbinghaus studied forgetting by memorizing nonsense syllables. His forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.",
+    "explanation": "Hermann Ebbinghaus's forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1271,
+      1449
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "biology-photosynthesis",
+  "repeat": 0,
+  "seconds": 14.2,
+  "generated": 5,
+  "passed": 4,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 0%)"
+  ],
+  "questions": [
+   {
+    "question": "Where does photosynthesis take place?",
+    "options": [
+     "In the air around the plant.",
+     "In the cells of the stem.",
+     "In the roots of the plant.",
+     "In the chloroplasts, mostly in the cells of the leaf."
+    ],
+    "answer_index": 3,
+    "source_quote": "It takes place in the chloroplasts, mostly in the cells of the leaf.",
+    "explanation": "The quote directly states the location of photosynthesis.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      157,
+      225
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the by-product of the light-dependent reactions?",
+    "options": [
+     "Glucose and oxygen.",
+     "Carbon dioxide and water.",
+     "ATP and NADPH.",
+     "Light energy and heat."
+    ],
+    "answer_index": 2,
+    "source_quote": "They use light to split water molecules, which releases oxygen as a by-product.",
+    "explanation": "The quote mentions oxygen as a by-product of the light-dependent reactions.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      562,
+      641
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What is the enzyme that captures carbon dioxide in the Calvin cycle?",
+    "options": [
+     "NADPHase.",
+     "Rubisco.",
+     "Chlorophyll.",
+     "ATPase."
+    ],
+    "answer_index": 1,
+    "source_quote": "The enzyme that captures carbon dioxide is called rubisco.",
+    "explanation": "The quote directly states the name of the enzyme.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      947,
+      1005
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What happens to stomata on hot, dry days?",
+    "options": [
+     "They close to save water.",
+     "They change color.",
+     "They open to let more carbon dioxide in.",
+     "They remain the same."
+    ],
+    "answer_index": 0,
+    "source_quote": "On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.",
+    "explanation": "The quote directly states what happens to stomata on hot, dry days.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1388,
+      1504
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the relationship between photosynthesis and cellular respiration?",
+    "options": [
+     "They are the same process.",
+     "They are two separate processes.",
+     "Photosynthesis uses glucose and oxygen, while respiration uses carbon dioxide and water.",
+     "Photosynthesis and respiration are linked and use the same inputs and outputs."
+    ],
+    "answer_index": 3,
+    "source_quote": "Photosynthesis and cellular respiration are linked. Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+    "explanation": "The quote directly states the relationship between the two processes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1506,
+      1692
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.571
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "biology-photosynthesis",
+  "repeat": 1,
+  "seconds": 4.4,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 0%)",
+   "correct answer not supported by the quoted passage (match 40%)"
+  ],
+  "questions": [
+   {
+    "question": "Where does photosynthesis take place?",
+    "options": [
+     "In the thylakoid membranes of the chloroplasts",
+     "In the cells of the leaf",
+     "In the stroma of the chloroplasts",
+     "In the chloroplasts of the cells"
+    ],
+    "answer_index": 3,
+    "source_quote": "It takes place in the chloroplasts, mostly in the cells of the leaf.",
+    "explanation": "The quote directly states that photosynthesis takes place in the chloroplasts, mostly in the cells of the leaf.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      157,
+      225
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the main purpose of the Calvin cycle?",
+    "options": [
+     "To release oxygen as a by-product",
+     "To make ATP and NADPH",
+     "To fix carbon dioxide from the air into sugar",
+     "To split water molecules"
+    ],
+    "answer_index": 2,
+    "source_quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+    "explanation": "The quote directly states the purpose of the Calvin cycle.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      864,
+      946
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What happens to stomata on hot, dry days?",
+    "options": [
+     "They close to save water",
+     "They open to release oxygen",
+     "They open to let more carbon dioxide in",
+     "They remain the same"
+    ],
+    "answer_index": 0,
+    "source_quote": "On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.",
+    "explanation": "The quote directly states what happens to stomata on hot, dry days.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1388,
+      1504
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the by-product of the light-dependent reactions?",
+    "options": [
+     "Glucose",
+     "Oxygen",
+     "ATP and NADPH",
+     "Carbon dioxide"
+    ],
+    "answer_index": 2,
+    "source_quote": "They use light to split water molecules, which releases oxygen as a by-product.",
+    "explanation": "The quote directly states the by-product of the light-dependent reactions.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      562,
+      641
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What is the link between photosynthesis and cellular respiration?",
+    "options": [
+     "Photosynthesis uses glucose and oxygen to release energy",
+     "Respiration uses glucose and oxygen to release energy",
+     "Photosynthesis and cellular respiration are the same process",
+     "Photosynthesis uses carbon dioxide and water to release energy"
+    ],
+    "answer_index": 2,
+    "source_quote": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+    "explanation": "The quote directly states the link between photosynthesis and cellular respiration.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 40%)"
+     ],
+     "span": [
+      1558,
+      1692
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.4
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "history-us-constitution",
+  "repeat": 0,
+  "seconds": 5.6,
+  "generated": 5,
+  "passed": 1,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 18%)",
+   "correct answer not supported by the quoted passage (match 29%)",
+   "correct answer not supported by the quoted passage (match 0%)",
+   "correct answer not supported by the quoted passage (match 0%)"
+  ],
+  "questions": [
+   {
+    "question": "What was the main reason the Articles of Confederation created a weak national government?",
+    "options": [
+     "Because they wanted to create a more equal representation in Congress.",
+     "Because they wanted to give more power to the states.",
+     "Because they feared a strong central power after British rule.",
+     "Because they wanted to create a more efficient national court system."
+    ],
+    "answer_index": 2,
+    "source_quote": "They created a weak national government on purpose because Americans feared a strong central power after British rule.",
+    "explanation": "The quote directly states the reason for the weak national government.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      122,
+      240
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the main issue that led to the Constitutional Convention?",
+    "options": [
+     "Shays' Rebellion was an uprising of indebted farmers in western Massachusetts.",
+     "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+     "The Articles of Confederation were too strict on trade regulations.",
+     "The national government was too powerful and needed to be reformed."
+    ],
+    "answer_index": 1,
+    "source_quote": "Shays' Rebellion was an uprising of indebted farmers in western Massachusetts led by Daniel Shays.",
+    "explanation": "The quote directly states the main issue that led to the Constitutional Convention.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 18%)"
+     ],
+     "span": [
+      241,
+      536
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.182
+    }
+   },
+   {
+    "question": "What was the main compromise reached at the Constitutional Convention?",
+    "options": [
+     "The Virginia Plan favored large states, while the New Jersey Plan favored small states.",
+     "The Great Compromise created a two-house Congress: the House of Representatives based on population and the Senate with equal representation.",
+     "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+     "The Great Compromise created a single-house Congress with equal representation for every state."
+    ],
+    "answer_index": 2,
+    "source_quote": "The Great Compromise created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The quote directly states the main compromise reached at the Constitutional Convention.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 29%)"
+     ],
+     "span": [
+      974,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.286
+    }
+   },
+   {
+    "question": "What was the main purpose of the Federalist Papers?",
+    "options": [
+     "To defend the Articles of Confederation.",
+     "To defend the Constitution and win the support of Anti-Federalists.",
+     "To create a new national court system.",
+     "To create a new system of representation in Congress."
+    ],
+    "answer_index": 2,
+    "source_quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+    "explanation": "The quote directly states the main purpose of the Federalist Papers.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      1783,
+      1924
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What was the main benefit of the Bill of Rights?",
+    "options": [
+     "To increase the political power of Southern states.",
+     "To create a more efficient national court system.",
+     "To win the support of Anti-Federalists and add individual rights to the Constitution.",
+     "To create a new system of representation in Congress."
+    ],
+    "answer_index": 3,
+    "source_quote": "To win their support, Federalists promised to add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+    "explanation": "The quote directly states the main benefit of the Bill of Rights.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      2003,
+      2122
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "history-us-constitution",
+  "repeat": 1,
+  "seconds": 4.9,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 0%)",
+   "correct answer not supported by the quoted passage (match 0%)"
+  ],
+  "questions": [
+   {
+    "question": "What was the main reason the Articles of Confederation created a weak national government?",
+    "options": [
+     "Because they wanted to create a more democratic government",
+     "Because they wanted to give more power to the states",
+     "Because they feared a strong central power",
+     "Because they wanted to establish a monarchy"
+    ],
+    "answer_index": 2,
+    "source_quote": "Americans feared a strong central power after British rule.",
+    "explanation": "The quote directly states that the main reason for the weak national government was the fear of a strong central power.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      122,
+      240
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the main goal of the Great Compromise?",
+    "options": [
+     "To create a system of proportional representation",
+     "To create a two-house Congress with representation based on population",
+     "To create a two-house Congress with equal representation",
+     "To create a one-house Congress"
+    ],
+    "answer_index": 1,
+    "source_quote": "The Great Compromise created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The quote directly states the main goal of the Great Compromise.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      974,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.857
+    }
+   },
+   {
+    "question": "What was the result of the Three-Fifths Compromise?",
+    "options": [
+     "It decreased the political power of Southern states",
+     "It increased the political power of Southern states",
+     "It had no effect on the political power of states",
+     "It gave more power to the president"
+    ],
+    "answer_index": 1,
+    "source_quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+    "explanation": "The quote directly states the result of the Three-Fifths Compromise.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      1354,
+      1494
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What was the main purpose of the Federalist Papers?",
+    "options": [
+     "To defend the Articles of Confederation",
+     "To defend the Constitution",
+     "To write a history of the Constitutional Convention",
+     "To create a new government"
+    ],
+    "answer_index": 2,
+    "source_quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+    "explanation": "The quote directly states the main purpose of the Federalist Papers.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      1783,
+      1924
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What was the result of the Bill of Rights?",
+    "options": [
+     "It was added to the Constitution in 1787",
+     "It was never ratified",
+     "It was ratified in 1791",
+     "It was rejected by the states"
+    ],
+    "answer_index": 2,
+    "source_quote": "To win their support, Federalists promised to add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+    "explanation": "The quote directly states the result of the Bill of Rights.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2003,
+      2122
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "messy-chem-bonding",
+  "repeat": 0,
+  "seconds": 5.9,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What type of bond is formed when a metal loses an electron to a nonmetal?",
+    "options": [
+     "a polar covalent bond where electrons are shared unequally",
+     "a covalent bond where two nonmetals share electrons",
+     "a metallic bond where metal atoms are in a sea of electrons",
+     "an ionic bond where metal and nonmetal ions are held together by electrostatic attraction"
+    ],
+    "answer_index": 3,
+    "source_quote": "metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+    "explanation": "The quote describes the formation of an ionic bond.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      62,
+      158
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.778
+    }
+   },
+   {
+    "question": "What is the shape of the CO2 molecule?",
+    "options": [
+     "tetrahedral",
+     "trigonal planar",
+     "bent (~104.5 deg)",
+     "linear (180 deg)"
+    ],
+    "answer_index": 3,
+    "source_quote": "CO2 is linear (180 deg) so the polar bonds cancel and molecule is nonpolar overall.",
+    "explanation": "The quote states that CO2 has a linear shape.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1162,
+      1247
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the difference between a polar covalent bond and a nonpolar covalent bond?",
+    "options": [
+     "a polar covalent bond has a greater difference in electronegativity, while a nonpolar covalent bond has a smaller difference",
+     "a polar covalent bond has a smaller difference in electronegativity (less than 0.4), while a nonpolar covalent bond has a greater difference (greater than 1.7 roughly)",
+     "a polar covalent bond has a smaller difference in electronegativity, while a nonpolar covalent bond has a greater difference",
+     "a polar covalent bond has a greater difference in electronegativity (>1.7 roughly), while a nonpolar covalent bond has a smaller difference (less than 0.4)"
+    ],
+    "answer_index": 1,
+    "source_quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+    "explanation": "The quote explains the difference between polar and nonpolar covalent bonds.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      669,
+      798
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.733
+    }
+   },
+   {
+    "question": "What is the shape of the H2O molecule?",
+    "options": [
+     "linear (180 deg)",
+     "trigonal planar",
+     "bent (~104.5 deg)",
+     "tetrahedral"
+    ],
+    "answer_index": 2,
+    "source_quote": "H2O is bent (~104.5 deg) so its polar",
+    "explanation": "The quote states that H2O has a bent shape.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1248,
+      1285
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the shape of the water molecule compared to the ideal shape of 109.5 degrees?",
+    "options": [
+     "greater than 109.5 degrees",
+     "the same as 109.5 degrees",
+     "exactly 109.5 degrees",
+     "less than 109.5 degrees"
+    ],
+    "answer_index": 2,
+    "source_quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+    "explanation": "The quote explains why the water angle is less than 109.5 degrees.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1286,
+      1372
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.5
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "messy-chem-bonding",
+  "repeat": 1,
+  "seconds": 5.4,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 20%)",
+   "correct answer not supported by the quoted passage (match 40%)"
+  ],
+  "questions": [
+   {
+    "question": "What type of bond is formed when a metal loses an electron to a nonmetal?",
+    "options": [
+     "A covalent bond with a large electronegativity difference",
+     "An ionic bond with a small electronegativity difference",
+     "A polar covalent bond with a moderate electronegativity difference",
+     "A metallic bond with a large electronegativity difference"
+    ],
+    "answer_index": 0,
+    "source_quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+    "explanation": "The quote directly states that an ionic bond is formed when a metal loses an electron to a nonmetal.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 20%)"
+     ],
+     "span": [
+      29,
+      158
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.2
+    }
+   },
+   {
+    "question": "What is the shape of the CO2 molecule?",
+    "options": [
+     "Linear (180 deg)",
+     "Bent (~104.5 deg)",
+     "Octahedral (120 deg)",
+     "Tetrahedral (90 deg)"
+    ],
+    "answer_index": 0,
+    "source_quote": "CO2 is linear (180 deg) so the polar bonds cancel and molecule is nonpolar overall.",
+    "explanation": "The quote directly states that the CO2 molecule is linear.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1162,
+      1247
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What type of bond is formed when two nonmetals share electrons?",
+    "options": [
+     "A metallic bond with a large electronegativity difference",
+     "An ionic bond with a small electronegativity difference",
+     "A polar covalent bond with a moderate electronegativity difference",
+     "A covalent bond with a small electronegativity difference"
+    ],
+    "answer_index": 3,
+    "source_quote": "covalent bond = 2 nonmetals SHARE electrons.",
+    "explanation": "The quote directly states that a covalent bond is formed when two nonmetals share electrons.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 40%)"
+     ],
+     "span": [
+      367,
+      413
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.4
+    }
+   },
+   {
+    "question": "What is the shape of the H2O molecule?",
+    "options": [
+     "Tetrahedral (90 deg)",
+     "Octahedral (120 deg)",
+     "Linear (180 deg)",
+     "Bent (~104.5 deg)"
+    ],
+    "answer_index": 3,
+    "source_quote": "H2O is bent (~104.5 deg) so its polar",
+    "explanation": "The quote directly states that the H2O molecule is bent.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1248,
+      1285
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the range of electronegativity difference for a polar covalent bond?",
+    "options": [
+     "Greater than 1.7",
+     "Greater than 2",
+     "Between 0.4 and 1.7",
+     "Less than 0.4"
+    ],
+    "answer_index": 2,
+    "source_quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+    "explanation": "The quote directly states that the range of electronegativity difference for a polar covalent bond is between 0.4 and 1.7.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      669,
+      798
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "psychology-memory",
+  "repeat": 0,
+  "seconds": 6.2,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What is the main difference between explicit and implicit memory?",
+    "options": [
+     "Explicit memory is memory of skills and habits, while implicit memory is memory of facts and events.",
+     "Explicit memory is memory of sensations, while implicit memory is memory of emotions.",
+     "Explicit memory is memory of emotions, while implicit memory is memory of thoughts.",
+     "Explicit memory is memory of facts and events, while implicit memory is memory of skills and habits."
+    ],
+    "answer_index": 3,
+    "source_quote": "Long-term memory has two main types. Explicit (declarative) memory is memory of facts and events that you can consciously recall. Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+    "explanation": "The quote directly states the difference between explicit and implicit memory.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1020,
+      1269
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.875
+    }
+   },
+   {
+    "question": "What is the effect of studying information over several sessions?",
+    "options": [
+     "Studying information over several sessions has no effect on long-term retention.",
+     "Studying information spread out over several sessions leads to worse long-term retention than cramming.",
+     "Studying information spread out over several sessions leads to better long-term retention than cramming.",
+     "Studying information over several sessions leads to worse long-term retention."
+    ],
+    "answer_index": 0,
+    "source_quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+    "explanation": "The quote states the spacing effect.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1451,
+      1615
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.889
+    }
+   },
+   {
+    "question": "What is the main difference between sensory memory and short-term memory?",
+    "options": [
+     "Sensory memory holds a large amount of information, while short-term memory holds a small amount of information.",
+     "Sensory memory is a separate type of memory from short-term memory.",
+     "Sensory memory holds a small amount of information, while short-term memory holds a large amount of information.",
+     "Sensory memory is a type of short-term memory."
+    ],
+    "answer_index": 3,
+    "source_quote": "Sensory memory holds a large amount of information for less than a few seconds. Short-term memory holds a small amount of information for about 15 to 30 seconds unless it is rehearsed.",
+    "explanation": "The quote directly states the difference between sensory memory and short-term memory.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      425
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "What is the effect of practicing retrieval on memory?",
+    "options": [
+     "Practicing retrieval is a waste of time and has no effect on memory.",
+     "Practicing retrieval improves memory more than simply rereading notes.",
+     "Practicing retrieval has no effect on memory.",
+     "Practicing retrieval is the same as simply rereading notes."
+    ],
+    "answer_index": 1,
+    "source_quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+    "explanation": "The quote states the testing effect.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1616,
+      1750
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What happens to forgetting when learning new information?",
+    "options": [
+     "Most forgetting happens slowly, over a long period of time.",
+     "Most forgetting happens quickly, soon after learning, and then levels off.",
+     "Most forgetting happens when learning new information, and then quickly levels off.",
+     "Most forgetting happens when learning new information, and then levels off."
+    ],
+    "answer_index": 1,
+    "source_quote": "Hermann Ebbinghaus studied forgetting by memorizing nonsense syllables. His forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.",
+    "explanation": "The quote directly states the effect of forgetting when learning new information.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1271,
+      1449
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "llama3.2:latest",
+  "sample": "psychology-memory",
+  "repeat": 1,
+  "seconds": 6.3,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What is the main difference between explicit and implicit memory?",
+    "options": [
+     "Explicit memory is memory of skills and habits, while implicit memory is memory of facts and events.",
+     "Explicit memory is memory of skills and habits, while implicit memory is memory of emotions.",
+     "Explicit memory is memory of emotions, while implicit memory is memory of facts and events.",
+     "Explicit memory is memory of facts and events, while implicit memory is memory of skills and habits."
+    ],
+    "answer_index": 0,
+    "source_quote": "Long-term memory has two main types. Explicit (declarative) memory is memory of facts and events that you can consciously recall. Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+    "explanation": "The quote directly states the difference between explicit and implicit memory.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1020,
+      1269
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.875
+    }
+   },
+   {
+    "question": "What is the main cause of forgetting, according to Hermann Ebbinghaus?",
+    "options": [
+     "Most forgetting happens slowly, over a long period of time.",
+     "Most forgetting happens due to physical exercise.",
+     "Most forgetting happens due to lack of sleep.",
+     "Most forgetting happens quickly, soon after learning, and then levels off."
+    ],
+    "answer_index": 3,
+    "source_quote": "Hermann Ebbinghaus studied forgetting by memorizing nonsense syllables. His forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.",
+    "explanation": "The quote directly states the cause of forgetting according to Ebbinghaus.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1271,
+      1449
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the effect of studying information over several sessions?",
+    "options": [
+     "Studying spread out over several sessions leads to better long-term retention.",
+     "Studying the same amount of information in one session leads to better retention.",
+     "Studying spread out over several sessions leads to worse long-term retention.",
+     "Studying the same amount of information over several sessions leads to better retention."
+    ],
+    "answer_index": 0,
+    "source_quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+    "explanation": "The quote directly states the effect of studying over several sessions.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1451,
+      1615
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the main difference between proactive and retroactive interference?",
+    "options": [
+     "Proactive interference happens when old information makes it harder to learn new information, while retroactive interference happens when new information makes it harder to learn old information.",
+     "Proactive interference happens when old information makes it harder to remember new information, while retroactive interference happens when new information makes it harder to learn old information.",
+     "Proactive interference happens when new information makes it harder to remember old information, while retroactive interference happens when old information makes it harder to learn new information.",
+     "Proactive interference happens when new information makes it harder to remember old information, while retroactive interference happens when old information makes it harder to remember new information."
+    ],
+    "answer_index": 1,
+    "source_quote": "Interference can cause forgetting. Proactive interference happens when old information makes it harder to learn new information. Retroactive interference happens when new information makes it harder to remember old information.",
+    "explanation": "The quote directly states the difference between proactive and retroactive interference.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1752,
+      1979
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.917
+    }
+   },
+   {
+    "question": "How many items can short-term memory hold, according to George Miller?",
+    "options": [
+     "About seven items, plus or minus two.",
+     "About five items.",
+     "About twenty items.",
+     "About ten items."
+    ],
+    "answer_index": 0,
+    "source_quote": "George Miller found that short-term memory holds about seven items, plus or minus two.",
+    "explanation": "The quote directly states the number of items that short-term memory can hold.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      505,
+      591
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ }
+]
