@@ -1,0 +1,15 @@
+APUSH Ch. 6 notes: Creating the Constitution
+
+The Articles of Confederation were the first US government (ratified 1781). They created a weak national government on purpose because Americans feared a strong central power after British rule. Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system. Changing the Articles required all 13 states to agree.
+
+Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays. The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.
+
+The Constitutional Convention met in Philadelphia in 1787. Delegates decided to write a new constitution instead of fixing the Articles. George Washington was chosen to lead the convention, and James Madison is called the "Father of the Constitution" because he drafted the Virginia Plan and kept detailed notes.
+
+The Virginia Plan wanted representation in Congress based on population, which favored large states. The New Jersey Plan wanted equal representation for every state, which favored small states. The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.
+
+The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the political power of Southern states.
+
+To stop any one branch from becoming too powerful, the Constitution uses separation of powers and checks and balances. For example, the president can veto laws, but Congress can override a veto with a two-thirds vote in both houses.
+
+Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution. Anti-Federalists feared the new government would take away individual rights. To win their support, Federalists promised to add a Bill of Rights, and the first ten amendments were ratified in 1791.

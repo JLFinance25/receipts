@@ -1,0 +1,76 @@
+"""Talks to a local Ollama server. No API key, no account, notes never leave the user's machine/network."""
+from __future__ import annotations
+
+import json
+import os
+
+import httpx
+
+OLLAMA_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/")
+DEFAULT_MODEL = os.getenv("QUIZ_MODEL", "gemma4:e4b")
+TIMEOUT = float(os.getenv("LLM_TIMEOUT_S", "240"))
+
+
+class ServiceDown(Exception):
+    """The AI server could not be reached or timed out."""
+
+
+class BadOutput(Exception):
+    """The AI answered, but not in the format we asked for."""
+
+
+QUESTION_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "questions": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "question": {"type": "string"},
+                    "options": {"type": "array", "items": {"type": "string"}},
+                    "answer_index": {"type": "integer"},
+                    "source_quote": {"type": "string"},
+                    "explanation": {"type": "string"},
+                },
+                "required": ["question", "options", "answer_index", "source_quote", "explanation"],
+            },
+        }
+    },
+    "required": ["questions"],
+}
+
+
+def chat_json(system: str, user: str, model: str | None = None, temperature: float = 0.4) -> dict:
+    body = {
+        "model": model or DEFAULT_MODEL,
+        "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
+        "format": QUESTION_SCHEMA,
+        "stream": False,
+        "think": False,
+        "options": {"temperature": temperature, "num_ctx": 16384},
+    }
+    try:
+        r = httpx.post(f"{OLLAMA_URL}/api/chat", json=body, timeout=TIMEOUT)
+    except (httpx.ConnectError, httpx.ConnectTimeout, httpx.ReadTimeout, httpx.RemoteProtocolError) as e:
+        raise ServiceDown(f"Could not reach the AI model server ({type(e).__name__}).") from e
+    if r.status_code == 404:
+        raise ServiceDown(f"The AI model '{body['model']}' is not installed on the model server.")
+    if r.status_code >= 500:
+        raise ServiceDown(f"The AI model server had an error (HTTP {r.status_code}).")
+    r.raise_for_status()
+    content = r.json().get("message", {}).get("content", "")
+    try:
+        data = json.loads(content)
+    except json.JSONDecodeError as e:
+        raise BadOutput("The AI reply was not valid JSON.") from e
+    if not isinstance(data, dict) or not isinstance(data.get("questions"), list):
+        raise BadOutput("The AI reply had no question list.")
+    return data
+
+
+def is_up() -> bool:
+    try:
+        return httpx.get(f"{OLLAMA_URL}/api/version", timeout=3).status_code == 200
+    except httpx.HTTPError:
+        return False

@@ -1,0 +1,113 @@
+from pathlib import Path
+
+from fastapi.testclient import TestClient
+
+from backend import generate, llm
+from backend.app import app
+from backend.fallback import make_basic_quiz
+from backend.verify import check_question
+
+NOTES = (Path(__file__).parent.parent / "samples" / "biology-photosynthesis.txt").read_text()
+client = TestClient(app)
+
+GOOD = {
+    "question": "Where do the light-dependent reactions happen?",
+    "options": ["In the stroma", "In the thylakoid membranes", "In the nucleus", "In the stomata"],
+    "answer_index": 1,
+    "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+    "explanation": "The notes say so.",
+}
+
+
+def test_good_question_passes_and_points_at_notes():
+    c = check_question(GOOD, NOTES)
+    assert c.ok, c.reasons
+    s, e = c.span
+    assert "thylakoid membranes" in NOTES[s:e]
+
+
+def test_invented_quote_is_rejected():
+    q = dict(GOOD, source_quote="Photosynthesis was discovered by Jan Ingenhousz in 1779.")
+    c = check_question(q, NOTES)
+    assert not c.ok and any("not found" in r for r in c.reasons)
+
+
+def test_wrong_answer_key_is_rejected():
+    q = dict(GOOD, answer_index=2)  # "In the nucleus" is not in the quoted passage
+    c = check_question(q, NOTES)
+    assert not c.ok and any("not supported" in r for r in c.reasons)
+
+
+def test_bad_shape_is_rejected():
+    assert not check_question(dict(GOOD, options=["a", "b"]), NOTES).ok
+    assert not check_question(dict(GOOD, answer_index=7), NOTES).ok
+    assert not check_question(dict(GOOD, options=["x", "x", "y", "z"]), NOTES).ok
+
+
+def test_small_copy_slip_still_found():
+    # case, hyphen and one changed word: still counts as copied from the notes
+    q = dict(GOOD, source_quote="the light dependent reactions happen in the thylakoid membrane")
+    assert check_question(q, NOTES).ok
+
+
+def test_heavy_rewording_is_rejected_known_limit():
+    # Design choice: quotes must be (nearly) word for word. A true but reworded quote is rejected.
+    q = dict(GOOD, source_quote="the light dependent reactions take place in the thylakoid membranes")
+    assert not check_question(q, NOTES).ok
+
+
+def test_basic_quiz_without_ai():
+    r = make_basic_quiz(NOTES, 5)
+    assert len(r["questions"]) >= 3
+    for q in r["questions"]:
+        assert "_____" in q["question"]
+        s, e = q["check"]["span"]
+        assert NOTES[s:e] == q["source_quote"]
+
+
+def test_short_notes_rejected_with_message():
+    r = client.post("/api/quiz", json={"notes": "photosynthesis makes sugar", "n": 5})
+    assert r.status_code == 400 and "too short" in r.json()["message"]
+
+
+def test_symbol_junk_rejected():
+    r = client.post("/api/quiz", json={"notes": "%$#@ 1234 5678 " * 40, "n": 5})
+    assert r.status_code == 400 and "readable text" in r.json()["message"]
+
+
+def test_service_down_gives_503_and_basic_option(monkeypatch):
+    def down(*a, **k):
+        raise llm.ServiceDown("Could not reach the AI model server (ConnectError).")
+
+    monkeypatch.setattr(llm, "chat_json", down)
+    r = client.post("/api/quiz", json={"notes": NOTES, "n": 3})
+    assert r.status_code == 503 and "basic quiz" in r.json()["message"]
+    r2 = client.post("/api/quiz", json={"notes": NOTES, "n": 3, "basic": True})
+    assert r2.status_code == 200 and r2.json()["questions"]
+
+
+def test_checker_filters_fake_ai_output(monkeypatch):
+    bad = dict(GOOD, question="Who discovered photosynthesis?", source_quote="Jan Ingenhousz found it in 1779.")
+    monkeypatch.setattr(llm, "chat_json", lambda *a, **k: {"questions": [GOOD, bad]})
+    r = generate.make_quiz(NOTES, 1)
+    assert [q["question"] for q in r["questions"]] == [GOOD["question"]]
+    assert any("Who discovered" in d["question"] for d in r["dropped"])
+
+
+def test_bad_json_is_retried_once(monkeypatch):
+    calls = {"n": 0}
+
+    def flaky(*a, **k):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise llm.BadOutput("The AI reply was not valid JSON.")
+        return {"questions": [GOOD]}
+
+    monkeypatch.setattr(llm, "chat_json", flaky)
+    r = generate.make_quiz(NOTES, 1)
+    assert r["questions"] and calls["n"] == 2
+
+
+def test_long_notes_are_chunked():
+    long = (NOTES + "\n") * 8
+    assert len(generate.chunks(long)) >= 2

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">R</span>
+    <div>
+      <h1>Receipts</h1>
+      <p class="tag">Practice quizzes from your own notes. Every answer shows where it came from.</p>
+    </div>
+  </div>
+  <div id="ai-status" class="ai-status" aria-live="polite">Checking AI…</div>
+</header>
+
+<main class="layout">
+  <section class="notes-pane" aria-label="Your notes">
+    <div class="pane-head">
+      <h2>1. Your notes</h2>
+      <div class="pane-tools">
+        <select id="sample" aria-label="Load sample notes"><option value="">Try sample notes…</option></select>
+        <button id="edit-notes" class="link hidden" type="button">Edit notes</button>
+      </div>
+    </div>
+    <textarea id="notes" placeholder="Paste your class notes here (at least a few paragraphs)…" spellcheck="false"></textarea>
+    <div id="notes-view" class="notes-view hidden" tabindex="0" aria-label="Your notes, with the source of the current answer highlighted"></div>
+    <div class="pane-foot"><span id="count">0 characters</span><span id="saved"></span></div>
+  </section>
+
+  <section class="quiz-pane" aria-label="Quiz">
+    <!-- start -->
+    <div id="v-start" class="view">
+      <h2>2. Make a quiz</h2>
+      <p class="lead">Receipts writes multiple-choice questions from your notes, then <strong>checks every question against your notes</strong>. Questions it can't back up are thrown out before you see them.</p>
+      <label class="row">Questions
+        <select id="n"><option>3</option><option selected>5</option><option>8</option><option>10</option></select>
+      </label>
+      <button id="go" class="primary" type="button">Make my quiz</button>
+      <div id="error" class="alert hidden" role="alert"></div>
+    </div>
+
+    <!-- loading -->
+    <div id="v-loading" class="view hidden">
+      <h2>Working on it…</h2>
+      <ol class="steps">
+        <li id="st-write" class="active">Writing questions from your notes</li>
+        <li id="st-check">Checking each answer is really in your notes</li>
+      </ol>
+      <p class="muted"><span id="elapsed">0</span> s. A local AI model usually takes 20–60 seconds.</p>
+    </div>
+
+    <!-- question -->
+    <div id="v-quiz" class="view hidden">
+      <div class="q-head">
+        <span id="q-pos" class="muted">Question 1 of 5</span>
+        <span id="q-check" class="badge ok">Checked against your notes</span>
+      </div>
+      <div class="progress"><div id="bar"></div></div>
+      <h2 id="q-text" class="q-text"></h2>
+      <div id="options" class="options" role="group" aria-label="Answer choices"></div>
+      <div id="feedback" class="feedback hidden" aria-live="polite">
+        <p id="fb-verdict" class="verdict"></p>
+        <p id="fb-expl"></p>
+        <div class="receipt">
+          <span class="receipt-label">Receipt: from your notes</span>
+          <blockquote id="fb-quote"></blockquote>
+          <span class="muted small">Highlighted on the left.</span>
+        </div>
+        <button id="next" class="primary" type="button">Next question</button>
+      </div>
+      <p class="hint muted small">Keys: 1–4 to answer, Enter for next.</p>
+    </div>
+
+    <!-- results -->
+    <div id="v-results" class="view hidden">
+      <h2>3. Your results</h2>
+      <p class="score"><span id="score"></span></p>
+      <p id="score-note" class="muted"></p>
+      <div class="actions">
+        <button id="retry-missed" class="primary" type="button">Retry the ones I missed</button>
+        <button id="again" type="button">New quiz, same notes</button>
+      </div>
+      <h3>What to reread</h3>
+      <ul id="review" class="review"></ul>
+      <details id="dropped-box" class="dropped hidden">
+        <summary id="dropped-sum"></summary>
+        <ul id="dropped"></ul>
+      </details>
+    </div>
+  </section>
+</main>
+<footer class="foot muted small">Runs on a local open AI model. Your notes are not sent to any company. AI can still be wrong: check the receipt.</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

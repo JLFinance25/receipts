@@ -1,0 +1,15 @@
+Unit 4 Notes: Photosynthesis
+
+Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in glucose. It takes place in the chloroplasts, mostly in the cells of the leaf. The overall equation is: carbon dioxide + water + light energy -> glucose + oxygen.
+
+Chlorophyll is the green pigment inside chloroplasts. It absorbs mostly red and blue light and reflects green light, which is why leaves look green.
+
+Photosynthesis has two main stages. The light-dependent reactions happen in the thylakoid membranes. They use light to split water molecules, which releases oxygen as a by-product. These reactions also make ATP and NADPH, which carry energy to the next stage.
+
+The second stage is the Calvin cycle, also called the light-independent reactions. It happens in the stroma, the fluid around the thylakoids. The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar. The enzyme that captures carbon dioxide is called rubisco.
+
+Limiting factors control how fast photosynthesis can go. The three main limiting factors are light intensity, carbon dioxide concentration and temperature. If temperature gets too high, enzymes like rubisco start to denature and the rate drops.
+
+Stomata are small pores on the underside of leaves. They let carbon dioxide in and oxygen out. Guard cells open and close the stomata. On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.
+
+Photosynthesis and cellular respiration are linked. Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.

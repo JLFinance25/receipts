@@ -1,0 +1,14 @@
+chem - bonding (ms. r, tues)
+- ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction
+- ex NaCl: Na loses 1 e- becomes Na+, Cl gains 1 e- becomes Cl-
+- ionic compounds: high melting pts, brittle, conduct electricity when melted or dissolved in water but NOT as solids (ions cant move in solid)
+- covalent bond = 2 nonmetals SHARE electrons. single bond = 1 shared pair, double = 2 pairs, triple = 3 pairs
+- triple bonds are shortest + strongest, single bonds are longest + weakest
+- electronegativity = how strongly an atom pulls on shared electrons. fluorine is the most electronegative element
+- if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent
+- polar covalent: electrons shared unequally, partial charges (delta+ / delta-). water (H2O) is polar bc O pulls electrons more than H
+- metallic bond = metal atoms in a "sea of electrons" that move freely -> why metals conduct electricity + are malleable
+- VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape
+- CO2 is linear (180 deg) so the polar bonds cancel and molecule is nonpolar overall. H2O is bent (~104.5 deg) so its polar
+- lone pairs push harder than bonding pairs, that's why water angle is less than 109.5
+- test fri!! know Lewis structures: dots = valence electrons, octet rule = atoms want 8 valence e- (H only wants 2)

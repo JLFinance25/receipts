@@ -1,0 +1,17 @@
+Psych 101 - Memory (lecture 9)
+
+Memory has three basic processes: encoding (getting information in), storage (keeping it over time) and retrieval (getting it back out when needed).
+
+The Atkinson-Shiffrin model describes three memory stores. Sensory memory holds a large amount of information for less than a few seconds. Short-term memory holds a small amount of information for about 15 to 30 seconds unless it is rehearsed. Long-term memory can hold a nearly unlimited amount of information for years.
+
+George Miller found that short-term memory holds about seven items, plus or minus two. Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory. For example, a phone number is easier to remember as three chunks than as ten separate digits.
+
+Working memory is a newer idea from Baddeley and Hitch. It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.
+
+Long-term memory has two main types. Explicit (declarative) memory is memory of facts and events that you can consciously recall. Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.
+
+Hermann Ebbinghaus studied forgetting by memorizing nonsense syllables. His forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.
+
+The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session. The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.
+
+Interference can cause forgetting. Proactive interference happens when old information makes it harder to learn new information. Retroactive interference happens when new information makes it harder to remember old information.
