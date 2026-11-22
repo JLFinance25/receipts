@@ -122,9 +122,9 @@ function renderQ() {
   const qi = order[pos], q = quiz.questions[qi];
   $("q-pos").textContent = `Question ${pos + 1} of ${order.length}`;
   $("bar").style.width = `${(pos / order.length) * 100}%`;
-  const ok = q.check && q.check.ok;
+  const ok = q.check && q.check.ok, basic = quiz.stats && quiz.stats.basic;
   $("q-check").className = "badge " + (ok ? "ok" : "warn");
-  $("q-check").textContent = ok ? "Checked against your notes" : "Not verified";
+  $("q-check").textContent = basic ? "Basic quiz (no AI)" : ok ? "Checked against your notes" : "Not verified";
   $("q-text").textContent = q.question;
   const box = $("options"); box.innerHTML = "";
   q.options.forEach((o, i) => {

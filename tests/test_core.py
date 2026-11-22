@@ -111,3 +111,10 @@ def test_bad_json_is_retried_once(monkeypatch):
 def test_long_notes_are_chunked():
     long = (NOTES + "\n") * 8
     assert len(generate.chunks(long)) >= 2
+
+
+def test_basic_quiz_all_samples_no_crash():
+    # regression: hyphenated names like "Atkinson-Shiffrin" crashed the backup quiz (found Nov 22)
+    for p in (Path(__file__).parent.parent / "samples").glob("*.txt"):
+        r = make_basic_quiz(p.read_text(), 5)
+        assert len(r["questions"]) >= 3, p.name

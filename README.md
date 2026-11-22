@@ -1,16 +1,67 @@
-# Code starter (from the Money Talks #3 lessons)
+# Receipts
 
-Python backend with uv (fast installs) and just (one-word commands). Needs `uv` and `just` (both on this Mac since 2026-11-22).
+**Practice quizzes from your own notes. Every answer shows where it came from.**
+
+Paste your class notes. A free, open AI model running on your own computer writes multiple-choice questions.
+Before you see them, plain code checks each one: the sentence the AI quoted must really be in your notes, and it
+must contain the correct answer. Questions that fail are thrown out. When you answer, the source sentence is
+highlighted in your notes (your "receipt"), so you reread the right spot instead of trusting the AI.
+
+Built for the Global AI Builder's Challenge (Nov 21–28, 2026).
+
+## Run it
+
+Needs: [uv](https://docs.astral.sh/uv/) (Python), [just](https://github.com/casey/just) (optional), and
+[Ollama](https://ollama.com) with one model:
+
+```bash
+ollama pull gemma4:e4b
+cp .env.example .env        # no API keys needed
+just setup && just start    # or: uv sync && uv run uvicorn backend.app:app --port 8000
+```
+
+Open http://localhost:8000, pick a sample note (or paste your own), and click **Make my quiz**.
+If Ollama runs on another computer, set `OLLAMA_URL` in `.env`.
 
 | Command | What it does |
 |---|---|
-| `just demo` | Fresh machine to running backend: install, start, check |
-| `just dev` | Run while building; reloads on save |
-| `just start` / `stop` / `restart` / `status` | Background server for demos (log: run/server.log) |
-| `just test` | All tests |
-| `just scan` | Secret scan of tracked files; fails if a key or private path is found |
-| `just ship` | test + scan, then `git push` the commit you already made |
+| `just start` / `just stop` | Run the app in the background (log: `run/server.log`) |
+| `just test` | Run the tests (no AI server needed; the AI is faked in tests) |
+| `just scan` | Check for keys or private paths before pushing |
+| `PYTHONPATH=. uv run python eval/run_eval.py` | Model comparison + checker numbers (needs Ollama) |
 
-First: `git init` here, and `git remote add origin <url>` before `just ship`.
-Replace `backend/app.py`'s `/api/ask` with the real thing. Keep `/api/health`; `start` and `status` use it.
-Port: change `port` at the top of `justfile`. Add packages with `uv add <name>`.
+## How it works
+
+```
+notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON schema output)
+      ──> checker (backend/verify.py, no AI): quote found in notes? answer supported by that passage?
+            ├─ pass  -> shown to the student, with the passage position for highlighting
+            └─ fail  -> removed (listed under "removed by the checker"); one extra round if too few pass
+```
+
+- `backend/generate.py`: prompt, long-notes chunking, retry on bad AI output, answer-order shuffle.
+- `backend/verify.py`: the grounding checker.
+- `backend/fallback.py`: basic fill-in-the-blank quiz with **no AI**, used when the AI server is down.
+- `frontend/`: one page, plain HTML/CSS/JS.
+
+## When something goes wrong
+
+| Problem | What happens |
+|---|---|
+| Notes empty, too short (<300 characters) or mostly symbols | Clear message; your notes stay in the box |
+| AI server offline or model missing | Warning; "Try again" or "Make a basic quiz (no AI)" |
+| AI returns broken output | One automatic retry; then a clear error |
+| AI question not backed by the notes | Removed before you see it |
+
+## Limits (known)
+
+- The checker rejects quotes the AI reworded, even if the question is true (strict on purpose).
+- It checks that the correct answer is in the notes; it does not prove the wrong options are wrong.
+- Text only (paste). No PDF or images yet.
+
+## Credits and licences
+
+- [Ollama](https://github.com/ollama/ollama) (MIT) runs the model. Default model: Google **Gemma 4** (`gemma4:e4b`), used under the Gemma terms; also tested: Qwen3 8B (Apache-2.0), Llama 3.2 3B (Llama 3.2 Community License).
+- FastAPI, Uvicorn, httpx, python-dotenv (open-source Python libraries, see `pyproject.toml`).
+- Sample notes in `samples/` were written for this project.
+- Built with help from Claude Code (AI coding assistant), directed and checked by Jayden. See the Devpost page for the AI-use disclosure.
