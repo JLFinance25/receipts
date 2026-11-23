@@ -14,6 +14,8 @@ STOP = set(
     "should may might has have had there their they them he she his her we our you your i".split()
 )
 
+QUOTE_MIN_KEYWORDS = 3  # a quote with fewer key words matches almost anywhere, so it proves nothing
+QUOTE_MAX_CHARS = 700   # the prompt asks for one or two sentences; a page-long "quote" proves nothing
 QUOTE_MIN = 0.80   # share of the quote's key words that must appear in one passage of the notes
 ANSWER_MIN = 0.50  # share of the correct answer's key words that must appear in that passage
 
@@ -39,14 +41,62 @@ class Sentence:
     text: str
 
 
+# Short forms whose full stop does NOT end a sentence ("e.g.", "U.S.", "McCulloch v. Maryland", "10th Amend.").
+ABBREV = set(
+    "e.g i.e u.s u.k d.c a.m p.m vs v mr ms mrs dr st no amend sec art ch fig approx ca jr sr gov govt natl "
+    "dept inc co p pp cf est jan feb mar apr jun jul aug sep sept oct nov dec".split()
+)
+_BULLET = re.compile(r"^(?:[\s\-*\u2022>=~+]+|#{2,}\s*|\d{1,2}[.)]\s+|[a-zA-Z][.)]\s+)+")
+
+
+def _ends_sentence(line: str, i: int) -> bool:
+    """Is the '.', '!' or '?' at line[i] the end of a sentence?"""
+    nxt = line[i + 1 : i + 2]
+    if nxt and not nxt.isspace() and nxt not in "\"')]\u201d\u2019":
+        return False  # "109.5", "U.S", "e.g.,"
+    if line[i + 1 :].lstrip("\"')]\u201d\u2019")[:1] in (":", ";", ","):
+        return False  # "(NOT the same!!):"
+    if line[i] != ".":
+        return True
+    m = re.search(r"([A-Za-z][A-Za-z.]*)$", line[:i])
+    tok = m.group(1).lower() if m else ""
+    if tok in ABBREV or (len(tok) == 1 and m and m.group(1).isupper()):
+        return False  # "e.g.", "U.S.", "J. Smith"
+    rest = line[i + 1 :].lstrip("\"')]\u201d\u2019 \t")
+    return not (rest[:1].islower())  # "etc. and" keeps going
+
+
 def split_sentences(notes: str) -> list[Sentence]:
-    """Sentences (and bullet lines) with their character positions in the original notes."""
+    """Sentences (and bullet lines) with their character positions in the original notes.
+
+    Every line break is a boundary. Bullet marks ("- ", "* ", "1) ") and "=== heading ===" fences are left out of
+    the sentence, so notes[start:end] == text always holds."""
     out: list[Sentence] = []
-    for m in re.finditer(r"[^\n.!?]+(?:[.!?]+|$)", notes, flags=re.M):
-        txt = m.group(0)
-        if txt.strip():
-            lead = len(txt) - len(txt.lstrip())
-            out.append(Sentence(m.start() + lead, m.end(), txt.strip()))
+    pos = 0
+    for line in notes.split("\n"):
+        base = pos
+        pos += len(line) + 1
+        m = _BULLET.match(line)
+        lo = m.end() if m else 0
+        hi = len(line.rstrip().rstrip("=~-_*").rstrip()) if re.search(r"[=~_*-]{3,}\s*$", line) else len(line.rstrip())
+        seg_start = lo
+        i = lo
+        while i < hi:
+            if line[i] in ".!?" and _ends_sentence(line, i):
+                j = i + 1
+                while j < hi and line[j] in ".!?\"')]\u201d\u2019":
+                    j += 1
+                if line[seg_start:j].strip():
+                    out.append(Sentence(base + seg_start, base + j, line[seg_start:j]))
+                while j < hi and line[j].isspace():
+                    j += 1
+                seg_start = i = j
+            else:
+                i += 1
+        tail = line[seg_start:hi]
+        if tail.strip():
+            lead = len(tail) - len(tail.lstrip())
+            out.append(Sentence(base + seg_start + lead, base + hi, tail.strip()))
     return out
 
 
@@ -88,19 +138,24 @@ def check_question(q: dict, notes: str, sents: list[Sentence] | None = None) -> 
     sents = sents if sents is not None else split_sentences(notes)
     reasons: list[str] = []
 
-    question = str(q.get("question", "")).strip()
-    options = [str(o).strip() for o in q.get("options", [])]
+    question = q.get("question")
+    question = question.strip() if isinstance(question, str) else ""
+    raw_options = q.get("options")
+    options = [str(o).strip() for o in raw_options] if isinstance(raw_options, (list, tuple)) else []
     idx = q.get("answer_index")
-    quote = str(q.get("source_quote", "")).strip()
+    quote = q.get("source_quote")
+    quote = quote.strip() if isinstance(quote, str) else ""
 
     # 1. shape
     if not question:
         reasons.append("empty question")
     if len(options) != 4:
         reasons.append(f"needs 4 options, got {len(options)}")
+    if any(not o for o in options):
+        reasons.append("empty option")
     if len({norm(o) for o in options}) != len(options):
         reasons.append("duplicate options")
-    if not isinstance(idx, int) or not (0 <= idx < len(options)):
+    if not isinstance(idx, int) or isinstance(idx, bool) or not (0 <= idx < len(options)):
         reasons.append("answer index out of range")
         idx = None
     if reasons:
@@ -109,7 +164,11 @@ def check_question(q: dict, notes: str, sents: list[Sentence] | None = None) -> 
     answer = options[idx]
 
     # 2. the quote must really be in the notes
+    if len(quote) > QUOTE_MAX_CHARS:
+        return Check(False, [f"source quote too long ({len(quote)} characters; copy one or two sentences)"])
     span = find_exact(notes, quote)
+    if not span and len(key_words(quote)) < QUOTE_MIN_KEYWORDS:
+        return Check(False, ["source quote too short to check against the notes"])
     if span:
         qscore, passage = 1.0, notes[span[0] : span[1]]
         # widen the passage to whole sentences for the answer check and highlight

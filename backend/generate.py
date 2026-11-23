@@ -30,11 +30,11 @@ class NotesProblem(ValueError):
 
 
 def validate_notes(notes: str) -> str:
-    notes = (notes or "").replace("\r\n", "\n").strip()
+    notes = str(notes or "").replace("\r\n", "\n").replace("\r", "\n").replace("\x00", "").strip()
     if not notes:
         raise NotesProblem("Paste some notes first.")
     letters = sum(c.isalpha() for c in notes)
-    if letters < 0.5 * len(notes.replace(" ", "").replace("\n", "")):
+    if letters < 0.5 * sum(not c.isspace() for c in notes):
         raise NotesProblem("These notes look like mostly numbers or symbols, not readable text. Paste text notes.")
     if len(notes) < MIN_CHARS:
         raise NotesProblem(
@@ -46,21 +46,36 @@ def validate_notes(notes: str) -> str:
 
 
 def chunks(notes: str) -> list[tuple[int, str]]:
-    """Split long notes on paragraph breaks into ~CHUNK_CHARS pieces so questions cover the whole document."""
+    """Split long notes on line breaks into ~CHUNK_CHARS pieces so questions cover the whole document.
+    A single huge line (a pasted wall of text) is cut at sentence ends or spaces. Pieces are back to back, so
+    joined together they give the notes again."""
     if len(notes) <= CHUNK_CHARS:
         return [(0, notes)]
-    out, start, cur = [], 0, 0
-    paras = notes.split("\n")
+    cuts: list[int] = []  # places where a piece may end
     pos = 0
-    for p in paras:
-        end = pos + len(p) + 1
-        if end - start > CHUNK_CHARS and cur > start:
-            out.append((start, notes[start:cur]))
-            start = cur
-        cur = end
-        pos = end
+    for line in notes.split("\n"):
+        line_end = pos + len(line) + 1
+        if len(line) > CHUNK_CHARS:
+            i = pos
+            while line_end - i > CHUNK_CHARS:
+                window = notes[i : i + CHUNK_CHARS]
+                k = max(window.rfind(". "), window.rfind("? "), window.rfind("! "))
+                k = k + 2 if k > CHUNK_CHARS // 2 else (window.rfind(" ") + 1 or CHUNK_CHARS)
+                i += k
+                cuts.append(i)
+        cuts.append(min(line_end, len(notes)))
+        pos = line_end
+    out, start, prev = [], 0, 0
+    for c in cuts:
+        if c - start > CHUNK_CHARS and prev > start:
+            out.append((start, notes[start:prev]))
+            start = prev
+        prev = c
     out.append((start, notes[start:]))
-    return out
+    out = [(o, t) for o, t in out if t.strip()]
+    if len(out) > 1 and len(out[-1][1]) < 500:  # a tiny last piece is not worth its own questions
+        out[-2:] = [(out[-2][0], notes[out[-2][0]:])]
+    return out or [(0, notes)]
 
 
 def _ask(text: str, n: int, model: str | None, avoid: list[str], seed: int) -> list[dict]:

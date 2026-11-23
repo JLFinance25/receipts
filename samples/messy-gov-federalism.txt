@@ -1,0 +1,38 @@
+AP GOV - UNIT 1 - FEDERALISM  (ms. rahman, period 4)
+
+WHAT IS FEDERALISM??
+- power is split between the national govt + the states. NOT all in one place
+- the opposite = unitary system (all power in the central govt, e.g. France, Japan)  <- compare these on the FRQ
+- Constitution doesnt use the word "federalism" tho. its just the structure
+
+Articles of Confederation (1781-1789) = too weak natl govt. couldnt tax, no president, no national court. Each state had 1 vote. Amending needed all 13 states to agree -> basically never happened. Shays' Rebellion (1786-87) in Mass. showed the problem -> Constitutional Convention 1787 in Philadelphia.
+
+DELEGATED / RESERVED / CONCURRENT powers
+* delegated (aka enumerated, expressed) = powers given to Congress in Art. I, Sec. 8 -> coin money, declare war, regulate interstate commerce, raise an army
+* reserved = left to the states by the 10th Amendment. ex: running elections, issuing licenses, public school systems, local police
+* concurrent = BOTH levels can do it -> taxing, building roads, setting up courts, borrowing money
+* implied powers = Necessary and Proper Clause (the "elastic clause"), Art. I Sec. 8 clause 18
+
+KEY SUPREME COURT CASES (know these 4 for the exam!!)
+1. McCulloch v. Maryland (1819) - Maryland tried to tax the national bank. Court (Marshall) said: Congress CAN create a bank (implied powers) and states can't tax it. Supremacy Clause wins. -> expanded natl power
+2. Gibbons v. Ogden (1824) - commerce clause. Congress controls interstate commerce, incl. navigation. Broad reading of "commerce"
+3. U.S. v. Lopez (1995) - Gun-Free School Zones Act struck down. Possessing a gun near school isnt "commerce" so Congress went too far. First time in ~60 yrs the Court limited the commerce clause. -> pro-state
+4. Printz v. U.S. (1997) - feds cant force local sheriffs to run background checks (10th Amend.)
+
+Supremacy Clause = Art. VI. Fed law beats state law when they conflict. Also the Full Faith and Credit Clause (Art IV) = states have to respect each others public acts + court rulings, e.g. a marriage license or a driver's license.
+
+TYPES OF FEDERALISM (the "cake" thing)
+- Dual federalism = "layer cake". Separate lanes. National and state govts each stay in their own area. Roughly 1789 to the 1930s
+- Cooperative federalism = "marble cake". Levels work together + mix. Started w/ the New Deal (FDR, 1930s). Much of it is run thru grants
+- New federalism = Reagan/Nixon era -> push power BACK to the states. Block grants w/ fewer strings
+
+GRANTS (how fed govt $ reaches the states)
+categorical grants - money for a specific purpose, lots of strings attached (ex: a grant for highway repair that has to follow federal rules)
+block grants - bigger chunk for a broad area (ex: welfare -> TANF 1996) states decide how to spend it
+mandates - fed tells the states to do something, sometimes w/o $$ = "unfunded mandates". ex: Americans w/ Disabilities Act (1990)
+Also: the drinking age. Congress didnt order states to set it at 21, it threatened to cut highway $ (South Dakota v. Dole, 1987). Courts said OK.
+
+THINGS I STILL MIXED UP
+- reserved vs concurrent!! reserved = ONLY states. concurrent = both.
+- Lopez is about the COMMERCE clause not the 10th amd. (Printz is 10th)
+- ask ms r. whether 14th Amend. incorporation counts as federalism stuff too (prob yes bc it applies Bill of Rights to the states?)

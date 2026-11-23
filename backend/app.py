@@ -51,7 +51,10 @@ def samples():
 def quiz(body: QuizRequest):
     try:
         if body.basic:
-            return make_basic_quiz(validate_notes(body.notes), body.n)
+            result = make_basic_quiz(validate_notes(body.notes), body.n)
+            if not result["questions"]:
+                return JSONResponse({"error": "none_passed", "message": result["stats"]["note"], "dropped": []}, status_code=422)
+            return result
         result = make_quiz(body.notes, body.n)
     except NotesProblem as e:
         return JSONResponse({"error": "notes", "message": str(e)}, status_code=400)

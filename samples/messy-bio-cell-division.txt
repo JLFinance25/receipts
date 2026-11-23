@@ -1,0 +1,41 @@
+BIO - CELL DIVISION - ch 10/11 notes (test thurs!!)
+
+THE CELL CYCLE
+interphase (G1 -> S -> G2) then M phase (mitosis) then cytokinesis
+- G1 = cell grows, does its normal job
+- S = DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere
+- G2 = more growth, preps proteins for dividing
+- most of a cells life is in INTERPHASE, not dividing. Dividing is the short part.
+- checkpoints (G1, G2, M) check for DNA damage. Cancer = cells that ignore the checkpoints & keep dividing. p53 is a tumor suppressor protein that helps stop damaged cells.
+
+MITOSIS = 1 diploid cell -> 2 genetically IDENTICAL diploid cells. Used for growth, repair, + asexual reproduction in some organisms.
+PMAT (mnemonic):
+ P - prophase: chromosomes condense + become visible, nuclear envelope breaks down, spindle fibers form from the centrosomes
+ M - metaphase: chromosomes line up at the middle (metaphase plate). M = middle
+ A - anaphase: sister chromatids get pulled apart to opposite poles. A = apart
+ T - telophase: nuclear envelopes reform, chromosomes uncoil. 2 nuclei.
+ then cytokinesis = cytoplasm splits. In animal cells -> cleavage furrow pinches in. In plant cells -> a cell plate forms (they have a cell wall!)
+
+MEIOSIS = 1 diploid cell -> 4 haploid cells, each genetically DIFFERENT. Only happens in making gametes (sperm + egg). Two rounds of division (meiosis I and II) but DNA copied only ONCE.
+humans: 2n = 46, n = 23. So gametes have 23 chromosomes. Fertilization puts it back to 46.
+
+meiosis I = homologous chromosomes separate (this is what makes it haploid, the "reduction division")
+meiosis II = sister chromatids separate, looks like mitosis
+
+Where the variety comes from:
+1) crossing over - in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA. New combos of alleles
+2) independent assortment - in metaphase I, each pair lines up randomly -> 2^23 combos in humans, more than 8 million, from this alone
+3) random fertilization - which sperm meets which egg
+
+Mitosis vs Meiosis cheat sheet
+ # of divisions:   1 vs 2
+ # of daughter cells:  2 vs 4
+ daughter chromosome #: same as parent (2n) vs half (n)
+ genetically: identical vs unique
+ where: body (somatic) cells vs gonads
+ 
+Mistakes to avoid:
+- nondisjunction = chromosomes fail to separate in meiosis -> wrong number in the gamete. Down syndrome = 3 copies of chromosome 21 (trisomy 21).
+- DONT say "chromosomes" split in mitosis anaphase w/o saying SISTER CHROMATIDS
+- haploid does NOT mean 1 chromosome. its 1 SET (23 in us)
+- crossing over happens in meiosis I only, NOT mitosis

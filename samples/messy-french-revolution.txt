@@ -1,0 +1,61 @@
+WORLD HISTORY - FRENCH REVOLUTION (1789-1799) - unit review, mr. okafor
+(typed up from class + my reading, some of it is half sentences sorry)
+
+=== BEFORE 1789: WHY DID IT HAPPEN ===
+The Old Regime (Ancien Regime) = society split into 3 ESTATES
+ - 1st Estate = clergy (church officials). tiny %, owned a lot of land, paid few taxes
+ - 2nd Estate = nobility. also tiny %, also mostly exempt from major taxes
+ - 3rd Estate = everyone else, about 97-98% of people. Peasants, city workers, and the bourgeoisie (merchants, lawyers, doctors = middle class). They paid most of the taxes. Peasants also owed feudal dues to landlords + a tithe to the church
+Causes (not in order of importance, teacher said argue whichever u want on the essay):
+1) debt. France helped fund the American Revolution (1778-83) vs Britain -> huge war debt. Plus years of royal spending (Versailles!!)
+2) bad harvests 1788 -> bread prices shot up. Ordinary families spent most of their income on bread
+3) unfair tax system. the ones with the money didn't pay
+4) Enlightenment ideas -> Rousseau (general will, popular sovereignty), Voltaire (free speech, against church abuses), Montesquieu (separation of powers). Also the American example. The idea that govt gets its power from the people, not from God
+5) weak king. Louis XVI = indecisive. Queen Marie Antoinette = born in Austria, very unpopular, the "let them eat cake" quote is probably NOT something she said (no real evidence, UNVERIFIED who made it up, I think Rousseau wrote about a similar line before she came to France)
+
+Finance ministers tried to fix it: Turgot, Necker, Calonne. Nobles blocked reforms. Finally Louis XVI called the Estates-General in May 1789 (first meeting since 1614, so 175 years!). Big fight = voting by ORDER (each estate 1 vote -> 3rd estate always loses 2-1) vs voting by HEAD (3rd estate has way more people). Voting by order was the old rule.
+
+=== 1789 - THE FIRST STAGE ===
+- June 17, 1789: 3rd Estate declares itself the NATIONAL ASSEMBLY
+- June 20: Tennis Court Oath. locked out of their meeting hall, the deputies met on an indoor tennis court + swore not to disband until France had a constitution
+- July 14, 1789: STORMING OF THE BASTILLE. Paris crowd attacked the old fortress/prison looking for gunpowder + weapons. Only 7 prisoners inside. Symbol of royal tyranny. Now Bastille Day = French national holiday
+- Summer 1789 "the Great Fear": rumors of nobles' plots -> peasants attacked manor houses + burned feudal records
+- August 4, 1789: Assembly abolished feudal privileges (on paper)
+- August 26, 1789: Declaration of the Rights of Man and of the Citizen. "Men are born and remain free and equal in rights." Influenced by Enlightenment + the US Declaration of Independence. Guaranteed liberty, property, security, resistance to oppression. Equality before the law
+- October 5-6, 1789: Women's March on Versailles. thousands of Parisian women (market women) angry over bread prices marched ~12 miles to Versailles + forced the royal family to move to Paris (Tuileries Palace). Now the king was basically under the watch of Paris
+
+NOTE: Olympe de Gouges wrote the Declaration of the Rights of Woman and of the Female Citizen (1791). She was executed in 1793. Women still didn't get the vote -> in France women only got the vote in 1944.
+
+=== 1790-1792: CONSTITUTIONAL MONARCHY ===
+Civil Constitution of the Clergy (1790) = made priests into govt employees, elected by citizens. The Pope condemned it. Split the country: some priests refused to swear the oath ("refractory priests"). This turned lots of religious peasants against the revolution.
+Constitution of 1791 = limited monarchy. King keeps some power (veto, delay). Legislative Assembly makes laws.
+June 1791: FLIGHT TO VARENNES. royal family tried to sneak out of France in disguise, heading toward the Austrian border. They were recognized + caught near the town of Varennes, brought back to Paris. Huge loss of trust. People now thought the king would side with foreign enemies.
+April 1792: France declares war on Austria (then Prussia joins in). Early on the French army did BADLY.
+August 10, 1792: crowd stormed the Tuileries, king imprisoned. September 1792: the monarchy was abolished and France became a republic. The new body = National Convention.
+September massacres 1792 - mobs killed prisoners in Paris, around 1,200+ people (rough number, sources differ)
+
+=== 1792-1794: RADICAL PHASE + THE TERROR ===
+- Louis XVI was tried for treason, found guilty, and guillotined on January 21, 1793.
+- Marie Antoinette executed October 16, 1793.
+- Factions: Girondins (more moderate, mostly from the provinces) vs Jacobins (radical, Paris-based). The Mountain = radical Jacobin group in the Convention. Led by Maximilien Robespierre. Sans-culottes = working-class Parisian radicals (no fancy knee-breeches).
+- Committee of Public Safety (est. April 1793) = a small group running the war + the govt. Robespierre was its most famous member. Basically a dictatorship in a crisis
+- Revolt in the Vendee (west France, 1793) = peasant/Catholic revolt against the Revolution + the military draft (levee en masse = mass conscription, Aug 1793, every able-bodied man to serve in the army). VERY brutal repression, tens of thousands of deaths
+- Law of Suspects (Sept 1793) -> anyone could be arrested for being suspected of opposing the Revolution
+- REIGN OF TERROR (roughly Sept 1793 - July 1794): Revolutionary Tribunal. Estimated ~16,000 official death sentences by guillotine, and many more died in prisons or w/o trial (numbers vary by source, UNVERIFIED exact total). Victims were from ALL classes - lots of peasants + workers too, not only nobles
+- The govt also pushed "de-Christianization" + a new revolutionary calendar (10-day weeks, year 1 = 1792) and the metric system started in this era. Cult of the Supreme Being (Robespierre's idea of a state religion, 1794)
+- July 27-28, 1794 (9-10 Thermidor in the new calendar): Robespierre was arrested and guillotined the next day. Terror ends. Called the THERMIDORIAN REACTION
+
+=== 1795-1799: THE DIRECTORY + NAPOLEON ===
+New constitution 1795 -> Directory = 5 directors + 2 chamber legislature. Was meant to avoid both a king and a dictator. But it was corrupt, unstable, ran on wars + rigged elections. Inflation was bad too.
+Napoleon Bonaparte = an artillery officer from Corsica. Rose up after he crushed a royalist uprising in Paris (1795) and won victories in Italy (1796-97). Campaign in Egypt (1798-99).
+Coup of 18 Brumaire (Nov 9, 1799): Napoleon + allies (Sieyes was one) overthrew the Directory -> Consulate, Napoleon = First Consul. Many historians use this date as the END of the Revolution. In 1804 he crowned himself Emperor.
+Napoleonic Code (1804) = unified civil law. Equality before law for men, protected property, ended feudal privileges. BUT it limited women's rights.
+
+=== BIG IDEAS / LEGACY (for essay) ===
+- popular sovereignty, nationalism, and the idea of citizens rather than subjects spread across Europe + Latin America
+- the end of feudalism + legal privilege in France
+- cycle: moderate -> radical -> reaction -> strongman. People compare it to Russia in 1917
+- the motto "Liberte, Egalite, Fraternite" (liberty, equality, brotherhood)
+- Haitian Revolution (1791-1804) was inspired partly by the Rights of Man; enslaved people in Saint-Domingue (led by Toussaint Louverture) fought for freedom and Haiti became independent in 1804. Slavery was abolished in French colonies in 1794 by the Convention, then Napoleon tried to bring it back in 1802.
+
+STUDY PLAN: flashcards for dates (Jul 14 1789, Aug 26 1789, Jun 1791, Jan 1793, Jul 1794, Nov 1799). Practice DBQ w/ the Rights of Man doc. Ask Mr O if "the Great Fear" will be on the test.

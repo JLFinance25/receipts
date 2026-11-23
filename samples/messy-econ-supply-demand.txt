@@ -1,0 +1,51 @@
+ECON 101 - SUPPLY & DEMAND notes  (ch.3-4)
+
+*** DEMAND ***
+Law of demand: price UP -> quantity demanded DOWN (ceteris paribus = "all else equal"). Demand curve slopes downward.
+Why? 1) substitution effect (buy something cheaper instead) 2) income effect (higher price = you feel poorer)
+
+Shifts in demand (NOT the same as moving along the curve!!):
+- income (normal goods: income up -> demand up. INFERIOR goods = opposite, e.g. instant ramen, bus rides)
+- tastes / trends
+- prices of related goods: substitutes (coke/pepsi) -> if pepsi price rises, demand for coke rises. complements (printers + ink) -> if printer price rises, demand for ink falls
+- expectations
+- # of buyers
+Mnemonic: TRIBE = Tastes, Related goods, Income, Buyers (number), Expectations
+
+*** SUPPLY ***
+Law of supply: price UP -> quantity supplied UP. Supply curve slopes UPWARD.
+Shifters: input costs (wages, materials), technology, # of sellers, taxes + subsidies, expectations
+- tech improves -> cost down -> supply shifts RIGHT (increase)
+- a new tax on producers -> supply shifts LEFT (decrease)
+
+EQUILIBRIUM
+where Qd = Qs. The market clearing price. Ex: if at $6 buyers want 80 slices but sellers only offer 50 -> SHORTAGE of 30 -> price gets bid up.
+Surplus = price too HIGH, Qs > Qd, sellers cut prices.
+Shortage = price too LOW, Qd > Qs.
+
+What happens to equilibrium when curves shift (4 cases):
+ demand up  -> P up, Q up
+ demand down -> P down, Q down
+ supply up (right) -> P down, Q up
+ supply down (left) -> P up, Q down
+if BOTH shift at once u can only tell one of P or Q for sure, the other is ambiguous. (ex: demand up + supply up -> Q definitely up, P unclear)
+
+PRICE CONTROLS
+- price ceiling = legal MAX price. Only matters if set BELOW equilibrium -> causes shortage. Ex: rent control
+- price floor = legal MIN price. Only matters if ABOVE equilibrium -> causes surplus. Ex: minimum wage (surplus of labor = unemployment, at least in the basic model, economists still argue about the real size of the effect)
+- a ceiling set ABOVE equilibrium does nothing (non-binding)
+
+ELASTICITY
+Price elasticity of demand (PED) = %change in Qd / %change in price
+ > 1 elastic (buyers react a lot) | < 1 inelastic | = 1 unit elastic
+- more substitutes -> more elastic. Necessities (insulin, gas short-term) -> inelastic
+- Total revenue rule: if demand is elastic and u raise price, revenue FALLS. If inelastic and u raise price, revenue RISES.
+- we use the midpoint formula so the answer is same going up or down
+
+Other terms to remember:
+ consumer surplus = what buyers WOULD pay minus what they DID pay
+ producer surplus = price received minus the lowest price the seller would accept
+ deadweight loss = lost gains from trades that dont happen (from taxes or price controls)
+ opportunity cost = the next best thing you give up
+
+TODO: practice drawing graphs. Label axes (P on vertical, Q on horizontal) or lose points
