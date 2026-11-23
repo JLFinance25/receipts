@@ -46,10 +46,12 @@ def main():
         for r in json.loads(f.read_text()):
             if r["model"] == a.model:
                 rescore(r)
-                failed += [(r["sample"], q) for q in r["questions"] if not q["check"]["ok"]]
+                failed += [(r["sample"], q) for q in r["questions"] if not q["check"]["ok"]
+                           and not all(x.startswith(("needs 4 options", "duplicate options", "empty question", "answer index"))
+                                       for x in q["check"]["reasons"])]  # format-only removals are obvious, skip
     pick, per = [], {}
     for s, q in passed:
-        if per.get(s, 0) < 5:
+        if per.get(s, 0) < 3:  # 3 per note keeps the sheet to ~25 min
             pick.append((s, q))
             per[s] = per.get(s, 0) + 1
     L = [f"# Hand-check (source: eval/results/{latest.name}, model {a.model})", "",
