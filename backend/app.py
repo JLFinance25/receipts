@@ -22,6 +22,13 @@ SAMPLES = ROOT / "samples"
 
 app = FastAPI(title="Receipts")
 
+_WORDS = {"us": "US", "bio": "Biology", "chem": "Chemistry", "econ": "Economics", "gov": "Government"}
+
+
+def _title(stem: str) -> str:
+    """'messy-gov-federalism' -> 'Messy Government Federalism'; keeps short forms readable."""
+    return " ".join(_WORDS.get(w, w.capitalize()) for w in stem.split("-"))
+
 
 class QuizRequest(BaseModel):
     notes: str
@@ -42,7 +49,7 @@ def status():
 @app.get("/api/samples")
 def samples():
     return [
-        {"id": p.stem, "title": p.stem.replace("-", " ").title(), "text": p.read_text()}
+        {"id": p.stem, "title": _title(p.stem), "text": p.read_text()}
         for p in sorted(SAMPLES.glob("*.txt"))
     ]
 
