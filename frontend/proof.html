@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Receipts: how we test it</title>
-<link rel="stylesheet" href="/static/style.css?v=4">
+<link rel="stylesheet" href="/static/style.css?v=5">
 </head>
 <body>
 <header class="top">
@@ -27,8 +27,8 @@
   </section>
 
   <section class="card">
-    <h2>Caught: questions a student would have seen without the checker</h2>
-    <p class="muted small">The AI marked the struck-out answer as correct. The checker compared it with the sentence the notes actually contain and removed the question.</p>
+    <h2>Removed: questions a student would have seen without the checker</h2>
+    <p class="muted small">The AI marked the struck-out answer as correct. The checker compared it with the sentence the notes actually contain and removed the question. A person then marks whether each removal was right.</p>
     <div id="caught" class="caught"></div>
   </section>
 
@@ -50,13 +50,13 @@
     <h2>Limits we found</h2>
     <ul class="limits">
       <li>The checker compares words, not meaning. If a wrong option uses the same words as the source sentence, it can slip through. The planted-error test measures how often.</li>
-      <li>It rejects quotes the AI reworded heavily, even when the question is fine. That costs a little speed, never accuracy.</li>
+      <li>It can remove a good question. It rejects quotes the AI reworded heavily, and it cannot see word order, so "absorbs green, reflects red" looks the same as "absorbs red, reflects green". That costs a little speed, not accuracy.</li>
       <li>It checks the marked answer, not whether every wrong option is really wrong.</li>
       <li>Pass rates above are the checker grading the AI. The honest accuracy number is the person's hand-check.</li>
     </ul>
   </section>
 </main>
 <footer class="foot muted small">Test files: <code>eval/results/</code>, <code>eval/planted.json</code>, <code>eval/HAND-CHECK.md</code>. Rebuild this page's data with <code>uv run python eval/make_proof.py</code>.</footer>
-<script src="/static/proof.js?v=4"></script>
+<script src="/static/proof.js?v=5"></script>
 </body>
 </html>

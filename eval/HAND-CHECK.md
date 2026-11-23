@@ -35,6 +35,8 @@ Mark **Right?** Y if the marked answer is correct according to the notes AND onl
 | 1 | messy-chem-bonding | What characteristic describes metallic bonds? | Electrons are shared unequally between two nonmetals | correct answer not supported by the quoted passage (match 17%) |  |  |
 | 2 | messy-chem-bonding | What determines the shape of a molecule according to VSEPR theory? | The electronegativity difference between the bonded atoms | correct answer not supported by the quoted passage (match 0%) |  |  |
 | 3 | messy-chem-bonding | What determines the shape of a molecule according to VSEPR theory? | the electronegativity difference between the atoms involved | correct answer not supported by the quoted passage (match 0%) |  |  |
-| 4 | psychology-memory | What does chunking allow people to do regarding short-term memory? | improve memory more than simply rereading notes | correct answer not supported by the quoted passage (match 33%) |  |  |
+| 4 | biology-photosynthesis | What is the role of chlorophyll in relation to leaf color? | It is a pigment that absorbs mostly red and blue light and reflects green light. | a different option fits the notes better than the marked answer (It absorbs green light and reflects red and blue light.) |  |  |
+| 5 | psychology-memory | What does chunking allow people to do regarding short-term memory? | improve memory more than simply rereading notes | correct answer not supported by the quoted passage (match 33%) |  |  |
+| 6 | psychology-memory | When old information makes it harder to learn new information, this is an example of what type of interference? | retroactive interference | a different option fits the notes better than the marked answer (proactive interference) |  |  |
 
 Checked by: ______  Date: ______

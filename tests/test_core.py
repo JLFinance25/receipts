@@ -118,3 +118,17 @@ def test_basic_quiz_all_samples_no_crash():
     for p in (Path(__file__).parent.parent / "samples").glob("*.txt"):
         r = make_basic_quiz(p.read_text(), 5)
         assert len(r["questions"]) >= 3, p.name
+
+
+def test_swapped_answer_key_is_caught():
+    # Real case from the Nov 22 eval: the AI marked "retroactive" but the notes say "proactive".
+    notes = ("Interference explains a lot of forgetting. Proactive interference happens when old information "
+             "makes it harder to learn new information. Retroactive interference is the opposite.")
+    q = {"question": "When old information makes it harder to learn new information, this is what type of interference?",
+         "options": ["working memory", "retroactive interference", "retrieval", "proactive interference"],
+         "answer_index": 1,
+         "source_quote": "Proactive interference happens when old information makes it harder to learn new information."}
+    c = check_question(q, notes)
+    assert not c.ok and any("fits the notes better" in r for r in c.reasons)
+    q["answer_index"] = 3
+    assert check_question(q, notes).ok

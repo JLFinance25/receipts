@@ -187,6 +187,15 @@ def check_question(q: dict, notes: str, sents: list[Sentence] | None = None) -> 
         ascore = len(ak & key_words(passage)) / len(ak)
         if ascore < ANSWER_MIN:
             reasons.append(f"correct answer not supported by the quoted passage (match {ascore:.0%})")
+        else:
+            # 3b. no wrong option may fit the passage BETTER than the marked answer (catches swapped answer keys,
+            # e.g. "retroactive" marked when the notes say "proactive"). Ties are allowed.
+            pk = key_words(passage)
+            for j, o in enumerate(options):
+                ok_ = key_words(o)
+                if j != idx and ok_ and len(ok_ & pk) / len(ok_) > ascore:
+                    reasons.append(f"a different option fits the notes better than the marked answer ({o[:60]})")
+                    break
     else:
         ascore = 1.0  # e.g. "True"; nothing to compare
 

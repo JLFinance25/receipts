@@ -8,7 +8,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from backend.verify import check_question  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 
@@ -21,8 +25,17 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default="gemma4:e4b")
     a = ap.parse_args()
+    samples = ROOT.parent / "samples"
+
+    def rescore(r):  # use the CURRENT checker, not the verdict stored at eval time
+        text = (samples / f"{r['sample']}.txt").read_text()
+        for q in r["questions"]:
+            c = check_question(q, text)
+            q["check"] = {"ok": c.ok, "reasons": c.reasons}
+        return r
+
     latest = sorted((ROOT / "results").glob("*.json"))[-1]
-    runs = [r for r in json.loads(latest.read_text()) if r["model"] == a.model]
+    runs = [rescore(r) for r in json.loads(latest.read_text()) if r["model"] == a.model]
     passed, failed = [], []
     for r in runs:
         for q in r["questions"]:
@@ -32,6 +45,7 @@ def main():
     for f in sorted((ROOT / "results").glob("*.json")):
         for r in json.loads(f.read_text()):
             if r["model"] == a.model:
+                rescore(r)
                 failed += [(r["sample"], q) for q in r["questions"] if not q["check"]["ok"]]
     pick, per = [], {}
     for s, q in passed:

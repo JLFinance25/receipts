@@ -33,7 +33,7 @@ def main():
                 continue
             for q in r["questions"]:
                 k = q.get("question", "")
-                if q["check"]["ok"] and k not in seen:
+                if k not in seen and check_question(q, notes[r["sample"]]).ok:  # passes the CURRENT checker
                     seen.add(k)
                     base.append((r["sample"], q))
     cases = []

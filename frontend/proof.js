@@ -41,6 +41,7 @@ fetch("/static/proof.json", { cache: "no-store" }).then((r) => r.json()).then((d
     <article class="caught-item">
       <p class="cq">${esc(c.question)}</p>
       <p class="ai-said"><span class="lbl">AI's answer</span> <s>${esc(c.ai_answer)}</s></p>
+      <p class="lbl">Person's check: ${esc(c.person)}</p>
       <div class="receipt"><span class="receipt-label">What the notes say · ${esc(c.note)}</span><blockquote>${esc(c.notes_say || c.quote)}</blockquote></div>
     </article>`).join("") : `<p class="muted">No questions were removed in these runs.</p>`;
 }).catch(() => { $("caught").innerHTML = `<p class="muted">Could not load proof.json. Run <code>uv run python eval/make_proof.py</code>.</p>`; });

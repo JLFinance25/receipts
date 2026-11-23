@@ -6,7 +6,11 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from backend.verify import check_question  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "frontend" / "proof.json"
@@ -25,6 +29,7 @@ def hand_check():
     if not p.exists():
         return None
     a_right = a_marked = b_right = b_marked = 0
+    verdicts = {}  # removed question text -> "y"/"n" (was the checker right to remove it?)
     part = None
     for line in p.read_text().splitlines():
         if line.startswith("## A"):
@@ -39,9 +44,10 @@ def hand_check():
                     a_marked += 1
                     a_right += mark.startswith("y")
                 else:
+                    verdicts[cells[2]] = mark[:1]
                     b_marked += 1
                     b_right += mark.startswith("y")
-    return {"kept_marked": a_marked, "kept_right": a_right, "removed_marked": b_marked, "removed_right": b_right}
+    return {"verdicts": verdicts, "kept_marked": a_marked, "kept_right": a_right, "removed_marked": b_marked, "removed_right": b_right}
 
 
 def main():
@@ -49,6 +55,14 @@ def main():
     for f in sorted((ROOT / "results").glob("*.json")):
         for r in json.loads(f.read_text()):
             r["file"] = f.stem
+            # re-score every stored raw question with the CURRENT checker, so the page matches today's code
+            sp = SAMPLES / f"{r['sample']}.txt"
+            if sp.exists():
+                text = sp.read_text()
+                for q in r["questions"]:
+                    c = check_question(q, text)
+                    q["check"] = {"ok": c.ok, "reasons": c.reasons, "span": list(c.span) if c.span else None}
+                r["passed"] = sum(q["check"]["ok"] for q in r["questions"])
             runs.append(r)
 
     # model comparison: the run file that tested more than one model
@@ -88,6 +102,10 @@ def main():
     if pp.exists():
         planted = json.loads(pp.read_text()).get("summary")
 
+    hc = hand_check()
+    for c in caught:
+        v = (hc or {}).get("verdicts", {}).get(c["question"].strip().lower().replace("|", "/"))
+        c["person"] = {"y": "right to remove", "n": "wrong to remove"}.get(v, "not checked yet")
     out = {
         "model": MODEL,
         "comparison_run": cmp_file,
@@ -95,7 +113,7 @@ def main():
         "raw": {"runs": len(g_runs), "questions": total, "passed": passed, "removed": total - passed,
                 "files": sorted({r["file"] for r in g_runs})},
         "caught": caught,
-        "hand_check": hand_check(),
+        "hand_check": hc,
         "planted": planted,
     }
     OUT.write_text(json.dumps(out, indent=1))
