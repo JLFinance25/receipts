@@ -26,7 +26,13 @@ def main():
     passed, failed = [], []
     for r in runs:
         for q in r["questions"]:
-            (passed if q["check"]["ok"] else failed).append((r["sample"], q))
+            if q["check"]["ok"]:
+                passed.append((r["sample"], q))
+    # part B: every question the checker removed, across ALL eval runs for this model (more evidence)
+    for f in sorted((ROOT / "results").glob("*.json")):
+        for r in json.loads(f.read_text()):
+            if r["model"] == a.model:
+                failed += [(r["sample"], q) for q in r["questions"] if not q["check"]["ok"]]
     pick, per = [], {}
     for s, q in passed:
         if per.get(s, 0) < 5:
@@ -40,7 +46,7 @@ def main():
          "| # | Note | Question | Marked answer | Right? | Useful? | Comment |", "|---|---|---|---|---|---|---|"]
     for i, (s, q) in enumerate(pick, 1):
         L.append(f"| {i} | {s} | {cell(q['question'])} | {cell(q['options'][q['answer_index']])} |  |  |  |")
-    L += ["", "## B. Questions the checker REMOVED (was the checker right?)", "",
+    L += ["", "## B. Questions the checker REMOVED, from all eval runs (was the checker right?)", "",
           "| # | Note | Question | Marked answer | Checker's reason | Checker right to remove? | Comment |",
           "|---|---|---|---|---|---|---|"]
     for i, (s, q) in enumerate(failed, 1):
