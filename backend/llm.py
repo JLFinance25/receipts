@@ -28,7 +28,7 @@ QUESTION_SCHEMA = {
                 "type": "object",
                 "properties": {
                     "question": {"type": "string"},
-                    "options": {"type": "array", "items": {"type": "string"}},
+                    "options": {"type": "array", "items": {"type": "string"}, "minItems": 4, "maxItems": 4},
                     "answer_index": {"type": "integer"},
                     "source_quote": {"type": "string"},
                     "explanation": {"type": "string"},

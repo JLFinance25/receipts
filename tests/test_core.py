@@ -132,3 +132,15 @@ def test_swapped_answer_key_is_caught():
     assert not c.ok and any("fits the notes better" in r for r in c.reasons)
     q["answer_index"] = 3
     assert check_question(q, notes).ok
+
+
+def test_fifth_option_is_trimmed(monkeypatch):
+    # Nov 23 eval: on the econ notes the model sometimes returned 5 options. Keep the marked one + 3 others.
+    q = {"question": "Q?", "options": ["a", "b", "c", "d", "e"], "answer_index": 4, "source_quote": "x", "explanation": "y"}
+    monkeypatch.setattr(llm, "chat_json", lambda *a, **k: {"questions": [dict(q)]})
+    out = generate._ask("notes", 1, None, [], 0)[0]
+    assert len(out["options"]) == 4 and out["options"][out["answer_index"]] == "e"
+    q2 = dict(q, answer_index=1)
+    monkeypatch.setattr(llm, "chat_json", lambda *a, **k: {"questions": [dict(q2)]})
+    out = generate._ask("notes", 1, None, [], 0)[0]
+    assert len(out["options"]) == 4 and out["options"][out["answer_index"]] == "b"

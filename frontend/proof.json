@@ -25,13 +25,15 @@
   }
  ],
  "raw": {
-  "runs": 20,
-  "questions": 100,
-  "passed": 94,
-  "removed": 6,
+  "runs": 36,
+  "questions": 180,
+  "passed": 165,
+  "removed": 15,
+  "format_removed": 5,
   "files": [
    "20261122-1820",
-   "20261122-2034"
+   "20261122-2034",
+   "20261123-0644"
   ]
  },
  "caught": [
@@ -94,6 +96,46 @@
    "notes_say": "Proactive interference happens when old information makes it harder to learn new information.",
    "reason": "a different option fits the notes better than the marked answer (proactive interference)",
    "person": "not checked yet"
+  },
+  {
+   "note": "history-us-constitution",
+   "run": "20261123-0644",
+   "question": "What was a key limitation of the Articles of Confederation regarding economic matters?",
+   "ai_answer": "Congress could not establish a national court system",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "notes_say": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "reason": "a different option fits the notes better than the marked answer (Congress could not regulate trade between states)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-bio-cell-division",
+   "run": "20261123-0644",
+   "question": "What is the primary difference in the number of divisions between Mitosis and Meiosis?",
+   "ai_answer": "Mitosis has one division, whereas Meiosis has two rounds of division.",
+   "quote": "# of divisions: 1 vs 2",
+   "notes_say": "# of divisions:   1 vs 2",
+   "reason": "correct answer not supported by the quoted passage (match 0%)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-french-revolution",
+   "run": "20261123-0644",
+   "question": "What was the primary issue regarding the tax system in the Old Regime?",
+   "ai_answer": "The 3rd Estate paid most of the taxes, while those with money didn't pay.",
+   "quote": "unfair tax system. the ones with the money didn't pay",
+   "notes_say": "unfair tax system. the ones with the money didn't pay",
+   "reason": "correct answer not supported by the quoted passage (match 33%)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-french-revolution",
+   "run": "20261123-0644",
+   "question": "What was the main difference between voting by ORDER and voting by HEAD during the Estates-General?",
+   "ai_answer": "Voting by order meant each estate received one vote, causing the 3rd estate to always lose 2-1.",
+   "quote": "Big fight = voting by ORDER (each estate 1 vote -> 3rd estate always loses 2-1) vs voting by HEAD (3rd estate has way more people).",
+   "notes_say": "Big fight = voting by ORDER (each estate 1 vote -> 3rd estate always loses 2-1) vs voting by HEAD (3rd estate has way more people).",
+   "reason": "a different option fits the notes better than the marked answer (Voting by head allowed the 3rd estate to always lose 2-1.)",
+   "person": "not checked yet"
   }
  ],
  "hand_check": {
@@ -105,16 +147,16 @@
  },
  "planted": {
   "wrong_key": {
-   "cases": 84,
-   "caught": 80
+   "cases": 146,
+   "caught": 140
   },
   "fake_quote": {
-   "cases": 84,
-   "caught": 84
+   "cases": 146,
+   "caught": 146
   },
   "edited_quote": {
-   "cases": 84,
-   "caught": 10
+   "cases": 146,
+   "caught": 25
   }
  }
 }

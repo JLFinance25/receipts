@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent
 OUT = ROOT.parent / "frontend" / "proof.json"
 SAMPLES = ROOT.parent / "samples"
 MODEL = "gemma4:e4b"
+FORMAT = ("needs 4 options", "duplicate options", "empty question", "answer index")
 
 
 def median(xs):
@@ -82,11 +83,14 @@ def main():
     g_runs = [r for r in runs if r["model"] == MODEL]
     total = sum(r["generated"] for r in g_runs)
     passed = sum(r["passed"] for r in g_runs)
-    caught = []
+    caught, fmt = [], 0
     for r in g_runs:
         notes = (SAMPLES / f"{r['sample']}.txt").read_text() if (SAMPLES / f"{r['sample']}.txt").exists() else ""
         for q in r["questions"]:
             if q["check"]["ok"]:
+                continue
+            if all(x.startswith(FORMAT) for x in q["check"]["reasons"]):
+                fmt += 1  # broken shape (e.g. 5 options), not a content error: counted, not shown as a card
                 continue
             ai = q["options"][q["answer_index"]] if isinstance(q.get("answer_index"), int) and 0 <= q["answer_index"] < len(q.get("options", [])) else "?"
             span = q["check"].get("span")
@@ -110,7 +114,7 @@ def main():
         "model": MODEL,
         "comparison_run": cmp_file,
         "models": models,
-        "raw": {"runs": len(g_runs), "questions": total, "passed": passed, "removed": total - passed,
+        "raw": {"runs": len(g_runs), "questions": total, "passed": passed, "removed": total - passed, "format_removed": fmt,
                 "files": sorted({r["file"] for r in g_runs})},
         "caught": caught,
         "hand_check": hc,

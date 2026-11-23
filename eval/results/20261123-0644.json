@@ -1,0 +1,1959 @@
+[
+ {
+  "model": "gemma4:e4b",
+  "sample": "biology-photosynthesis",
+  "repeat": 0,
+  "seconds": 30.1,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What is the function of photosynthesis according to the notes?",
+    "options": [
+     "To allow carbon dioxide in and oxygen out through stomata.",
+     "To release carbon dioxide and water, which are the inputs of photosynthesis.",
+     "To turn light energy into chemical energy stored in glucose.",
+     "To use glucose and oxygen to release energy."
+    ],
+    "answer_index": 2,
+    "source_quote": "Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in glucose.",
+    "explanation": "The notes state that photosynthesis turns light energy into chemical energy stored in glucose.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      30,
+      156
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Where does the Calvin cycle take place?",
+    "options": [
+     "On the underside of the leaves where stomata are located.",
+     "In the thylakoid membranes.",
+     "In the chloroplasts, mostly in the cells of the leaf.",
+     "In the stroma, the fluid around the thylakoids."
+    ],
+    "answer_index": 3,
+    "source_quote": "It happens in the stroma, the fluid around the thylakoids.",
+    "explanation": "The notes specify that the Calvin cycle occurs in the stroma.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      805,
+      863
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the role of chlorophyll?",
+    "options": [
+     "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+     "It helps guard cells open and close the stomata.",
+     "It is the enzyme that captures carbon dioxide during the Calvin cycle.",
+     "It is the molecule that splits water during the light-dependent reactions."
+    ],
+    "answer_index": 0,
+    "source_quote": "Chlorophyll is the green pigment inside chloroplasts. It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+    "explanation": "The quote explains that chlorophyll absorbs red and blue light while reflecting green light.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      311,
+      459
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What are the three main limiting factors that control how fast photosynthesis can go?",
+    "options": [
+     "Light intensity, carbon dioxide concentration and temperature.",
+     "Chlorophyll concentration, water availability, and temperature.",
+     "ATP production, NADPH levels, and stomata opening.",
+     "Glucose storage, oxygen release, and light energy input."
+    ],
+    "answer_index": 0,
+    "source_quote": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+    "explanation": "The notes explicitly list light intensity, carbon dioxide concentration, and temperature as the main limiting factors.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1064,
+      1162
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What happens during the light-dependent reactions?",
+    "options": [
+     "Stomata close to save water, which slows down the process.",
+     "The enzyme rubisco captures carbon dioxide from the air.",
+     "Oxygen is released as a by-product while water molecules are split using light.",
+     "Carbon dioxide is fixed into sugar using ATP and NADPH."
+    ],
+    "answer_index": 2,
+    "source_quote": "They use light to split water molecules, which releases oxygen as a by-product.",
+    "explanation": "The notes state that the light-dependent reactions use light to split water, releasing oxygen.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      562,
+      641
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.667
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "biology-photosynthesis",
+  "repeat": 1,
+  "seconds": 5.1,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "Where does the light-dependent reactions of photosynthesis take place?",
+    "options": [
+     "The pores on the underside of leaves",
+     "The stroma, the fluid around the thylakoids",
+     "The thylakoid membranes",
+     "The chloroplasts, mostly in the cells of the leaf"
+    ],
+    "answer_index": 2,
+    "source_quote": "The light-dependent reactions happen in the thylakoid membranes.",
+    "explanation": "The notes explicitly state that the light-dependent reactions occur in the thylakoid membranes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      497,
+      561
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the primary function of chlorophyll in relation to light?",
+    "options": [
+     "It is the enzyme that captures carbon dioxide in the Calvin cycle",
+     "It reflects green light, which is why leaves look green",
+     "It absorbs mostly red and blue light and reflects green light",
+     "It carries energy from the light-dependent reactions"
+    ],
+    "answer_index": 2,
+    "source_quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+    "explanation": "The quote details that chlorophyll absorbs red and blue light while reflecting green light.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      365,
+      459
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the role of ATP and NADPH in the Calvin cycle?",
+    "options": [
+     "They are used to split water molecules, releasing oxygen",
+     "They are made in the stroma to power the light-dependent reactions",
+     "They are released as a by-product when water molecules are split",
+     "They are used to fix carbon dioxide from the air into sugar"
+    ],
+    "answer_index": 3,
+    "source_quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+    "explanation": "The notes specify that the Calvin cycle utilizes ATP and NADPH for fixing carbon dioxide.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      864,
+      946
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.833
+    }
+   },
+   {
+    "question": "What happens to the rate of photosynthesis if the temperature becomes too high?",
+    "options": [
+     "The Calvin cycle stops because there is no more CO2",
+     "The stomata close to save water, slowing the process",
+     "Enzymes like rubisco start to denature and the rate drops",
+     "The light-dependent reactions cease because light intensity is too high"
+    ],
+    "answer_index": 2,
+    "source_quote": "If temperature gets too high, enzymes like rubisco start to denature and the rate drops.",
+    "explanation": "The notes directly state that high temperatures cause enzymes like rubisco to denature, which lowers the rate.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1163,
+      1251
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the purpose of stomata on the underside of leaves?",
+    "options": [
+     "To hold the ATP and NADPH needed for the Calvin cycle",
+     "To let carbon dioxide in and oxygen out",
+     "To release oxygen as a by-product of water splitting",
+     "To absorb light energy and convert it into chemical energy"
+    ],
+    "answer_index": 1,
+    "source_quote": "Stomata are small pores on the underside of leaves. They let carbon dioxide in and oxygen out.",
+    "explanation": "The quote defines stomata as pores that allow carbon dioxide to enter and oxygen to exit.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1253,
+      1347
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "history-us-constitution",
+  "repeat": 0,
+  "seconds": 5.5,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What was a key limitation of the Articles of Confederation regarding financial matters?",
+    "options": [
+     "Congress could not collect taxes.",
+     "Congress could not regulate trade between states.",
+     "Congress could not establish a national court system.",
+     "Congress could not declare war against foreign powers."
+    ],
+    "answer_index": 0,
+    "source_quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+    "explanation": "The notes explicitly state that under the Articles, Congress lacked the power to collect taxes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      369
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the primary outcome of the Great Compromise?",
+    "options": [
+     "It allowed the President to veto laws without Congressional recourse.",
+     "It created a two-house Congress with proportional and equal representation.",
+     "It gave all states equal representation in the national legislature.",
+     "It established representation in Congress based solely on population."
+    ],
+    "answer_index": 1,
+    "source_quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The Great Compromise established a two-house Congress balancing population and equal state representation.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1168,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.571
+    }
+   },
+   {
+    "question": "Why did many leaders believe the Articles of Confederation were insufficient?",
+    "options": [
+     "Because changing the Articles required only a majority of the states to agree.",
+     "Because the national government could not raise an army to stop Shays' Rebellion.",
+     "Because the national government could not regulate trade between states.",
+     "Because the states refused to allow a national court system."
+    ],
+    "answer_index": 1,
+    "source_quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+    "explanation": "The inability of the national government to raise an army to quell Shays' Rebellion convinced leaders the Articles were too weak.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      537,
+      658
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.625
+    }
+   },
+   {
+    "question": "What did the Anti-Federalists fear about the new government?",
+    "options": [
+     "That it would become too weak to manage interstate trade.",
+     "That it would require all 13 states to agree on every law.",
+     "That it would take away individual rights.",
+     "That it would favor large states over small states in Congress."
+    ],
+    "answer_index": 2,
+    "source_quote": "Anti-Federalists feared the new government would take away individual rights.",
+    "explanation": "The notes state that the Anti-Federalists were concerned that the new government would infringe upon individual rights.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1925,
+      2002
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How did the Three-Fifths Compromise affect political power?",
+    "options": [
+     "It ensured that every state received equal representation in Congress.",
+     "It increased the political power of Southern states.",
+     "It allowed the President to veto laws without any legislative override.",
+     "It limited the power of the House of Representatives based on population."
+    ],
+    "answer_index": 1,
+    "source_quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the political power of Southern states.",
+    "explanation": "The notes confirm that the Three-Fifths Compromise resulted in an increase in the political power of Southern states.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1354,
+      1547
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "history-us-constitution",
+  "repeat": 1,
+  "seconds": 5.7,
+  "generated": 5,
+  "passed": 4,
+  "fail_reasons": [
+   "a different option fits the notes better than the marked answer (Congress could not regulate trade between states)"
+  ],
+  "questions": [
+   {
+    "question": "What was a key limitation of the Articles of Confederation regarding economic matters?",
+    "options": [
+     "Congress could not regulate trade between states",
+     "Congress could not establish a national court system",
+     "Congress could not levy tariffs on imported goods",
+     "Congress could not declare war against foreign powers"
+    ],
+    "answer_index": 1,
+    "source_quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+    "explanation": "The notes explicitly state that under the Articles, Congress had no national court system.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "a different option fits the notes better than the marked answer (Congress could not regulate trade between states)"
+     ],
+     "span": [
+      241,
+      369
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "What was the primary reason that many leaders felt the Articles of Confederation were insufficient?",
+    "options": [
+     "The Virginia Plan was rejected by the majority of the states.",
+     "The states refused to agree to changes in the governing structure.",
+     "The national government lacked the power to raise an army to stop Shays' Rebellion.",
+     "The delegates could not agree on a single national currency."
+    ],
+    "answer_index": 2,
+    "source_quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+    "explanation": "Shays' Rebellion convinced leaders that the Articles were too weak because the national government could not raise an army to stop it.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      537,
+      658
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.556
+    }
+   },
+   {
+    "question": "How did the Great Compromise resolve the representation dispute between large and small states?",
+    "options": [
+     "It allowed states to vote on representation based on their economic output.",
+     "It created a two-house Congress with proportional and equal representation.",
+     "It gave every state equal representation in both houses of Congress.",
+     "It established representation in Congress based solely on population."
+    ],
+    "answer_index": 1,
+    "source_quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+    "explanation": "The Great Compromise established a two-house Congress featuring population-based and equal representation.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1168,
+      1352
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.571
+    }
+   },
+   {
+    "question": "What was the purpose of the Federalist Papers?",
+    "options": [
+     "To propose amendments to the Articles of Confederation.",
+     "To outline the grievances against the British monarchy.",
+     "To defend the Constitution",
+     "To argue for the immediate abolition of slavery in the new government."
+    ],
+    "answer_index": 2,
+    "source_quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+    "explanation": "The Federalist Papers were written by supporters to defend the Constitution.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1783,
+      1924
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What did the Three-Fifths Compromise accomplish regarding representation and taxes?",
+    "options": [
+     "It ensured that all states had an equal say in national elections.",
+     "It mandated that all states adopt the same system of taxation.",
+     "It counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+     "It limited the voting power of large states in the new Congress."
+    ],
+    "answer_index": 2,
+    "source_quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+    "explanation": "The Three-Fifths Compromise determined that three out of every five enslaved people would be counted for population and taxes.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1354,
+      1494
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-bio-cell-division",
+  "repeat": 0,
+  "seconds": 5.3,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What is the result of mitosis when starting with one diploid cell?",
+    "options": [
+     "Two genetically identical diploid cells",
+     "Four haploid cells, each genetically different",
+     "Two haploid cells, each genetically unique",
+     "One diploid cell that undergoes cytokinesis"
+    ],
+    "answer_index": 0,
+    "source_quote": "MITOSIS = 1 diploid cell -> 2 genetically IDENTICAL diploid cells.",
+    "explanation": "Mitosis results in two genetically identical diploid cells from one diploid cell.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      585,
+      651
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "During which phase of the cell cycle does DNA get copied, resulting in each chromosome having two sister chromatids?",
+    "options": [
+     "G1, where the cell grows and does its normal job",
+     "M, where the nuclear envelope breaks down and spindle fibers form",
+     "G2, where the cell prepares proteins for dividing",
+     "S, where DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere"
+    ],
+    "answer_index": 3,
+    "source_quote": "S = DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+    "explanation": "The S phase is when DNA is copied, leading to sister chromatids.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      176,
+      279
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the key difference between meiosis I and meiosis II?",
+    "options": [
+     "Meiosis I involves DNA copying, while Meiosis II does not.",
+     "Meiosis I occurs in somatic cells, while Meiosis II occurs in gonads.",
+     "Meiosis I is the reduction division where homologous chromosomes separate, and Meiosis II separates sister chromatids.",
+     "Meiosis I involves sister chromatids separating, while Meiosis II involves homologous chromosomes separating."
+    ],
+    "answer_index": 2,
+    "source_quote": "meiosis I = homologous chromosomes separate (this is what makes it haploid, the \"reduction division\")",
+    "explanation": "Meiosis I is characterized by the separation of homologous chromosomes, which is the reduction division.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1519,
+      1620
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.667
+    }
+   },
+   {
+    "question": "Which event is responsible for creating new combinations of alleles during meiosis?",
+    "options": [
+     "Random fertilization, determining which sperm meets which egg.",
+     "Independent assortment in metaphase I, leading to 2^23 combos in humans.",
+     "Crossing over in prophase I, where homologous chromosomes pair up and swap pieces of DNA.",
+     "The separation of sister chromatids during anaphase in mitosis."
+    ],
+    "answer_index": 2,
+    "source_quote": "1) crossing over - in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA. New combos of alleles",
+    "explanation": "Crossing over in prophase I allows for the swapping of DNA pieces, creating new allele combinations.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1712,
+      1851
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the primary function of checkpoints (G1, G2, M) in the cell cycle?",
+    "options": [
+     "To ensure the cell grows and performs its normal job before division.",
+     "To check for DNA damage.",
+     "To allow the cell to complete cytokinesis by splitting the cytoplasm.",
+     "To determine if the cell will undergo mitosis or meiosis."
+    ],
+    "answer_index": 1,
+    "source_quote": "checkpoints (G1, G2, M) check for DNA damage.",
+    "explanation": "The checkpoints in the cell cycle are specifically designed to check for any DNA damage.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      413,
+      458
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-bio-cell-division",
+  "repeat": 1,
+  "seconds": 4.8,
+  "generated": 5,
+  "passed": 4,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 0%)"
+  ],
+  "questions": [
+   {
+    "question": "What is the purpose of the processes described in Mitosis?",
+    "options": [
+     "To allow cells to ignore checkpoints and continue dividing indefinitely.",
+     "To create 4 genetically different haploid cells for gamete production.",
+     "For growth, repair, and asexual reproduction in some organisms.",
+     "To ensure DNA is copied twice before the cell enters the M phase."
+    ],
+    "answer_index": 2,
+    "source_quote": "MITOSIS = 1 diploid cell -> 2 genetically IDENTICAL diploid cells. Used for growth, repair, + asexual reproduction in some organisms.",
+    "explanation": "The notes state that mitosis is used for growth, repair, and asexual reproduction.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      585,
+      718
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which event occurs during the S phase of the cell cycle?",
+    "options": [
+     "The nuclear envelope breaks down and spindle fibers form.",
+     "The cytoplasm splits via a cleavage furrow in animal cells.",
+     "The cell grows and performs its normal job.",
+     "DNA gets copied, resulting in each chromosome having 2 sister chromatids."
+    ],
+    "answer_index": 3,
+    "source_quote": "S = DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+    "explanation": "The S phase is defined by DNA copying, which results in chromosomes having two sister chromatids.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      176,
+      279
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "What is the result of Meiosis?",
+    "options": [
+     "Two nuclei reforming within a single diploid cell.",
+     "Four genetically different haploid cells.",
+     "One diploid cell that has undergone one round of division.",
+     "Two genetically identical diploid cells."
+    ],
+    "answer_index": 1,
+    "source_quote": "MEIOSIS = 1 diploid cell -> 4 haploid cells, each genetically DIFFERENT.",
+    "explanation": "Meiosis results in four haploid cells that are genetically different.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1240,
+      1312
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "During which specific phase of Meiosis does crossing over occur?",
+    "options": [
+     "Anaphase II",
+     "Metaphase I",
+     "Prophase I",
+     "Telophase"
+    ],
+    "answer_index": 2,
+    "source_quote": "1) crossing over - in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA.",
+    "explanation": "The notes specify that crossing over happens in prophase I.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1712,
+      1829
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the primary difference in the number of divisions between Mitosis and Meiosis?",
+    "options": [
+     "Mitosis involves cytokinesis while Meiosis does not.",
+     "Mitosis results in haploid cells while Meiosis results in diploid cells.",
+     "Mitosis has one division, whereas Meiosis has two rounds of division.",
+     "Mitosis uses a cleavage furrow, while Meiosis always forms a cell plate."
+    ],
+    "answer_index": 2,
+    "source_quote": "# of divisions: 1 vs 2",
+    "explanation": "The cheat sheet indicates that mitosis involves one division while meiosis involves two.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 0%)"
+     ],
+     "span": [
+      2074,
+      2098
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-chem-bonding",
+  "repeat": 0,
+  "seconds": 5.7,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What happens when a metal forms an ionic bond with a nonmetal?",
+    "options": [
+     "The metal atoms form a sea of electrons.",
+     "The two nonmetals share electrons to form a covalent bond.",
+     "The atoms repel each other due to similar electronegativity.",
+     "The metal gives electrons to the nonmetal, resulting in ions."
+    ],
+    "answer_index": 3,
+    "source_quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+    "explanation": "The definition of an ionic bond states that the metal gives electrons to the nonmetal.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      31,
+      158
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.667
+    }
+   },
+   {
+    "question": "According to the notes, what is the characteristic of a triple bond compared to a single bond?",
+    "options": [
+     "Triple bonds are shortest and strongest, and single bonds are longest and weakest.",
+     "Both triple and single bonds have the same length and strength.",
+     "Triple bonds are longer and weaker than single bonds.",
+     "Single bonds are shortest and strongest, while triple bonds are longest."
+    ],
+    "answer_index": 0,
+    "source_quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+    "explanation": "The notes explicitly state that triple bonds are shortest and strongest, and single bonds are longest and weakest.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      480,
+      553
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What causes metallic materials to be malleable and conduct electricity?",
+    "options": [
+     "The strong electrostatic attraction between positive ions and negative ions.",
+     "The high electronegativity of the metal atoms.",
+     "The presence of shared electrons between two nonmetals.",
+     "Metal atoms existing in a sea of electrons that move freely."
+    ],
+    "answer_index": 3,
+    "source_quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+    "explanation": "The notes link the free-moving sea of electrons to the properties of conductivity and malleability in metals.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      936,
+      1054
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.857
+    }
+   },
+   {
+    "question": "When is a bond classified as ionic based on electronegativity difference?",
+    "options": [
+     "When the EN difference is between about 0.4 and 1.7.",
+     "When the EN difference is exactly 1.7.",
+     "When the EN difference is less than 0.4.",
+     "When the EN difference is big (>1.7 roughly)."
+    ],
+    "answer_index": 3,
+    "source_quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+    "explanation": "The notes specify that an electronegativity difference greater than 1.7 roughly indicates an ionic bond.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      671,
+      798
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Why is the water molecule (H2O) bent rather than having a different shape, according to VSEPR theory considerations?",
+    "options": [
+     "Because the O atom pulls electrons more strongly than the H atoms.",
+     "Because the bonds are perfectly equal, resulting in a 180 degree angle.",
+     "Because the molecule is nonpolar overall, leading to a linear shape.",
+     "Because lone pairs push harder than bonding pairs, resulting in an angle less than 109.5."
+    ],
+    "answer_index": 3,
+    "source_quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+    "explanation": "The notes state that lone pairs exert a stronger repulsive force than bonding pairs, causing the water angle to be less than 109.5.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1288,
+      1372
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.818
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-chem-bonding",
+  "repeat": 1,
+  "seconds": 5.8,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What is the characteristic of ionic compounds regarding electrical conductivity?",
+    "options": [
+     "They are always malleable and ductile.",
+     "They conduct electricity when they are in a solid state.",
+     "They do not conduct electricity under any conditions.",
+     "They conduct electricity when melted or dissolved in water but NOT as solids."
+    ],
+    "answer_index": 3,
+    "source_quote": "ionic compounds: high melting pts, brittle, conduct electricity when melted or dissolved in water but NOT as solids (ions cant move in solid)",
+    "explanation": "The notes state that ionic compounds conduct electricity when melted or dissolved but not as solids.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      225,
+      366
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How is the bond described when two nonmetals share electrons?",
+    "options": [
+     "It is a covalent bond where 2 nonmetals SHARE electrons.",
+     "It is an electrostatic attraction between a cation and an anion.",
+     "It is an ionic bond where one metal gives electrons to the other.",
+     "It is a metallic bond involving a sea of freely moving electrons."
+    ],
+    "answer_index": 0,
+    "source_quote": "covalent bond = 2 nonmetals SHARE electrons.",
+    "explanation": "The definition provided states that a covalent bond occurs when two nonmetals share electrons.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      369,
+      477
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What determines the shape of a molecule according to VSEPR theory?",
+    "options": [
+     "The number of lone pairs present around the central atom.",
+     "The bond length, where triple bonds are shortest and single bonds are longest.",
+     "The electronegativity difference between the atoms involved.",
+     "Electron pairs around central atom push apart as far as possible, this sets molecule shape."
+    ],
+    "answer_index": 3,
+    "source_quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+    "explanation": "VSEPR theory dictates that electron pairs around a central atom push apart to maximize distance, which determines the shape.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1057,
+      1161
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the general rule for bond type based on electronegativity difference?",
+    "options": [
+     "If the EN difference is less than 0.4, the bond is ionic.",
+     "If the EN difference is exactly 1.7, the bond is polar covalent.",
+     "If the EN difference is between about 0.4 and 1.7, the bond is nonpolar covalent.",
+     "If EN difference is big (>1.7 roughly), bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent"
+    ],
+    "answer_index": 3,
+    "source_quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+    "explanation": "The notes provide a specific range-based rule for classifying bonds using the electronegativity difference.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      671,
+      798
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What makes the water molecule (H2O) polar?",
+    "options": [
+     "It has a linear shape with 180 degrees.",
+     "Its lone pairs are perfectly balanced by the bonding pairs.",
+     "It is polar bc O pulls electrons more than H",
+     "It has a triple bond structure."
+    ],
+    "answer_index": 2,
+    "source_quote": "water (H2O) is polar bc O pulls electrons more than H",
+    "explanation": "The notes explicitly state that water is polar because oxygen pulls electrons more strongly than hydrogen.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      801,
+      933
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-econ-supply-demand",
+  "repeat": 0,
+  "seconds": 6.0,
+  "generated": 5,
+  "passed": 0,
+  "fail_reasons": [
+   "needs 4 options, got 5",
+   "needs 4 options, got 5",
+   "needs 4 options, got 5",
+   "needs 4 options, got 5",
+   "needs 4 options, got 5"
+  ],
+  "questions": [
+   {
+    "question": "If the price of Pepsi rises, what happens to the demand for Coke, according to the notes?",
+    "options": [
+     "The demand for Coke falls because consumers feel poorer.",
+     "The demand for Coke stays the same because Coke and Pepsi are complements.",
+     "The demand for Coke rises because they are substitutes.",
+     "The demand for Coke falls because of the substitution effect.",
+     "explanation: If pepsi price rises, demand for coke rises because they are substitutes."
+    ],
+    "answer_index": 2,
+    "source_quote": "complements (printers + ink) -> if printer price rises, demand for ink falls",
+    "explanation": "If pepsi price rises, demand for coke rises because they are substitutes.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "needs 4 options, got 5"
+     ],
+     "span": null,
+     "quote_match": 0.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "What results in a shortage in a market, according to the notes?",
+    "options": [
+     "The price is too high, causing quantity supplied to exceed quantity demanded.",
+     "The price is set at a legal maximum below equilibrium, causing a shortage.",
+     "The price is too low, resulting in quantity demanded exceeding quantity supplied.",
+     "A decrease in supply combined with an increase in demand.",
+     "explanation: Shortage = price too LOW, Qd > Qs."
+    ],
+    "answer_index": 2,
+    "source_quote": "Shortage = price too LOW, Qd > Qs.",
+    "explanation": "Shortage occurs when the price is too low, leading to quantity demanded exceeding quantity supplied.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "needs 4 options, got 5"
+     ],
+     "span": null,
+     "quote_match": 0.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "Which of the following is a cause for a shift in demand, as listed in the notes?",
+    "options": [
+     "A decrease in input costs for producers.",
+     "An improvement in production technology.",
+     "A change in the number of buyers.",
+     "A decrease in the price of a complementary good.",
+     "explanation: The mnemonic TRIBE lists Tastes, Related goods, Income, Buyers (number), Expectations as shifters."
+    ],
+    "answer_index": 2,
+    "source_quote": "Mnemonic: TRIBE = Tastes, Related goods, Income, Buyers (number), Expectations",
+    "explanation": "The mnemonic TRIBE lists Tastes, Related goods, Income, Buyers (number), Expectations as shifters.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "needs 4 options, got 5"
+     ],
+     "span": null,
+     "quote_match": 0.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "When supply shifts right (increases), what is the resulting effect on price and quantity, assuming demand remains constant?",
+    "options": [
+     "Price goes up and quantity goes up.",
+     "Price goes down and quantity goes down.",
+     "Price goes down and quantity goes up.",
+     "Price goes up and quantity goes down.",
+     "explanation: supply up (right) -> P down, Q up"
+    ],
+    "answer_index": 2,
+    "source_quote": "supply up (right) -> P down, Q up",
+    "explanation": "When supply increases (shifts right), the price goes down and the quantity goes up.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "needs 4 options, got 5"
+     ],
+     "span": null,
+     "quote_match": 0.0,
+     "answer_match": 0.0
+    }
+   },
+   {
+    "question": "According to the notes, what happens to total revenue if demand is elastic and the price is raised?",
+    "options": [
+     "Total revenue rises because buyers react a lot to the price change.",
+     "Total revenue falls because buyers react a lot to the price change.",
+     "Total revenue stays the same because the elasticity is exactly 1.",
+     "Total revenue rises because the good is considered a necessity.",
+     "explanation: Total revenue rule: if demand is elastic and u raise price, revenue FALLS."
+    ],
+    "answer_index": 1,
+    "source_quote": "Total revenue rule: if demand is elastic and u raise price, revenue FALLS.",
+    "explanation": "If demand is elastic and the price is raised, total revenue will fall.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "needs 4 options, got 5"
+     ],
+     "span": null,
+     "quote_match": 0.0,
+     "answer_match": 0.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-econ-supply-demand",
+  "repeat": 1,
+  "seconds": 4.6,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the Law of demand, what is the relationship between price and quantity demanded when all other factors remain constant?",
+    "options": [
+     "price UP -> quantity demanded UP",
+     "price DOWN -> quantity demanded UP",
+     "price DOWN -> quantity demanded DOWN",
+     "price UP -> quantity demanded DOWN"
+    ],
+    "answer_index": 3,
+    "source_quote": "Law of demand: price UP -> quantity demanded DOWN (ceteris paribus = \"all else equal\").",
+    "explanation": "The Law of demand states that when the price goes up, the quantity demanded goes down.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      59,
+      146
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which of the following is listed as a factor that causes a shift in demand, according to the notes?",
+    "options": [
+     "tastes / trends",
+     "a change in technology",
+     "a change in input costs",
+     "a change in the number of sellers"
+    ],
+    "answer_index": 0,
+    "source_quote": "Shifts in demand (NOT the same as moving along the curve!!): - income (normal goods: income up -> demand up. INFERIOR goods = opposite, e.g. instant ramen, bus rides) - tastes / trends",
+    "explanation": "Tastes and trends are listed as a cause for shifts in demand.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      288,
+      472
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "If the price of a complement, such as ink for printers, rises, what happens to the demand for the related good, the printer?",
+    "options": [
+     "the demand for printers rises",
+     "the demand for printers falls",
+     "the demand for printers stays the same",
+     "the demand for printers shifts right"
+    ],
+    "answer_index": 1,
+    "source_quote": "complements (printers + ink) -> if printer price rises, demand for ink falls",
+    "explanation": "The notes indicate that if the price of a complement rises, the demand for the other good falls.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      475,
+      649
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "When a price ceiling is set, under what condition does it cause a shortage?",
+    "options": [
+     "when it is set equal to the lowest acceptable price",
+     "when it is set below equilibrium",
+     "when it is set above equilibrium",
+     "when it is set at the equilibrium price"
+    ],
+    "answer_index": 1,
+    "source_quote": "price ceiling = legal MAX price. Only matters if set BELOW equilibrium -> causes shortage.",
+    "explanation": "A price ceiling only causes a shortage if it is legally set below the equilibrium price.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1666,
+      1756
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "If the demand for a good is elastic, what happens to total revenue if the price is raised?",
+    "options": [
+     "total revenue increases",
+     "total revenue falls",
+     "total revenue stays the same",
+     "total revenue decreases only if the good is a necessity"
+    ],
+    "answer_index": 1,
+    "source_quote": "Total revenue rule: if demand is elastic and u raise price, revenue FALLS.",
+    "explanation": "The notes explicitly state that if demand is elastic and the price is raised, total revenue falls.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2297,
+      2371
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-french-revolution",
+  "repeat": 0,
+  "seconds": 7.0,
+  "generated": 5,
+  "passed": 3,
+  "fail_reasons": [
+   "correct answer not supported by the quoted passage (match 33%)",
+   "a different option fits the notes better than the marked answer (Voting by head allowed the 3rd estate to always lose 2-1.)"
+  ],
+  "questions": [
+   {
+    "question": "What was the primary issue regarding the tax system in the Old Regime?",
+    "options": [
+     "The clergy paid too many taxes compared to the nobility.",
+     "The 3rd Estate paid most of the taxes, while those with money didn't pay.",
+     "The nobility was exempt from all taxes, including feudal dues.",
+     "The American Revolution led to the elimination of all taxes."
+    ],
+    "answer_index": 1,
+    "source_quote": "unfair tax system. the ones with the money didn't pay",
+    "explanation": "The notes state that the unfair tax system meant that those with money did not pay.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "correct answer not supported by the quoted passage (match 33%)"
+     ],
+     "span": [
+      974,
+      1027
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.333
+    }
+   },
+   {
+    "question": "What event symbolized royal tyranny during the first stage of the revolution?",
+    "options": [
+     "The Storming of the Bastille, where a crowd attacked the fortress/prison.",
+     "The Women's March on Versailles, forcing the royal family to move.",
+     "The Tennis Court Oath, where deputies swore not to disband.",
+     "The declaration of the Rights of Man and of the Citizen."
+    ],
+    "answer_index": 0,
+    "source_quote": "July 14, 1789: STORMING OF THE BASTILLE. Paris crowd attacked the old fortress/prison looking for gunpowder + weapons. Only 7 prisoners inside. Symbol of royal tyranny.",
+    "explanation": "The Storming of the Bastille is explicitly described as a symbol of royal tyranny.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2165,
+      2333
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the main difference between voting by ORDER and voting by HEAD during the Estates-General?",
+    "options": [
+     "Voting by head allowed the 3rd estate to always lose 2-1.",
+     "Voting by order meant each estate received one vote, causing the 3rd estate to always lose 2-1.",
+     "Voting by head was the old rule, while voting by order was the new proposal.",
+     "Voting by order was the system used in the American Revolution."
+    ],
+    "answer_index": 1,
+    "source_quote": "Big fight = voting by ORDER (each estate 1 vote -> 3rd estate always loses 2-1) vs voting by HEAD (3rd estate has way more people).",
+    "explanation": "The notes explain that voting by order gave each estate one vote, resulting in the 3rd estate always losing 2-1.",
+    "check": {
+     "ok": false,
+     "reasons": [
+      "a different option fits the notes better than the marked answer (Voting by head allowed the 3rd estate to always lose 2-1.)"
+     ],
+     "span": [
+      1737,
+      1868
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.643
+    }
+   },
+   {
+    "question": "What was the purpose of the Committee of Public Safety, which was established in April 1793?",
+    "options": [
+     "To organize the peasant revolts in the Vendee against the military draft.",
+     "To run the war and the government, acting as a dictatorship in a crisis.",
+     "To oversee the de-Christianization efforts and establish the new revolutionary calendar.",
+     "To manage the national economy and control inflation during the Directory."
+    ],
+    "answer_index": 1,
+    "source_quote": "Committee of Public Safety (est. April 1793) = a small group running the war + the govt. Robespierre was its most famous member. Basically a dictatorship in a crisis",
+    "explanation": "The notes state the Committee of Public Safety was a small group running the war and the government.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      4841,
+      5006
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.5
+    }
+   },
+   {
+    "question": "What event is often used by historians as the end of the Revolution?",
+    "options": [
+     "The abolition of slavery in French colonies by the Convention in 1794.",
+     "The overthrow of the Directory by Napoleon and his allies in the Coup of 18 Brumaire.",
+     "The rise of Napoleon after crushing a royalist uprising in Paris in 1795.",
+     "The Law of Suspects being passed in September 1793."
+    ],
+    "answer_index": 1,
+    "source_quote": "Coup of 18 Brumaire (Nov 9, 1799): Napoleon + allies (Sieyes was one) overthrew the Directory -> Consulate, Napoleon = First Consul. Many historians use this date as the END of the Revolution.",
+    "explanation": "The notes explicitly mention that many historians use the Coup of 18 Brumaire as the end of the Revolution.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      6490,
+      6682
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.857
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-french-revolution",
+  "repeat": 1,
+  "seconds": 6.3,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What was the primary complaint of the 3rd Estate regarding the tax system?",
+    "options": [
+     "The ones with the money didn't pay.",
+     "They were exempt from major taxes like the nobility.",
+     "They were forced to pay feudal dues to landlords.",
+     "They were only allowed to be peasants or city workers."
+    ],
+    "answer_index": 0,
+    "source_quote": "3) unfair tax system. the ones with the money didn't pay",
+    "explanation": "The notes state that the unfair tax system meant that those with wealth did not pay their share.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      971,
+      1027
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What event symbolized royal tyranny and became a French national holiday?",
+    "options": [
+     "The Tennis Court Oath.",
+     "The Storming of the Bastille.",
+     "The Declaration of the Rights of Man and of the Citizen.",
+     "The Women's March on Versailles."
+    ],
+    "answer_index": 1,
+    "source_quote": "July 14, 1789: STORMING OF THE BASTILLE. Paris crowd attacked the old fortress/prison looking for gunpowder + weapons. Only 7 prisoners inside. Symbol of royal tyranny. Now Bastille Day = French national holiday",
+    "explanation": "The Storming of the Bastille is noted as the event that symbolized royal tyranny and established Bastille Day.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2165,
+      2376
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the core idea promoted by Enlightenment thinkers like Rousseau regarding government power?",
+    "options": [
+     "The necessity of nobles leading the legislative assembly.",
+     "The idea that govt gets its power from the people, not from God.",
+     "The king's power derived directly from divine right.",
+     "The separation of powers among different branches of government."
+    ],
+    "answer_index": 1,
+    "source_quote": "Enlightenment ideas -> Rousseau (general will, popular sovereignty), Voltaire (free speech, against church abuses), Montesquieu (separation of powers). Also the American example. The idea that govt gets its power from the people, not from God",
+    "explanation": "The notes explicitly state that Enlightenment ideas included the concept that government derives its power from the people, not from God.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1031,
+      1273
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the purpose of the Directory established by the new constitution in 1795?",
+    "options": [
+     "To implement the Cult of the Supreme Being as the state religion.",
+     "To establish a dictatorship in a crisis, similar to the Committee of Public Safety.",
+     "To immediately abolish slavery in all French colonies.",
+     "To avoid both a king and a dictator by having 5 directors and a 2 chamber legislature."
+    ],
+    "answer_index": 3,
+    "source_quote": "New constitution 1795 -> Directory = 5 directors + 2 chamber legislature. Was meant to avoid both a king and a dictator.",
+    "explanation": "The Directory was designed to prevent the return of either a king or a dictator.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      6100,
+      6220
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.9
+    }
+   },
+   {
+    "question": "What was the result of the Coup of 18 Brumaire?",
+    "options": [
+     "Napoleon and his allies overthrew the Directory, leading to the Consulate.",
+     "The immediate end of the Reign of Terror and the start of the Thermidorian Reaction.",
+     "The establishment of the Committee of Public Safety as the governing body.",
+     "Robespierre's arrest and subsequent guillotining."
+    ],
+    "answer_index": 0,
+    "source_quote": "Coup of 18 Brumaire (Nov 9, 1799): Napoleon + allies (Sieyes was one) overthrew the Directory -> Consulate, Napoleon = First Consul.",
+    "explanation": "The Coup of 18 Brumaire resulted in Napoleon and his allies overthrowing the Directory.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      6490,
+      6622
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.833
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-gov-federalism",
+  "repeat": 0,
+  "seconds": 6.0,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the notes, what is the defining characteristic of federalism?",
+    "options": [
+     "The unitary system requires all power to be held by the states.",
+     "The Constitution explicitly uses the word \"federalism\" to define the structure.",
+     "All power resides in the central government, such as in France.",
+     "Power is split between the national govt and the states."
+    ],
+    "answer_index": 3,
+    "source_quote": "power is split between the national govt + the states. NOT all in one place",
+    "explanation": "The notes state that federalism involves splitting power between the national government and the states.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      77,
+      152
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which type of federalism is described as a \"marble cake\" where the levels of government work together and mix?",
+    "options": [
+     "Cooperative federalism, which began with the New Deal.",
+     "Dual federalism, which is like a layer cake.",
+     "Unitary system, where the central government holds all power.",
+     "New federalism, associated with the Reagan/Nixon era."
+    ],
+    "answer_index": 0,
+    "source_quote": "Cooperative federalism = \"marble cake\". Levels work together + mix. Started w/ the New Deal (FDR, 1930s).",
+    "explanation": "Cooperative federalism is defined as the \"marble cake\" where government levels collaborate.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2282,
+      2387
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.8
+    }
+   },
+   {
+    "question": "What power is described as being left to the states by the 10th Amendment?",
+    "options": [
+     "Reserved powers, such as running elections and issuing licenses.",
+     "Concurrent powers like taxing and building roads.",
+     "Implied powers derived from the Necessary and Proper Clause.",
+     "Delegated powers, such as declaring war."
+    ],
+    "answer_index": 0,
+    "source_quote": "reserved = left to the states by the 10th Amendment. ex: running elections, issuing licenses, public school systems, local police",
+    "explanation": "The notes specify that reserved powers are those left to the states by the 10th Amendment.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      847,
+      976
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.833
+    }
+   },
+   {
+    "question": "In McCulloch v. Maryland (1819), what did the Supreme Court rule regarding the national bank?",
+    "options": [
+     "Congress could create a bank using implied powers, and states could not tax it.",
+     "The Supremacy Clause dictated that state law must supersede federal banking laws.",
+     "The Commerce Clause prevented Congress from establishing any national bank.",
+     "States could tax the national bank because of the 10th Amendment."
+    ],
+    "answer_index": 0,
+    "source_quote": "Court (Marshall) said: Congress CAN create a bank (implied powers) and states can't tax it. Supremacy Clause wins. -> expanded natl power",
+    "explanation": "The court ruled that Congress could create a bank using implied powers and states could not tax it.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1301,
+      1438
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.875
+    }
+   },
+   {
+    "question": "What is the primary difference between categorical grants and block grants?",
+    "options": [
+     "Categorical grants are for a specific purpose and have many strings attached, unlike block grants.",
+     "Categorical grants are for broad areas, while block grants are for specific purposes.",
+     "Block grants are mandated by the federal government without any funding.",
+     "Block grants are always used for highway repair, while categorical grants cover welfare."
+    ],
+    "answer_index": 0,
+    "source_quote": "categorical grants - money for a specific purpose, lots of strings attached (ex: a grant for highway repair that has to follow federal rules) block grants - bigger chunk for a broad area (ex: welfare -> TANF 1996) states decide how to spend it",
+    "explanation": "Categorical grants are tied to a specific purpose with rules, while block grants give a larger amount for a general area.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2562,
+      2805
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.778
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "messy-gov-federalism",
+  "repeat": 1,
+  "seconds": 5.3,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What is the defining characteristic of federalism according to the notes?",
+    "options": [
+     "the national government is always superior to state law",
+     "power is split between the national govt + the states",
+     "all power resides in the central government, such as in France",
+     "the Constitution explicitly uses the word \"federalism\" to describe the structure"
+    ],
+    "answer_index": 1,
+    "source_quote": "power is split between the national govt + the states. NOT all in one place",
+    "explanation": "The notes define federalism as a system where power is divided between the national and state governments.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      77,
+      152
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "Which type of federalism is described as a \"marble cake\" where the levels of government work together and mix?",
+    "options": [
+     "Cooperative federalism",
+     "Dual federalism",
+     "Unitary system",
+     "New federalism"
+    ],
+    "answer_index": 0,
+    "source_quote": "Cooperative federalism = \"marble cake\". Levels work together + mix. Started w/ the New Deal (FDR, 1930s).",
+    "explanation": "The notes state that cooperative federalism is characterized as a \"marble cake\" where levels work together.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      2282,
+      2387
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "According to the notes, what is the primary effect of the Supremacy Clause?",
+    "options": [
+     "It limits the power of Congress to regulate interstate commerce.",
+     "It dictates that federal law beats state law when they conflict.",
+     "It ensures that states must respect each other's public acts and court rulings.",
+     "It allows states to override federal law if they disagree with it."
+    ],
+    "answer_index": 1,
+    "source_quote": "Supremacy Clause = Art. VI. Fed law beats state law when they conflict.",
+    "explanation": "The Supremacy Clause establishes that federal law takes precedence over state law when a conflict arises.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1878,
+      1949
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.667
+    }
+   },
+   {
+    "question": "What power is specifically listed as being reserved to the states by the 10th Amendment?",
+    "options": [
+     "declare war",
+     "running elections",
+     "regulate interstate commerce",
+     "coin money"
+    ],
+    "answer_index": 1,
+    "source_quote": "reserved = left to the states by the 10th Amendment. ex: running elections, issuing licenses, public school systems, local police",
+    "explanation": "The notes provide running elections as an example of a power reserved to the states.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      847,
+      976
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What was the main problem with the Articles of Confederation that led to the Constitutional Convention?",
+    "options": [
+     "It was too weak natl govt. couldnt tax, no president, no national court.",
+     "It gave too much power to the national government.",
+     "It allowed states to tax without national oversight.",
+     "It forced states to adopt a unitary system."
+    ],
+    "answer_index": 0,
+    "source_quote": "Articles of Confederation (1781-1789) = too weak natl govt. couldnt tax, no president, no national court.",
+    "explanation": "The notes state that the Articles of Confederation resulted in a national government that was too weak and could not tax, lack a president, or have a national court.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      343,
+      448
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "psychology-memory",
+  "repeat": 0,
+  "seconds": 4.8,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "According to the Atkinson-Shiffrin model, what is the characteristic duration of information held in sensory memory?",
+    "options": [
+     "for years",
+     "nearly unlimited amount of information",
+     "for less than a few seconds",
+     "about 15 to 30 seconds unless it is rehearsed"
+    ],
+    "answer_index": 2,
+    "source_quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+    "explanation": "The notes state that sensory memory holds information for less than a few seconds.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      241,
+      320
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What does the concept of chunking allow people to do regarding short-term memory?",
+    "options": [
+     "hold a small amount of information for about 15 to 30 seconds",
+     "actively workspace with parts such as the phonological loop",
+     "group items into meaningful units, lets people hold more information in short-term memory",
+     "keep information for years"
+    ],
+    "answer_index": 2,
+    "source_quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+    "explanation": "Chunking allows people to hold more information in short-term memory by grouping items.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      592,
+      707
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.917
+    }
+   },
+   {
+    "question": "Which type of long-term memory involves skills and habits that are performed without conscious effort?",
+    "options": [
+     "Short-term memory",
+     "Sensory memory",
+     "Explicit (declarative) memory",
+     "Implicit (non-declarative) memory"
+    ],
+    "answer_index": 3,
+    "source_quote": "Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+    "explanation": "The notes define implicit memory as including skills and habits done without conscious effort.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1150,
+      1269
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How does the spacing effect relate to studying?",
+    "options": [
+     "old information makes it harder to learn new information.",
+     "studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+     "practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+     "most forgetting happens quickly, soon after learning, and then levels off."
+    ],
+    "answer_index": 1,
+    "source_quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+    "explanation": "The notes explain that studying spread out over several sessions improves long-term retention compared to cramming.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1451,
+      1615
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "When new information hinders the ability to remember older information, this is an example of which type of interference?",
+    "options": [
+     "Proactive interference",
+     "The testing effect",
+     "Retroactive interference",
+     "The forgetting curve"
+    ],
+    "answer_index": 2,
+    "source_quote": "Retroactive interference happens when new information makes it harder to remember old information.",
+    "explanation": "The notes define retroactive interference as when new information interferes with remembering old information.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1881,
+      1979
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ },
+ {
+  "model": "gemma4:e4b",
+  "sample": "psychology-memory",
+  "repeat": 1,
+  "seconds": 5.4,
+  "generated": 5,
+  "passed": 5,
+  "fail_reasons": [],
+  "questions": [
+   {
+    "question": "What does the Atkinson-Shiffrin model describe regarding memory stores?",
+    "options": [
+     "The limitations of chunking in short-term memory.",
+     "The components of working memory like the phonological loop.",
+     "Three memory stores: sensory, short-term, and long-term.",
+     "The processes of encoding, storage, and retrieval."
+    ],
+    "answer_index": 2,
+    "source_quote": "The Atkinson-Shiffrin model describes three memory stores. Sensory memory holds a large amount of information for less than a few seconds. Short-term memory holds a small amount of information for about 15 to 30 seconds unless it is rehearsed. Long-term memory can hold a nearly unlimited amount of information for years.",
+    "explanation": "The quote explicitly states that the Atkinson-Shiffrin model describes three memory stores.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      182,
+      503
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "According to George Miller's findings, how many items can short-term memory hold, plus or minus two?",
+    "options": [
+     "Seven items, plus or minus two.",
+     "The amount determined by chunking.",
+     "A small amount for about 15 to 30 seconds.",
+     "A nearly unlimited amount for years."
+    ],
+    "answer_index": 0,
+    "source_quote": "George Miller found that short-term memory holds about seven items, plus or minus two.",
+    "explanation": "The quote directly states that George Miller found short-term memory holds about seven items, plus or minus two.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      505,
+      591
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "What is the function of chunking in relation to short-term memory?",
+    "options": [
+     "It allows people to hold more information in short-term memory by grouping items into meaningful units.",
+     "It describes the active workspace of working memory.",
+     "It is a process used to recall facts and events consciously.",
+     "It is the mechanism that causes proactive interference."
+    ],
+    "answer_index": 0,
+    "source_quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+    "explanation": "The quote defines chunking as grouping items into meaningful units that increases short-term memory capacity.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      592,
+      707
+     ],
+     "quote_match": 1.0,
+     "answer_match": 0.917
+    }
+   },
+   {
+    "question": "What does the spacing effect indicate about studying?",
+    "options": [
+     "Old information makes it harder to learn new information.",
+     "Practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+     "Cramming the same amount of study into one session leads to better long-term retention.",
+     "Studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session."
+    ],
+    "answer_index": 3,
+    "source_quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+    "explanation": "The quote defines the spacing effect as resulting in better retention when studying is spread out.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1451,
+      1615
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   },
+   {
+    "question": "How does retroactive interference manifest?",
+    "options": [
+     "New information makes it harder to remember old information.",
+     "Old information makes it harder to learn new information.",
+     "It is when memory is kept over time in the storage phase.",
+     "It occurs when the phonological loop is overloaded."
+    ],
+    "answer_index": 0,
+    "source_quote": "Retroactive interference happens when new information makes it harder to remember old information.",
+    "explanation": "The quote specifies that retroactive interference occurs when new information hinders the recall of old information.",
+    "check": {
+     "ok": true,
+     "reasons": [],
+     "span": [
+      1881,
+      1979
+     ],
+     "quote_match": 1.0,
+     "answer_match": 1.0
+    }
+   }
+  ]
+ }
+]

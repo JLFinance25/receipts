@@ -9,7 +9,7 @@ fetch("/static/proof.json", { cache: "no-store" }).then((r) => r.json()).then((d
   $("s-raw").textContent = raw.questions;
   $("s-raw-note").textContent = `${raw.runs} quizzes from ${d.model}`;
   $("s-removed").textContent = raw.removed;
-  $("s-removed-note").textContent = `${pct(raw.removed, raw.questions)} of raw questions`;
+  $("s-removed-note").textContent = `${pct(raw.removed, raw.questions)} of raw questions` + (raw.format_removed ? `, ${raw.format_removed} for broken format` : "");
 
   if (d.planted) {
     let c = 0, n = 0;

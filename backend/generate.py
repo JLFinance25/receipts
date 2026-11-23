@@ -88,7 +88,18 @@ def _ask(text: str, n: int, model: str | None, avoid: list[str], seed: int) -> l
     except llm.BadOutput:
         # one automatic retry with a cooler temperature
         data = llm.chat_json(SYSTEM, user, model=model, temperature=0.2)
-    return [q for q in data["questions"] if isinstance(q, dict)]
+    out = []
+    for q in data["questions"]:
+        if not isinstance(q, dict):
+            continue
+        opts, idx = q.get("options"), q.get("answer_index")
+        # small models sometimes add a 5th option; keep the marked one plus the first 3 others
+        if isinstance(opts, list) and len(opts) > 4 and isinstance(idx, int) and not isinstance(idx, bool) and 0 <= idx < len(opts):
+            others = [o for i, o in enumerate(opts) if i != idx][:3]
+            q["options"] = others[:idx] + [opts[idx]] + others[idx:] if idx <= 3 else others + [opts[idx]]
+            q["answer_index"] = min(idx, 3)
+        out.append(q)
+    return out
 
 
 def make_quiz(notes: str, n: int = 5, model: str | None = None, verify: bool = True) -> dict:
