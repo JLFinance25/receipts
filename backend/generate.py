@@ -19,6 +19,7 @@ Rules:
 - "answer_index" is the 0-based position of the correct option. Vary where the correct option appears.
 - Do not put the answer inside the question.
 - Do not write "NOT" or "EXCEPT" questions; the correct option must be stated in the quote.
+- Plain text only: no LaTeX, no markdown, no $ signs. Write formulas the way the notes write them (e.g. H2O).
 - "explanation": one short sentence saying why the answer is right, based on the quote.
 - Test understanding of important ideas (causes, definitions, steps, comparisons), not trivia like page numbers.
 Return JSON only."""

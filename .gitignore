@@ -6,3 +6,4 @@ run/
 *.pyc
 .DS_Store
 eval/raw/
+eval/private-notes/

@@ -99,3 +99,4 @@ button.link { border: 0; background: none; color: var(--accent); padding: 4px 6p
 .dropped { font-size: 14px; color: var(--muted); }
 .dropped summary { cursor: pointer; }
 .foot { text-align: center; padding: 8px 24px 24px; }
+.removed-note { margin: 0; color: var(--bad); }

@@ -125,6 +125,9 @@ function renderQ() {
   const ok = q.check && q.check.ok, basic = quiz.stats && quiz.stats.basic;
   $("q-check").className = "badge " + (ok ? "ok" : "warn");
   $("q-check").textContent = basic ? "Basic quiz (no AI)" : ok ? "Checked against your notes" : "Not verified";
+  const nd = (quiz.dropped || []).length;
+  $("q-removed").classList.toggle("hidden", nd === 0);
+  $("q-removed").textContent = nd ? `The checker removed ${nd} question${nd === 1 ? "" : "s"} it couldn't back up with your notes. See them on the results screen.` : "";
   $("q-text").textContent = q.question;
   const box = $("options"); box.innerHTML = "";
   q.options.forEach((o, i) => {
