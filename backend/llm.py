@@ -50,6 +50,8 @@ def chat_json(system: str, user: str, model: str | None = None, temperature: flo
         "think": False,
         "options": {"temperature": temperature, "num_ctx": 16384},
     }
+    if os.environ.get("QUIZ_NUM_GPU"):  # "0" = processor only, for the ordinary-computer test
+        body["options"]["num_gpu"] = int(os.environ["QUIZ_NUM_GPU"])
     try:
         r = httpx.post(f"{OLLAMA_URL}/api/chat", json=body, timeout=TIMEOUT)
     except (httpx.ConnectError, httpx.ConnectTimeout, httpx.ReadTimeout, httpx.RemoteProtocolError) as e:
