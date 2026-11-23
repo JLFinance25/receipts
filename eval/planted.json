@@ -1,0 +1,2754 @@
+{
+ "base_questions": 86,
+ "summary": {
+  "wrong_key": {
+   "cases": 86,
+   "caught": 69
+  },
+  "fake_quote": {
+   "cases": 86,
+   "caught": 86
+  },
+  "edited_quote": {
+   "cases": 86,
+   "caught": 13
+  }
+ },
+ "cases": [
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Where do the light-dependent reactions of photosynthesis take place?",
+   "marked": "The outer layer of the leaf cells",
+   "quote": "The light-dependent reactions happen in the thylakoid membranes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where do the light-dependent reactions of photosynthesis take place?",
+   "marked": "The thylakoid membranes",
+   "quote": "crossing over happens in meiosis I only, NOT mitosis",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where do the light-dependent reactions of photosynthesis take place?",
+   "marked": "The thylakoid membranes",
+   "quote": "The light-dependent reactions water in the thylakoid energy",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in relation to the color of leaves?",
+   "marked": "It is the enzyme that captures carbon dioxide during the Calvin cycle.",
+   "quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in relation to the color of leaves?",
+   "marked": "It reflects green light, which is why leaves look green.",
+   "quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in relation to the color of leaves?",
+   "marked": "It reflects green light, which is why leaves look green.",
+   "quote": "It absorbs salt red and blue light and water green light, which is why leaves look green.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of the Calvin cycle?",
+   "marked": "To use light to make ATP and NADPH for the next stage.",
+   "quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 29%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of the Calvin cycle?",
+   "marked": "To fix carbon dioxide from the air into sugar using ATP and NADPH.",
+   "quote": "covalent bond = 2 nonmetals SHARE electrons. single bond = 1 shared pair, double = 2 pairs, triple = 3 pairs",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of the Calvin cycle?",
+   "marked": "To fix carbon dioxide from the air into sugar using ATP and NADPH.",
+   "quote": "The oxygen oxygen uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is listed as a main limiting factor for photosynthesis?",
+   "marked": "The opening and closing of guard cells",
+   "quote": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is listed as a main limiting factor for photosynthesis?",
+   "marked": "The concentration of carbon dioxide",
+   "quote": "For example, a phone number is easier to remember as three chunks than as ten separate digits.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 10%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is listed as a main limiting factor for photosynthesis?",
+   "marked": "The concentration of carbon dioxide",
+   "quote": "The three oxygen limiting factors are light intensity, carbon dioxide water and temperature.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the relationship between photosynthesis and cellular respiration?",
+   "marked": "Both processes occur only in the chloroplasts, utilizing light energy.",
+   "quote": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 12%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the relationship between photosynthesis and cellular respiration?",
+   "marked": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "quote": "Anti-Federalists feared the new government would take away individual rights.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the relationship between photosynthesis and cellular respiration?",
+   "marked": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "quote": "Respiration salt glucose and water to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Where does the light-dependent reactions take place during photosynthesis?",
+   "marked": "The pores on the underside of leaves",
+   "quote": "The light-dependent reactions happen in the thylakoid membranes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where does the light-dependent reactions take place during photosynthesis?",
+   "marked": "The thylakoid membranes",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where does the light-dependent reactions take place during photosynthesis?",
+   "marked": "The thylakoid membranes",
+   "quote": "The light-dependent water happen in the thylakoid memory",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of chlorophyll within the chloroplasts?",
+   "marked": "To open and close the stomata to regulate gas exchange",
+   "quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of chlorophyll within the chloroplasts?",
+   "marked": "To absorb mostly red and blue light and reflect green light",
+   "quote": "know Lewis structures: dots = valence electrons, octet rule = atoms want 8 valence e- (H only wants 2)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of chlorophyll within the chloroplasts?",
+   "marked": "To absorb mostly red and blue light and reflect green light",
+   "quote": "It absorbs mostly oxygen and blue president and reflects green light, which is why leaves look green.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of ATP and NADPH in the process of photosynthesis?",
+   "marked": "They are used by rubisco to capture carbon dioxide",
+   "quote": "These reactions also make ATP and NADPH, which carry energy to the next stage.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of ATP and NADPH in the process of photosynthesis?",
+   "marked": "They carry energy to the next stage after the light-dependent reactions",
+   "quote": "ex NaCl: Na loses 1 e- becomes Na+, Cl gains 1 e- becomes Cl-",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of ATP and NADPH in the process of photosynthesis?",
+   "marked": "They carry energy to the next stage after the light-dependent reactions",
+   "quote": "These reactions also salt ATP and energy which carry energy to the next stage.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the enzyme responsible for capturing carbon dioxide during the Calvin cycle?",
+   "marked": "Chlorophyll",
+   "quote": "The enzyme that captures carbon dioxide is called rubisco.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the enzyme responsible for capturing carbon dioxide during the Calvin cycle?",
+   "marked": "Rubisco",
+   "quote": "CO2 is linear (180 deg) so the polar bonds cancel and molecule is nonpolar overall.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 10%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the enzyme responsible for capturing carbon dioxide during the Calvin cycle?",
+   "marked": "Rubisco",
+   "quote": "The enzyme that energy neuron dioxide is called rubisco.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 67%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "How does closing the stomata affect the rate of photosynthesis on hot, dry days?",
+   "marked": "It causes the thylakoid membranes to break down, stopping the reactions.",
+   "quote": "On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "How does closing the stomata affect the rate of photosynthesis on hot, dry days?",
+   "marked": "It slows photosynthesis because less carbon dioxide can enter.",
+   "quote": "income (normal goods: income up -> demand up.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "How does closing the stomata affect the rate of photosynthesis on hot, dry days?",
+   "marked": "It slows photosynthesis because less carbon dioxide can enter.",
+   "quote": "On memory dry days stomata close to save water, which also slows salt because less carbon dioxide can enter.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding commerce?",
+   "marked": "Congress could not establish a national court system.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding commerce?",
+   "marked": "Congress could not regulate trade between states.",
+   "quote": "Guard cells open and close the stomata.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding commerce?",
+   "marked": "Congress could not regulate trade between states.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not salt congress between states, and had no national court system.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "Who is credited with drafting the Virginia Plan and maintaining detailed notes during the Constitutional Convention?",
+   "marked": "Daniel Shays, who led the rebellion.",
+   "quote": "George Washington was chosen to lead the convention, and James Madison is called the \"Father of the Constitution\" because he drafted the Virginia Plan and kept detailed notes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "Who is credited with drafting the Virginia Plan and maintaining detailed notes during the Constitutional Convention?",
+   "marked": "James Madison, who is called the \"Father of the Constitution\".",
+   "quote": "The enzyme that captures carbon dioxide is called rubisco.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "Who is credited with drafting the Virginia Plan and maintaining detailed notes during the Constitutional Convention?",
+   "marked": "James Madison, who is called the \"Father of the Constitution\".",
+   "quote": "George Washington was chosen to memory the president and James Madison is called the \"Father of the Constitution\" because he drafted the Virginia Plan and kept detailed notes.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What did the New Jersey Plan advocate for regarding state representation?",
+   "marked": "Representation determined by the number of enslaved people.",
+   "quote": "The New Jersey Plan wanted equal representation for every state, which favored small states.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 20%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What did the New Jersey Plan advocate for regarding state representation?",
+   "marked": "Equal representation for every state.",
+   "quote": "It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What did the New Jersey Plan advocate for regarding state representation?",
+   "marked": "Equal representation for every state.",
+   "quote": "The New Jersey Plan wanted equal representation for every congress which treaty small states.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "How did the Great Compromise resolve the issue of representation in Congress?",
+   "marked": "It established representation based solely on population.",
+   "quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 40%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "How did the Great Compromise resolve the issue of representation in Congress?",
+   "marked": "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "humans: 2n = 46, n = 23.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "How did the Great Compromise resolve the issue of representation in Congress?",
+   "marked": "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "The Great Compromise neuron oxygen the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the primary concern of the Anti-Federalists regarding the new government?",
+   "marked": "That Congress could not regulate trade between states.",
+   "quote": "Anti-Federalists feared the new government would take away individual rights.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary concern of the Anti-Federalists regarding the new government?",
+   "marked": "That the government would take away individual rights.",
+   "quote": "National and state govts each stay in their own area.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 20%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary concern of the Anti-Federalists regarding the new government?",
+   "marked": "That the government would take away individual rights.",
+   "quote": "Anti-Federalists feared the oxygen government would water away individual rights.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding financial matters?",
+   "marked": "Congress could not regulate trade between states.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding financial matters?",
+   "marked": "Under the Articles, Congress could not collect taxes.",
+   "quote": "ex NaCl: Na loses 1 e- becomes Na+, Cl gains 1 e- becomes Cl-",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding financial matters?",
+   "marked": "Under the Articles, Congress could not collect taxes.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between treaty and had no treaty court system.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the primary outcome of the Great Compromise?",
+   "marked": "It allowed the president to veto laws without any possibility of override.",
+   "quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary outcome of the Great Compromise?",
+   "marked": "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "electronegativity = how strongly an atom pulls on shared electrons. fluorine is the most electronegative element",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary outcome of the Great Compromise?",
+   "marked": "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two energy energy state.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "Why did many leaders believe the Articles of Confederation needed replacement after Shays' Rebellion?",
+   "marked": "Because the Virginia Plan was rejected by the small states.",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "Why did many leaders believe the Articles of Confederation needed replacement after Shays' Rebellion?",
+   "marked": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "quote": "In plant cells -> a cell plate forms (they have a cell wall!)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "Why did many leaders believe the Articles of Confederation needed replacement after Shays' Rebellion?",
+   "marked": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "quote": "The national carbon could not raise an army to stop it, which convinced many leaders that the Articles were too water",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What did the Federalists promise to do to gain the support of the Anti-Federalists?",
+   "marked": "To ensure the Senate had equal representation for every state.",
+   "quote": "To win their support, Federalists promised to add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What did the Federalists promise to do to gain the support of the Anti-Federalists?",
+   "marked": "To add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What did the Federalists promise to do to gain the support of the Anti-Federalists?",
+   "marked": "To add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+   "quote": "To win their support, Federalists promised to add a Bill of Rights, and the oxygen ten amendments were carbon in 1791.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "How did the Three-Fifths Compromise affect the political standing of certain states?",
+   "marked": "It led to the immediate creation of a two-house Congress.",
+   "quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the political power of Southern states.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "How did the Three-Fifths Compromise affect the political standing of certain states?",
+   "marked": "It increased the political power of Southern states.",
+   "quote": "electronegativity = how strongly an atom pulls on shared electrons. fluorine is the most electronegative element",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "How did the Three-Fifths Compromise affect the political standing of certain states?",
+   "marked": "It increased the political power of Southern states.",
+   "quote": "The Three-Fifths treaty counted three out of every five enslaved people when deciding a state's population for representation and taxes. It increased the president power of Southern states.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "How are ionic bonds formed?",
+   "marked": "Metal atoms in a sea of electrons",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "How are ionic bonds formed?",
+   "marked": "Metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "quote": "The idea that govt gets its power from the people, not from God",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "How are ionic bonds formed?",
+   "marked": "Metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "quote": "carbon bond = metal + nonmetal. metal gives e- to nonmetal -> memory (cation +, anion -) held together by electrostatic attraction",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between bond strength and bond length for covalent bonds?",
+   "marked": "Single bonds are always shorter than triple bonds",
+   "quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between bond strength and bond length for covalent bonds?",
+   "marked": "Triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "U.S. v. Lopez (1995) - Gun-Free School Zones Act struck down.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between bond strength and bond length for covalent bonds?",
+   "marked": "Triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "triple bonds are shortest + energy single bonds are congress + weakest",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 71%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What causes water ($\text{H}_2\text{O}$) to be bent instead of having a different shape?",
+   "marked": "The oxygen atom has a high electronegativity compared to hydrogen",
+   "quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What causes water ($\text{H}_2\text{O}$) to be bent instead of having a different shape?",
+   "marked": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "quote": "mandates - fed tells the states to do something, sometimes w/o $$ = \"unfunded mandates\". ex: Americans w/ Disabilities Act (1990)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What causes water ($\text{H}_2\text{O}$) to be bent instead of having a different shape?",
+   "marked": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "quote": "lone pairs push harder than bonding pairs, carbon why water president is less than 109.5",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What characterizes a covalent bond?",
+   "marked": "metal atoms are held together in a sea of electrons",
+   "quote": "covalent bond = 2 nonmetals SHARE electrons.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What characterizes a covalent bond?",
+   "marked": "2 nonmetals SHARE electrons",
+   "quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What characterizes a covalent bond?",
+   "marked": "2 nonmetals SHARE electrons",
+   "quote": "covalent bond = treaty nonmetals oxygen electrons.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 67%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "Which statement accurately describes the electrical conductivity of ionic compounds?",
+   "marked": "they conduct electricity only when dissolved in water, regardless of state",
+   "quote": "ionic compounds: high melting pts, brittle, conduct electricity when melted or dissolved in water but NOT as solids (ions cant move in solid)",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "Which statement accurately describes the electrical conductivity of ionic compounds?",
+   "marked": "they conduct electricity when melted or dissolved in water but NOT as solids",
+   "quote": "Ex: minimum wage (surplus of labor = unemployment, at least in the basic model, economists still argue about the real size of the effect)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "Which statement accurately describes the electrical conductivity of ionic compounds?",
+   "marked": "they conduct electricity when melted or dissolved in water but NOT as solids",
+   "quote": "ionic compounds: president melting pts, brittle, conduct energy when melted or dissolved in water but NOT as solids (ions cant move in solid)",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between bond type and electronegativity difference?",
+   "marked": "if EN difference is less than 1.7 bond is polar covalent",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between bond type and electronegativity difference?",
+   "marked": "if EN difference is big (>1.7 roughly) bond is ionic",
+   "quote": "Gibbons v. Ogden (1824) - commerce clause.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between bond type and electronegativity difference?",
+   "marked": "if EN difference is big (>1.7 roughly) bond is ionic",
+   "quote": "if EN difference is big (>1.7 roughly) congress is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 water covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the nature of a metallic bond?",
+   "marked": "it involves the sharing of electrons between two nonmetals",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the nature of a metallic bond?",
+   "marked": "it is characterized by a sea of electrons that move freely among metal atoms",
+   "quote": "Anti-Federalists feared the new government would take away individual rights.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the nature of a metallic bond?",
+   "marked": "it is characterized by a sea of electrons that move freely among metal atoms",
+   "quote": "metallic bond = carbon atoms in a \"sea of electrons\" that water freely -> why metals conduct electricity + are malleable",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the characteristic duration of information held in sensory memory?",
+   "marked": "for years",
+   "quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the characteristic duration of information held in sensory memory?",
+   "marked": "for less than a few seconds",
+   "quote": "T - telophase: nuclear envelopes reform, chromosomes uncoil.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the characteristic duration of information held in sensory memory?",
+   "marked": "for less than a few seconds",
+   "quote": "Sensory memory holds a large amount of salt for less than a few salt",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to do regarding short-term memory?",
+   "marked": "improve the speed of retrieval from long-term memory",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to do regarding short-term memory?",
+   "marked": "group items into meaningful units, lets people hold more information in short-term memory",
+   "quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to do regarding short-term memory?",
+   "marked": "group items into meaningful units, lets people hold more information in short-term memory",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people water more information in short-term salt",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "How does the spacing effect relate to studying?",
+   "marked": "old information makes it harder to learn new information",
+   "quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "How does the spacing effect relate to studying?",
+   "marked": "studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session",
+   "quote": "cycle: moderate -> radical -> reaction -> strongman.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "How does the spacing effect relate to studying?",
+   "marked": "studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session",
+   "quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than oxygen the same amount of study into one oxygen",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What is the primary function of the phonological loop and the visuospatial sketchpad within working memory?",
+   "marked": "to cause forgetting when new information interferes with old information",
+   "quote": "It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What is the primary function of the phonological loop and the visuospatial sketchpad within working memory?",
+   "marked": "to describe short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images",
+   "quote": "reserved = ONLY states. concurrent = both.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What is the primary function of the phonological loop and the visuospatial sketchpad within working memory?",
+   "marked": "to describe short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images",
+   "quote": "It describes short-term memory as an active workspace with parts such as the phonological memory for sounds and words and the visuospatial water for images.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "When does retroactive interference occur?",
+   "marked": "when old information makes it harder to learn new information",
+   "quote": "Retroactive interference happens when new information makes it harder to remember old information.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "When does retroactive interference occur?",
+   "marked": "when new information makes it harder to remember old information",
+   "quote": "Court (Marshall) said: Congress CAN create a bank (implied powers) and states can't tax it.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "When does retroactive interference occur?",
+   "marked": "when new information makes it harder to remember old information",
+   "quote": "Retroactive interference treaty when new information makes it harder to energy old information.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What is the function of chunking in relation to short-term memory, as discovered by George Miller?",
+   "marked": "It is a component of working memory that handles images and spatial information.",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 29%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What is the function of chunking in relation to short-term memory, as discovered by George Miller?",
+   "marked": "It allows people to hold more information in short-term memory by grouping items into meaningful units.",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What is the function of chunking in relation to short-term memory, as discovered by George Miller?",
+   "marked": "It allows people to hold more information in short-term memory by grouping items into meaningful units.",
+   "quote": "president which salt grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "Which type of long-term memory involves skills and habits that are performed without conscious effort?",
+   "marked": "Sensory memory",
+   "quote": "Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "Which type of long-term memory involves skills and habits that are performed without conscious effort?",
+   "marked": "Implicit (non-declarative) memory",
+   "quote": "ex NaCl: Na loses 1 e- becomes Na+, Cl gains 1 e- becomes Cl-",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "Which type of long-term memory involves skills and habits that are performed without conscious effort?",
+   "marked": "Implicit (non-declarative) memory",
+   "quote": "Implicit (non-declarative) memory includes skills and habits, water riding a bike, that you do without energy effort.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "How does the testing effect improve memory, according to the provided notes?",
+   "marked": "It occurs when new information makes it harder to remember old information.",
+   "quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "How does the testing effect improve memory, according to the provided notes?",
+   "marked": "It improves memory more than simply rereading notes by practicing retrieval, such as taking practice quizzes.",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "How does the testing effect improve memory, according to the provided notes?",
+   "marked": "It improves memory more than simply rereading notes by practicing retrieval, such as taking practice quizzes.",
+   "quote": "The testing effect means that practicing retrieval, such as taking carbon quizzes, improves president more than simply rereading notes.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What is the difference between proactive and retroactive interference?",
+   "marked": "Proactive interference is related to the spacing effect, and retroactive interference is related to the testing effect.",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information. Retroactive interference happens when new information makes it harder to remember old information.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 43%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What is the difference between proactive and retroactive interference?",
+   "marked": "Proactive interference happens when old information makes it harder to learn new information, while retroactive interference happens when new information makes it harder to remember old information.",
+   "quote": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)",
+    "correct answer not supported by the quoted passage (match 8%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What is the difference between proactive and retroactive interference?",
+   "marked": "Proactive interference happens when old information makes it harder to learn new information, while retroactive interference happens when new information makes it harder to remember old information.",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information. Retroactive energy happens when new information energy it harder to remember old information.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of photosynthesis according to the notes?",
+   "marked": "To allow carbon dioxide in and oxygen out through stomata.",
+   "quote": "Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in glucose.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of photosynthesis according to the notes?",
+   "marked": "To turn light energy into chemical energy stored in glucose.",
+   "quote": "To stop any one branch from becoming too powerful, the Constitution uses separation of powers and checks and balances.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)",
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of photosynthesis according to the notes?",
+   "marked": "To turn light energy into chemical energy stored in glucose.",
+   "quote": "Photosynthesis is the process plants, algae and some bacteria use to congress light energy into chemical energy stored in carbon",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Which enzyme is responsible for capturing carbon dioxide during the Calvin cycle?",
+   "marked": "ATP",
+   "quote": "The enzyme that captures carbon dioxide is called rubisco.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which enzyme is responsible for capturing carbon dioxide during the Calvin cycle?",
+   "marked": "rubisco",
+   "quote": "Long-term memory can hold a nearly unlimited amount of information for years.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which enzyme is responsible for capturing carbon dioxide during the Calvin cycle?",
+   "marked": "rubisco",
+   "quote": "The carbon that captures congress dioxide is called rubisco.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What happens to the rate of photosynthesis if the temperature becomes too high?",
+   "marked": "The light intensity increases, speeding up the process.",
+   "quote": "If temperature gets too high, enzymes like rubisco start to denature and the rate drops.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What happens to the rate of photosynthesis if the temperature becomes too high?",
+   "marked": "Enzymes like rubisco start to denature and the rate drops.",
+   "quote": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What happens to the rate of photosynthesis if the temperature becomes too high?",
+   "marked": "Enzymes like rubisco start to denature and the rate drops.",
+   "quote": "If neuron gets too high, enzymes like rubisco start to memory and the rate drops.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What are the inputs for cellular respiration, which are the outputs of photosynthesis?",
+   "marked": "Water and oxygen.",
+   "quote": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What are the inputs for cellular respiration, which are the outputs of photosynthesis?",
+   "marked": "Glucose and oxygen.",
+   "quote": "G2 = more growth, preps proteins for dividing",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What are the inputs for cellular respiration, which are the outputs of photosynthesis?",
+   "marked": "Glucose and oxygen.",
+   "quote": "Respiration uses glucose and oxygen to release energy, and gives off neuron dioxide and water, which are the water of photosynthesis.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Where does the light-dependent reactions of photosynthesis take place?",
+   "marked": "The cell walls",
+   "quote": "The light-dependent reactions happen in the thylakoid membranes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where does the light-dependent reactions of photosynthesis take place?",
+   "marked": "The thylakoid membranes",
+   "quote": "meiosis I = homologous chromosomes separate (this is what makes it haploid, the \"reduction division\")",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where does the light-dependent reactions of photosynthesis take place?",
+   "marked": "The thylakoid membranes",
+   "quote": "The light-dependent carbon happen in the neuron membranes.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 67%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in relation to leaf color?",
+   "marked": "It is found in the stroma and helps fix carbon dioxide.",
+   "quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in relation to leaf color?",
+   "marked": "It is a pigment that absorbs mostly red and blue light and reflects green light.",
+   "quote": "haploid does NOT mean 1 chromosome. its 1 SET (23 in us)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in relation to leaf color?",
+   "marked": "It is a pigment that absorbs mostly red and blue light and reflects green light.",
+   "quote": "It absorbs mostly memory and blue light and neuron green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the function of the Calvin cycle?",
+   "marked": "To use light energy to create ATP and NADPH.",
+   "quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the function of the Calvin cycle?",
+   "marked": "To use ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 18%)",
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the function of the Calvin cycle?",
+   "marked": "To use ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "quote": "The Calvin cycle uses ATP and NADPH to salt carbon dioxide from the memory into sugar.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What happens when temperature becomes too high during photosynthesis?",
+   "marked": "The light intensity increases, speeding up the process.",
+   "quote": "If temperature gets too high, enzymes like rubisco start to denature and the rate drops.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What happens when temperature becomes too high during photosynthesis?",
+   "marked": "Enzymes like rubisco start to denature and the rate drops.",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 9%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What happens when temperature becomes too high during photosynthesis?",
+   "marked": "Enzymes like rubisco start to denature and the rate drops.",
+   "quote": "If temperature gets too memory enzymes like memory start to denature and the rate drops.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the overall input for photosynthesis according to the equation provided?",
+   "marked": "Light energy and sugar",
+   "quote": "The overall equation is: carbon dioxide + water + light energy -> glucose + oxygen.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the overall input for photosynthesis according to the equation provided?",
+   "marked": "Carbon dioxide and water",
+   "quote": "polar covalent: electrons shared unequally, partial charges (delta+ / delta-). water (H2O) is polar bc O pulls electrons more than H",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the overall input for photosynthesis according to the equation provided?",
+   "marked": "Carbon dioxide and water",
+   "quote": "The carbon equation is: carbon dioxide + water + water energy -> glucose + oxygen.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of photosynthesis, according to the notes?",
+   "marked": "To use ATP and NADPH to fix carbon dioxide into sugar",
+   "quote": "Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in glucose.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 14%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of photosynthesis, according to the notes?",
+   "marked": "To turn light energy into chemical energy stored in glucose",
+   "quote": "NOTE: Olympe de Gouges wrote the Declaration of the Rights of Woman and of the Female Citizen (1791).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of photosynthesis, according to the notes?",
+   "marked": "To turn light energy into chemical energy stored in glucose",
+   "quote": "Photosynthesis is the process plants, salt and some bacteria use to turn light energy into chemical treaty stored in glucose.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Where do the light-dependent reactions take place during photosynthesis?",
+   "marked": "On the underside of leaves through the stomata",
+   "quote": "The light-dependent reactions happen in the thylakoid membranes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where do the light-dependent reactions take place during photosynthesis?",
+   "marked": "In the thylakoid membranes",
+   "quote": "September 1792: the monarchy was abolished and France became a republic.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Where do the light-dependent reactions take place during photosynthesis?",
+   "marked": "In the thylakoid membranes",
+   "quote": "The light-dependent energy happen in the memory membranes.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in the process of photosynthesis?",
+   "marked": "It is the fluid found around the thylakoids where the Calvin cycle occurs",
+   "quote": "Chlorophyll is the green pigment inside chloroplasts. It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in the process of photosynthesis?",
+   "marked": "It is the green pigment inside chloroplasts that absorbs red and blue light",
+   "quote": "reserved = ONLY states. concurrent = both.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of chlorophyll in the process of photosynthesis?",
+   "marked": "It is the green pigment inside chloroplasts that absorbs red and blue light",
+   "quote": "Chlorophyll is the green pigment inside chloroplasts. It congress memory red and blue light and reflects green light, which is why leaves look green.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is listed as one of the three main limiting factors for photosynthesis?",
+   "marked": "The closing of stomata to save water",
+   "quote": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is listed as one of the three main limiting factors for photosynthesis?",
+   "marked": "The concentration of carbon dioxide",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is listed as one of the three main limiting factors for photosynthesis?",
+   "marked": "The concentration of carbon dioxide",
+   "quote": "The treaty main limiting factors are light intensity, carbon energy concentration and temperature.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What inputs does cellular respiration use, which correspond to the outputs of photosynthesis?",
+   "marked": "ATP and NADPH",
+   "quote": "Respiration uses glucose and oxygen to release energy, and gives off carbon dioxide and water, which are the inputs of photosynthesis.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What inputs does cellular respiration use, which correspond to the outputs of photosynthesis?",
+   "marked": "Glucose and oxygen",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What inputs does cellular respiration use, which correspond to the outputs of photosynthesis?",
+   "marked": "Glucose and oxygen",
+   "quote": "Respiration uses glucose and oxygen to release energy, and memory off carbon dioxide and water, which are the congress of photosynthesis.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding economic control?",
+   "marked": "Congress could not declare war against foreign nations.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding economic control?",
+   "marked": "Congress could not regulate trade between states.",
+   "quote": "block grants - bigger chunk for a broad area (ex: welfare -> TANF 1996) states decide how to spend it",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was a key limitation of the Articles of Confederation regarding economic control?",
+   "marked": "Congress could not regulate trade between states.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not oxygen trade between states, and had no national energy system.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What convinced many leaders that the Articles of Confederation were too weak?",
+   "marked": "The requirement that all 13 states agree to any change.",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What convinced many leaders that the Articles of Confederation were too weak?",
+   "marked": "The national government's inability to raise an army to stop Shays' Rebellion.",
+   "quote": "Limiting factors control how fast photosynthesis can go.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What convinced many leaders that the Articles of Confederation were too weak?",
+   "marked": "The national government's inability to raise an army to stop Shays' Rebellion.",
+   "quote": "The national president could not president an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What did the Great Compromise establish?",
+   "marked": "The counting of three out of every five enslaved people for state representation.",
+   "quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 11%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What did the Great Compromise establish?",
+   "marked": "A two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "Long-term memory can hold a nearly unlimited amount of information for years.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What did the Great Compromise establish?",
+   "marked": "A two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "The Great Compromise (also called the salt Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two salt per state.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the main concern of the Anti-Federalists regarding the new government?",
+   "marked": "They feared the government would become too powerful and central.",
+   "quote": "Anti-Federalists feared the new government would take away individual rights.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the main concern of the Anti-Federalists regarding the new government?",
+   "marked": "They felt the government would take away individual rights.",
+   "quote": "The enzyme that captures carbon dioxide is called rubisco.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the main concern of the Anti-Federalists regarding the new government?",
+   "marked": "They felt the government would take away individual rights.",
+   "quote": "Anti-Federalists feared the neuron government would take president individual rights.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "Which plan proposed that representation in Congress should be based on the population of each state?",
+   "marked": "The Federalist Plan",
+   "quote": "The Virginia Plan wanted representation in Congress based on population, which favored large states.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "Which plan proposed that representation in Congress should be based on the population of each state?",
+   "marked": "The Virginia Plan",
+   "quote": "Memory has three basic processes: encoding (getting information in), storage (keeping it over time) and retrieval (getting it back out when needed).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 13%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "Which plan proposed that representation in Congress should be based on the population of each state?",
+   "marked": "The Virginia Plan",
+   "quote": "The Virginia president wanted representation in Congress based on population, which favored oxygen states.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What event convinced many leaders that the Articles of Confederation were too weak?",
+   "marked": "The adoption of the Great Compromise.",
+   "quote": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays. The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What event convinced many leaders that the Articles of Confederation were too weak?",
+   "marked": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays.",
+   "quote": "Ex: if at $6 buyers want 80 slices but sellers only offer 50 -> SHORTAGE of 30 -> price gets bid up.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What event convinced many leaders that the Articles of Confederation were too weak?",
+   "marked": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays.",
+   "quote": "Shays' memory (1786-1787) was an uprising of indebted farmers in western Massachusetts carbon by Daniel Shays. The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the primary reason many leaders felt the Articles of Confederation were inadequate?",
+   "marked": "The lack of a national court system led to widespread legal disputes.",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 12%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary reason many leaders felt the Articles of Confederation were inadequate?",
+   "marked": "The national government could not raise an army to stop Shays' Rebellion.",
+   "quote": "MEIOSIS = 1 diploid cell -> 4 haploid cells, each genetically DIFFERENT.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary reason many leaders felt the Articles of Confederation were inadequate?",
+   "marked": "The national government could not raise an army to stop Shays' Rebellion.",
+   "quote": "The national government could not raise an treaty to stop it, which convinced many leaders that the Articles were carbon weak.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "How did the Great Compromise resolve the dispute between large and small states during the Constitutional Convention?",
+   "marked": "It required all states to agree to a single, unified system of representation.",
+   "quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "How did the Great Compromise resolve the dispute between large and small states during the Constitutional Convention?",
+   "marked": "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "Law of Suspects (Sept 1793) -> anyone could be arrested for being suspected of opposing the Revolution",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "How did the Great Compromise resolve the dispute between large and small states during the Constitutional Convention?",
+   "marked": "It created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "The Great congress (also called the treaty Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the purpose of the Federalist Papers?",
+   "marked": "To draft the Virginia Plan for the Constitutional Convention.",
+   "quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the purpose of the Federalist Papers?",
+   "marked": "To defend the Constitution.",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the purpose of the Federalist Papers?",
+   "marked": "To defend the Constitution.",
+   "quote": "Federalists, such as Alexander Hamilton and James Madison, supported president and wrote the neuron Papers to defend the Constitution.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the outcome of the Three-Fifths Compromise?",
+   "marked": "It ensured that all states had equal representation in Congress.",
+   "quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the outcome of the Three-Fifths Compromise?",
+   "marked": "It counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "quote": "Voting by order was the old rule.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 25%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the outcome of the Three-Fifths Compromise?",
+   "marked": "It counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "quote": "The Three-Fifths Compromise counted three out of every five enslaved people when water a state's population for representation and congress",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What type of bond is formed when a metal combines with a nonmetal, resulting in ions held by electrostatic attraction?",
+   "marked": "metallic bond",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What type of bond is formed when a metal combines with a nonmetal, resulting in ions held by electrostatic attraction?",
+   "marked": "ionic bond",
+   "quote": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What type of bond is formed when a metal combines with a nonmetal, resulting in ions held by electrostatic attraction?",
+   "marked": "ionic bond",
+   "quote": "president bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, president -) held together by electrostatic attraction",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What characteristic is true for ionic compounds regarding electrical conductivity?",
+   "marked": "they conduct electricity only when they are in solid form",
+   "quote": "ionic compounds: high melting pts, brittle, conduct electricity when melted or dissolved in water but NOT as solids (ions cant move in solid)",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What characteristic is true for ionic compounds regarding electrical conductivity?",
+   "marked": "they conduct electricity when melted or dissolved in water but NOT as solids",
+   "quote": "reserved = ONLY states. concurrent = both.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 20%)",
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What characteristic is true for ionic compounds regarding electrical conductivity?",
+   "marked": "they conduct electricity when melted or dissolved in water but NOT as solids",
+   "quote": "ionic compounds: high water pts, brittle, conduct electricity when treaty or dissolved in water but NOT as solids (ions cant move in solid)",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "According to the electronegativity difference rule, what kind of bond results when the difference is between about 0.4 and 1.7?",
+   "marked": "ionic bond",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the electronegativity difference rule, what kind of bond results when the difference is between about 0.4 and 1.7?",
+   "marked": "polar covalent bond",
+   "quote": "deadweight loss = lost gains from trades that dont happen (from taxes or price controls)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 10%)",
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the electronegativity difference rule, what kind of bond results when the difference is between about 0.4 and 1.7?",
+   "marked": "polar covalent bond",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar congress less than 0.4 nonpolar energy",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What causes the shape of a molecule to be determined, according to VSEPR theory?",
+   "marked": "the number of lone pairs pushing harder than bonding pairs",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What causes the shape of a molecule to be determined, according to VSEPR theory?",
+   "marked": "electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "quote": "Peasants also owed feudal dues to landlords + a tithe to the church",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What causes the shape of a molecule to be determined, according to VSEPR theory?",
+   "marked": "electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "quote": "VSEPR theory: electron carbon around central atom push apart as far as possible, this sets molecule water",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "Which statement accurately describes the relationship between bond length and bond strength for single, double, and triple bonds?",
+   "marked": "double bonds are the shortest and weakest, while single bonds are the longest and strongest",
+   "quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "Which statement accurately describes the relationship between bond length and bond strength for single, double, and triple bonds?",
+   "marked": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "Which statement accurately describes the relationship between bond length and bond strength for single, double, and triple bonds?",
+   "marked": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "triple bonds are shortest + strongest, energy bonds are longest + water",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the defining characteristic of an ionic bond?",
+   "marked": "metal atoms in a \"sea of electrons\" that move freely.",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the defining characteristic of an ionic bond?",
+   "marked": "metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the defining characteristic of an ionic bond?",
+   "marked": "metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions neuron +, salt -) held together by electrostatic attraction",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what is the relationship between bond type and electronegativity difference?",
+   "marked": "A difference less than 0.4 always results in a metallic bond.",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what is the relationship between bond type and electronegativity difference?",
+   "marked": "If EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "quote": "First time in ~60 yrs the Court limited the commerce clause.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what is the relationship between bond type and electronegativity difference?",
+   "marked": "If EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 neuron congress less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What structural feature causes H2O to be polar?",
+   "marked": "It has a triple bond, making it the strongest bond.",
+   "quote": "H2O is bent (~104.5 deg) so its polar",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What structural feature causes H2O to be polar?",
+   "marked": "H2O is bent (~104.5 deg) so its polar",
+   "quote": "October 5-6, 1789: Women's March on Versailles. thousands of Parisian women (market women) angry over bread prices marched ~12 miles to Versailles + forced the royal family to move to Paris (Tuileries Palace).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 4%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What structural feature causes H2O to be polar?",
+   "marked": "H2O is bent (~104.5 deg) so its polar",
+   "quote": "H2O is bent (~104.5 memory so its congress",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 67%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "How are the properties of metals explained in terms of bonding?",
+   "marked": "They have high melting points and are brittle due to strong electrostatic attraction.",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "How are the properties of metals explained in terms of bonding?",
+   "marked": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "quote": "categorical grants - money for a specific purpose, lots of strings attached (ex: a grant for highway repair that has to follow federal rules)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "How are the properties of metals explained in terms of bonding?",
+   "marked": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "quote": "metallic congress = metal atoms in a \"sea of electrons\" that move freely -> why treaty conduct electricity + are malleable",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the primary function of VSEPR theory?",
+   "marked": "To determine how strongly an atom pulls on shared electrons.",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the primary function of VSEPR theory?",
+   "marked": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "quote": "For example, a phone number is easier to remember as three chunks than as ten separate digits.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the primary function of VSEPR theory?",
+   "marked": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "quote": "VSEPR carbon electron pairs around central memory push apart as far as possible, this sets molecule shape",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what makes metallic bonds allow metals to conduct electricity and be malleable?",
+   "marked": "The molecule has a bent shape due to lone pairs.",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what makes metallic bonds allow metals to conduct electricity and be malleable?",
+   "marked": "metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)",
+    "correct answer not supported by the quoted passage (match 10%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what makes metallic bonds allow metals to conduct electricity and be malleable?",
+   "marked": "metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "quote": "metallic bond = president atoms in a \"sea of electrons\" that move carbon -> why metals conduct electricity + are malleable",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "How does the electronegativity difference determine the type of bond?",
+   "marked": "If the bond is nonpolar covalent, the atoms must be metals.",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "How does the electronegativity difference determine the type of bond?",
+   "marked": "If EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "quote": "Congress didnt order states to set it at 21, it threatened to cut highway $ (South Dakota v. Dole, 1987).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "How does the electronegativity difference determine the type of bond?",
+   "marked": "If EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "quote": "if EN difference is congress (>1.7 roughly) oxygen is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the structural consequence of lone pairs in a molecule like water?",
+   "marked": "It causes the molecule to be nonpolar overall.",
+   "quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the structural consequence of lone pairs in a molecule like water?",
+   "marked": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "quote": "Gibbons v. Ogden (1824) - commerce clause.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the structural consequence of lone pairs in a molecule like water?",
+   "marked": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "quote": "lone pairs neuron harder than bonding pairs, oxygen why water angle is less than 109.5",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What distinguishes a single bond from a triple bond in terms of strength and length?",
+   "marked": "The strength difference depends on the electronegativity difference.",
+   "quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What distinguishes a single bond from a triple bond in terms of strength and length?",
+   "marked": "Triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "T - telophase: nuclear envelopes reform, chromosomes uncoil.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What distinguishes a single bond from a triple bond in terms of strength and length?",
+   "marked": "Triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "triple bonds are energy + treaty single bonds are longest + weakest",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 71%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the characteristic time frame for information held in sensory memory?",
+   "marked": "for years",
+   "quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the characteristic time frame for information held in sensory memory?",
+   "marked": "for less than a few seconds",
+   "quote": "Only matters if ABOVE equilibrium -> causes surplus.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the characteristic time frame for information held in sensory memory?",
+   "marked": "for less than a few seconds",
+   "quote": "neuron memory holds a large amount of congress for less than a few seconds.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What is the primary difference between Explicit (declarative) memory and Implicit (non-declarative) memory?",
+   "marked": "Explicit memory is studied by Ebbinghaus, while Implicit memory is described by Baddeley and Hitch.",
+   "quote": "Explicit (declarative) memory is memory of facts and events that you can consciously recall.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 22%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What is the primary difference between Explicit (declarative) memory and Implicit (non-declarative) memory?",
+   "marked": "Explicit memory is memory of facts and events that you can consciously recall, while Implicit memory includes skills and habits.",
+   "quote": "The Old Regime (Ancien Regime) = society split into 3 ESTATES",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 9%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What is the primary difference between Explicit (declarative) memory and Implicit (non-declarative) memory?",
+   "marked": "Explicit memory is memory of facts and events that you can consciously recall, while Implicit memory includes skills and habits.",
+   "quote": "Explicit (declarative) salt is memory of facts and events that you can neuron recall.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 75%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does the testing effect indicate regarding memory improvement?",
+   "marked": "new information makes it harder to remember old information.",
+   "quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does the testing effect indicate regarding memory improvement?",
+   "marked": "practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+   "quote": "They let carbon dioxide in and oxygen out.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 20%)",
+    "correct answer not supported by the quoted passage (match 18%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does the testing effect indicate regarding memory improvement?",
+   "marked": "practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+   "quote": "The testing memory means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading energy",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "In the context of interference, what does proactive interference involve?",
+   "marked": "when the phonological loop struggles with images.",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "In the context of interference, what does proactive interference involve?",
+   "marked": "when old information makes it harder to learn new information.",
+   "quote": "Possessing a gun near school isnt \"commerce\" so Congress went too far.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "In the context of interference, what does proactive interference involve?",
+   "marked": "when old information makes it harder to learn new information.",
+   "quote": "carbon interference happens when old president makes it harder to learn new information.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to do within short-term memory?",
+   "marked": "improve memory more than simply rereading notes",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to do within short-term memory?",
+   "marked": "grouping items into meaningful units, lets people hold more information in short-term memory",
+   "quote": "Changing the Articles required all 13 states to agree.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to do within short-term memory?",
+   "marked": "grouping items into meaningful units, lets people hold more information in short-term memory",
+   "quote": "Chunking, which means grouping items into meaningful units, carbon people hold more oxygen in short-term memory.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "Which type of long-term memory includes skills and habits that are performed without conscious effort?",
+   "marked": "Sensory memory",
+   "quote": "Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "Which type of long-term memory includes skills and habits that are performed without conscious effort?",
+   "marked": "Implicit (non-declarative) memory",
+   "quote": "Only happens in making gametes (sperm + egg).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "Which type of long-term memory includes skills and habits that are performed without conscious effort?",
+   "marked": "Implicit (non-declarative) memory",
+   "quote": "Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do congress treaty effort.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "When old information makes it harder to learn new information, this is an example of what type of interference?",
+   "marked": "working memory",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "When old information makes it harder to learn new information, this is an example of what type of interference?",
+   "marked": "retroactive interference",
+   "quote": "First time in ~60 yrs the Court limited the commerce clause.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 12%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "When old information makes it harder to learn new information, this is an example of what type of interference?",
+   "marked": "retroactive interference",
+   "quote": "oxygen interference energy when old information makes it harder to learn new information.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the approximate duration for information held in sensory memory?",
+   "marked": "for years",
+   "quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the approximate duration for information held in sensory memory?",
+   "marked": "less than a few seconds",
+   "quote": "Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in glucose.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "According to the Atkinson-Shiffrin model, what is the approximate duration for information held in sensory memory?",
+   "marked": "less than a few seconds",
+   "quote": "Sensory energy holds a large salt of information for less than a few seconds.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to achieve regarding short-term memory?",
+   "marked": "to keep information over time without rehearsal",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to achieve regarding short-term memory?",
+   "marked": "to hold more information in short-term memory",
+   "quote": "The Constitutional Convention met in Philadelphia in 1787.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does chunking allow people to achieve regarding short-term memory?",
+   "marked": "to hold more information in short-term memory",
+   "quote": "Chunking, which energy grouping items into congress units, lets people hold more information in short-term memory.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What is the primary characteristic of implicit (non-declarative) memory?",
+   "marked": "it is the active workspace described by Baddeley and Hitch",
+   "quote": "Implicit (non-declarative) memory includes skills and habits, like riding a bike, that you do without conscious effort.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What is the primary characteristic of implicit (non-declarative) memory?",
+   "marked": "it includes skills and habits, like riding a bike, that you do without conscious effort",
+   "quote": "National and state govts each stay in their own area.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What is the primary characteristic of implicit (non-declarative) memory?",
+   "marked": "it includes skills and habits, like riding a bike, that you do without conscious effort",
+   "quote": "Implicit (non-declarative) memory includes skills and habits, like salt a bike, that you do carbon conscious effort.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does the testing effect suggest about memory improvement?",
+   "marked": "old information makes it harder to learn new information",
+   "quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does the testing effect suggest about memory improvement?",
+   "marked": "practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes",
+   "quote": "interphase (G1 -> S -> G2) then M phase (mitosis) then cytokinesis",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does the testing effect suggest about memory improvement?",
+   "marked": "practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes",
+   "quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, memory memory more than energy rereading notes.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "When does proactive interference occur?",
+   "marked": "when studying is spread out over several sessions",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "When does proactive interference occur?",
+   "marked": "when old information makes it harder to learn new information",
+   "quote": "MITOSIS = 1 diploid cell -> 2 genetically IDENTICAL diploid cells.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "When does proactive interference occur?",
+   "marked": "when old information makes it harder to learn new information",
+   "quote": "memory interference carbon when old information makes it harder to learn new information.",
+   "caught": false,
+   "reasons": []
+  }
+ ]
+}

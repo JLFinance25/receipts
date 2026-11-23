@@ -1,0 +1,106 @@
+"""Build frontend/proof.json for the "How we test it" page, only from files on disk:
+eval/results/*.json (model runs), eval/HAND-CHECK.md (person's marks) and eval/planted.json (planted-error test).
+Usage: uv run python eval/make_proof.py
+"""
+from __future__ import annotations
+
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+OUT = ROOT.parent / "frontend" / "proof.json"
+SAMPLES = ROOT.parent / "samples"
+MODEL = "gemma4:e4b"
+
+
+def median(xs):
+    xs = sorted(x for x in xs if x is not None)
+    return xs[len(xs) // 2] if xs else None
+
+
+def hand_check():
+    """Count the person's marks in HAND-CHECK.md. Blank cells = not checked yet."""
+    p = ROOT / "HAND-CHECK.md"
+    if not p.exists():
+        return None
+    a_right = a_marked = b_right = b_marked = 0
+    part = None
+    for line in p.read_text().splitlines():
+        if line.startswith("## A"):
+            part = "A"
+        elif line.startswith("## B"):
+            part = "B"
+        elif part and re.match(r"\|\s*\d+\s*\|", line):
+            cells = [c.strip().lower() for c in line.strip("|").split("|")]
+            mark = cells[4] if part == "A" else cells[5]
+            if mark[:1] in ("y", "n"):
+                if part == "A":
+                    a_marked += 1
+                    a_right += mark.startswith("y")
+                else:
+                    b_marked += 1
+                    b_right += mark.startswith("y")
+    return {"kept_marked": a_marked, "kept_right": a_right, "removed_marked": b_marked, "removed_right": b_right}
+
+
+def main():
+    runs = []
+    for f in sorted((ROOT / "results").glob("*.json")):
+        for r in json.loads(f.read_text()):
+            r["file"] = f.stem
+            runs.append(r)
+
+    # model comparison: the run file that tested more than one model
+    multi = {}
+    for r in runs:
+        multi.setdefault(r["file"], set()).add(r["model"])
+    cmp_file = max(multi, key=lambda k: (len(multi[k]), k))
+    models = []
+    for m in sorted({r["model"] for r in runs if r["file"] == cmp_file}):
+        rs = [r for r in runs if r["file"] == cmp_file and r["model"] == m]
+        g = sum(r["generated"] for r in rs)
+        p = sum(r["passed"] for r in rs)
+        models.append({"model": m, "questions": g, "passed": p, "seconds": median(r["seconds"] for r in rs),
+                       "chosen": m == MODEL})
+
+    # every raw question the chosen model wrote, across all runs
+    g_runs = [r for r in runs if r["model"] == MODEL]
+    total = sum(r["generated"] for r in g_runs)
+    passed = sum(r["passed"] for r in g_runs)
+    caught = []
+    for r in g_runs:
+        notes = (SAMPLES / f"{r['sample']}.txt").read_text() if (SAMPLES / f"{r['sample']}.txt").exists() else ""
+        for q in r["questions"]:
+            if q["check"]["ok"]:
+                continue
+            ai = q["options"][q["answer_index"]] if isinstance(q.get("answer_index"), int) and 0 <= q["answer_index"] < len(q.get("options", [])) else "?"
+            span = q["check"].get("span")
+            caught.append({
+                "note": r["sample"], "run": r["file"], "question": q.get("question", ""), "ai_answer": ai,
+                "quote": q.get("source_quote", ""),
+                "notes_say": notes[span[0]:span[1]] if span and notes else "",
+                "reason": "; ".join(q["check"]["reasons"]),
+            })
+
+    planted = None
+    pp = ROOT / "planted.json"
+    if pp.exists():
+        planted = json.loads(pp.read_text()).get("summary")
+
+    out = {
+        "model": MODEL,
+        "comparison_run": cmp_file,
+        "models": models,
+        "raw": {"runs": len(g_runs), "questions": total, "passed": passed, "removed": total - passed,
+                "files": sorted({r["file"] for r in g_runs})},
+        "caught": caught,
+        "hand_check": hand_check(),
+        "planted": planted,
+    }
+    OUT.write_text(json.dumps(out, indent=1))
+    print(f"wrote {OUT.relative_to(ROOT.parent)}: {total} questions, {len(caught)} caught, planted={planted is not None}")
+
+
+if __name__ == "__main__":
+    main()

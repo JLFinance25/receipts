@@ -1,0 +1,95 @@
+{
+ "model": "gemma4:e4b",
+ "comparison_run": "20261122-1820",
+ "models": [
+  {
+   "model": "gemma4:e4b",
+   "questions": 40,
+   "passed": 37,
+   "seconds": 5.3,
+   "chosen": true
+  },
+  {
+   "model": "llama3.2:latest",
+   "questions": 40,
+   "passed": 29,
+   "seconds": 5.9,
+   "chosen": false
+  },
+  {
+   "model": "qwen3:8b",
+   "questions": 40,
+   "passed": 35,
+   "seconds": 48.8,
+   "chosen": false
+  }
+ ],
+ "raw": {
+  "runs": 20,
+  "questions": 100,
+  "passed": 96,
+  "removed": 4,
+  "files": [
+   "20261122-1820",
+   "20261122-2034"
+  ]
+ },
+ "caught": [
+  {
+   "note": "messy-chem-bonding",
+   "run": "20261122-1820",
+   "question": "What characteristic describes metallic bonds?",
+   "ai_answer": "Electrons are shared unequally between two nonmetals",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "notes_say": "- metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "reason": "correct answer not supported by the quoted passage (match 17%)"
+  },
+  {
+   "note": "messy-chem-bonding",
+   "run": "20261122-1820",
+   "question": "What determines the shape of a molecule according to VSEPR theory?",
+   "ai_answer": "The electronegativity difference between the bonded atoms",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "notes_say": "- VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "reason": "correct answer not supported by the quoted passage (match 0%)"
+  },
+  {
+   "note": "messy-chem-bonding",
+   "run": "20261122-1820",
+   "question": "What determines the shape of a molecule according to VSEPR theory?",
+   "ai_answer": "the electronegativity difference between the atoms involved",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "notes_say": "- VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "reason": "correct answer not supported by the quoted passage (match 0%)"
+  },
+  {
+   "note": "psychology-memory",
+   "run": "20261122-2034",
+   "question": "What does chunking allow people to do regarding short-term memory?",
+   "ai_answer": "improve memory more than simply rereading notes",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "notes_say": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "reason": "correct answer not supported by the quoted passage (match 33%)"
+  }
+ ],
+ "hand_check": {
+  "kept_marked": 0,
+  "kept_right": 0,
+  "removed_marked": 0,
+  "removed_right": 0
+ },
+ "planted": {
+  "wrong_key": {
+   "cases": 86,
+   "caught": 69
+  },
+  "fake_quote": {
+   "cases": 86,
+   "caught": 86
+  },
+  "edited_quote": {
+   "cases": 86,
+   "caught": 13
+  }
+ }
+}

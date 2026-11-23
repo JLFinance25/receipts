@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Receipts</title>
-<link rel="stylesheet" href="/static/style.css?v=3">
+<link rel="stylesheet" href="/static/style.css?v=4">
 </head>
 <body>
 <header class="top">
@@ -15,7 +15,10 @@
       <p class="tag">Practice quizzes from your own notes. Every answer shows where it came from.</p>
     </div>
   </div>
-  <div id="ai-status" class="ai-status" aria-live="polite">Checking AI…</div>
+  <div class="top-right">
+    <a class="proof-link" href="/static/proof.html">How we test it</a>
+    <div id="ai-status" class="ai-status" aria-live="polite">Checking AI…</div>
+  </div>
 </header>
 
 <main class="layout">
@@ -100,6 +103,6 @@
   </section>
 </main>
 <footer class="foot muted small">Runs on a local open AI model. Your notes are not sent to any company. AI can still be wrong: check the receipt.</footer>
-<script src="/static/app.js?v=3"></script>
+<script src="/static/app.js?v=4"></script>
 </body>
 </html>

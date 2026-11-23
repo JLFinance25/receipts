@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receipts: how we test it</title>
+<link rel="stylesheet" href="/static/style.css?v=4">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true">R</span>
+    <div>
+      <h1>How we test the checker</h1>
+      <p class="tag">Every number on this page is computed from the test files in the repo (<code>eval/</code>). Nothing is typed in by hand.</p>
+    </div>
+  </div>
+  <a class="back" href="/">Back to the app</a>
+</header>
+
+<main class="proof">
+  <section class="stats" aria-label="Headline numbers">
+    <div class="stat"><span class="stat-label">Raw AI questions tested</span><span id="s-raw" class="stat-num">–</span><span id="s-raw-note" class="stat-note"></span></div>
+    <div class="stat"><span class="stat-label">Removed by the checker</span><span id="s-removed" class="stat-num">–</span><span id="s-removed-note" class="stat-note"></span></div>
+    <div class="stat"><span class="stat-label">Planted wrong answers caught</span><span id="s-planted" class="stat-num">–</span><span id="s-planted-note" class="stat-note"></span></div>
+    <div class="stat"><span class="stat-label">Hand-checked by a person</span><span id="s-hand" class="stat-num">–</span><span id="s-hand-note" class="stat-note"></span></div>
+  </section>
+
+  <section class="card">
+    <h2>Caught: questions a student would have seen without the checker</h2>
+    <p class="muted small">The AI marked the struck-out answer as correct. The checker compared it with the sentence the notes actually contain and removed the question.</p>
+    <div id="caught" class="caught"></div>
+  </section>
+
+  <div class="two">
+    <section class="card">
+      <h2>Planted-error test (no AI)</h2>
+      <p class="muted small">Real questions that passed, broken on purpose, then checked again.</p>
+      <table class="tbl"><thead><tr><th>What we broke</th><th class="num">Caught</th><th class="num">Rate</th></tr></thead><tbody id="planted"></tbody></table>
+      <p class="muted small">* Not harmful when missed: the app always shows the real sentence from the notes, never the AI's copy, and checks the answer against that real sentence.</p>
+    </section>
+    <section class="card">
+      <h2>Why Gemma 4</h2>
+      <p id="cmp-note" class="muted small"></p>
+      <table class="tbl"><thead><tr><th>Model</th><th class="num">Passed checker</th><th class="num">Seconds per quiz</th></tr></thead><tbody id="models"></tbody></table>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Limits we found</h2>
+    <ul class="limits">
+      <li>The checker compares words, not meaning. If a wrong option uses the same words as the source sentence, it can slip through. The planted-error test measures how often.</li>
+      <li>It rejects quotes the AI reworded heavily, even when the question is fine. That costs a little speed, never accuracy.</li>
+      <li>It checks the marked answer, not whether every wrong option is really wrong.</li>
+      <li>Pass rates above are the checker grading the AI. The honest accuracy number is the person's hand-check.</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot muted small">Test files: <code>eval/results/</code>, <code>eval/planted.json</code>, <code>eval/HAND-CHECK.md</code>. Rebuild this page's data with <code>uv run python eval/make_proof.py</code>.</footer>
+<script src="/static/proof.js?v=4"></script>
+</body>
+</html>

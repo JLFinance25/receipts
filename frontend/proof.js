@@ -1,0 +1,46 @@
+// "How we test it" page: renders frontend/proof.json (built by eval/make_proof.py from the eval files).
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pct = (a, b) => (b ? Math.round((100 * a) / b) + "%" : "–");
+const NAMES = { wrong_key: "Marked answer moved to a wrong option", fake_quote: "Source sentence taken from a different note", edited_quote: "Two words changed inside the source sentence*" };
+
+fetch("/static/proof.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+  const raw = d.raw;
+  $("s-raw").textContent = raw.questions;
+  $("s-raw-note").textContent = `${raw.runs} quizzes from ${d.model}`;
+  $("s-removed").textContent = raw.removed;
+  $("s-removed-note").textContent = `${pct(raw.removed, raw.questions)} of raw questions`;
+
+  if (d.planted) {
+    let c = 0, n = 0;
+    $("planted").innerHTML = Object.entries(d.planted).map(([k, v]) => {
+      c += v.caught; n += v.cases;
+      return `<tr><td>${esc(NAMES[k] || k)}</td><td class="num">${v.caught} / ${v.cases}</td><td class="num">${pct(v.caught, v.cases)}</td></tr>`;
+    }).join("");
+    const wk = d.planted.wrong_key;
+    if (wk) {
+      $("s-planted").textContent = pct(wk.caught, wk.cases);
+      $("s-planted-note").textContent = `${wk.caught} of ${wk.cases} planted wrong answers`;
+    }
+  }
+
+  const h = d.hand_check;
+  if (h && h.kept_marked) {
+    $("s-hand").textContent = `${h.kept_right} / ${h.kept_marked}`;
+    $("s-hand-note").textContent = `kept questions marked right by a person`;
+  } else {
+    $("s-hand").textContent = "Pending";
+    $("s-hand-note").textContent = "a person has not marked the sheet yet";
+  }
+
+  $("cmp-note").textContent = `Same notes and prompt for each model, checker scoring the raw output (run ${d.comparison_run}).`;
+  $("models").innerHTML = d.models.map((m) =>
+    `<tr class="${m.chosen ? "chosen" : ""}"><td>${esc(m.model)}${m.chosen ? " <span class='muted small'>(chosen)</span>" : ""}</td><td class="num">${m.passed} / ${m.questions} (${pct(m.passed, m.questions)})</td><td class="num">${m.seconds ?? "–"}</td></tr>`).join("");
+
+  $("caught").innerHTML = d.caught.length ? d.caught.map((c) => `
+    <article class="caught-item">
+      <p class="cq">${esc(c.question)}</p>
+      <p class="ai-said"><span class="lbl">AI's answer</span> <s>${esc(c.ai_answer)}</s></p>
+      <div class="receipt"><span class="receipt-label">What the notes say · ${esc(c.note)}</span><blockquote>${esc(c.notes_say || c.quote)}</blockquote></div>
+    </article>`).join("") : `<p class="muted">No questions were removed in these runs.</p>`;
+}).catch(() => { $("caught").innerHTML = `<p class="muted">Could not load proof.json. Run <code>uv run python eval/make_proof.py</code>.</p>`; });

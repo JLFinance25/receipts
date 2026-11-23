@@ -154,8 +154,9 @@ function choose(i) {
   $("fb-verdict").className = "verdict " + (right ? "good" : "bad");
   $("fb-verdict").textContent = right ? "Correct." : `Not quite. The answer is: ${q.options[q.answer_index]}`;
   $("fb-expl").textContent = q.explanation || "";
-  $("fb-quote").textContent = q.source_quote;
   const sp = q.check && q.check.span;
+  // show the real sentence from the notes, not the AI's copy of it, so the receipt is always true
+  $("fb-quote").textContent = sp ? notesAtQuiz.slice(sp[0], sp[1]).trim() : q.source_quote;
   const para = sp ? notesAtQuiz.slice(0, sp[0]).split(/\n\s*\n/).length : 0;
   $("fb-where").textContent = sp ? `Highlighted in your notes · paragraph ${para}` : "Not found in your notes";
   $("next").textContent = pos + 1 < order.length ? "Next question" : "See results";
