@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Receipts</title>
-<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/style.css?v=3">
 </head>
 <body>
 <header class="top">
@@ -36,7 +36,11 @@
     <!-- start -->
     <div id="v-start" class="view">
       <h2>2. Make a quiz</h2>
-      <p class="lead">Receipts writes multiple-choice questions from your notes, then <strong>checks every question against your notes</strong>. Questions it can't back up are thrown out before you see them.</p>
+      <ol class="how">
+        <li><span><strong>Paste your notes</strong> or pick a sample</span></li>
+        <li><span><strong>A local AI writes questions</strong>, each with the sentence it used</span></li>
+        <li class="check"><span><strong>The checker finds that sentence in your notes</strong> and throws out any question it can't prove</span></li>
+      </ol>
       <label class="row">Questions
         <select id="n"><option>3</option><option selected>5</option><option>8</option><option>10</option></select>
       </label>
@@ -68,13 +72,13 @@
         <p id="fb-verdict" class="verdict"></p>
         <p id="fb-expl"></p>
         <div class="receipt">
-          <span class="receipt-label">Receipt: from your notes</span>
+          <span class="receipt-label">Receipt · from your notes</span>
           <blockquote id="fb-quote"></blockquote>
-          <span class="muted small">Highlighted on the left.</span>
+          <span id="fb-where" class="muted small">Highlighted in your notes</span>
         </div>
         <button id="next" class="primary" type="button">Next question</button>
       </div>
-      <p class="hint muted small">Keys: 1–4 to answer, Enter for next.</p>
+      <p class="hint muted small"><kbd>1</kbd>–<kbd>4</kbd> to answer, <kbd>Enter</kbd> for next</p>
     </div>
 
     <!-- results -->
@@ -96,6 +100,6 @@
   </section>
 </main>
 <footer class="foot muted small">Runs on a local open AI model. Your notes are not sent to any company. AI can still be wrong: check the receipt.</footer>
-<script src="/static/app.js"></script>
+<script src="/static/app.js?v=3"></script>
 </body>
 </html>
