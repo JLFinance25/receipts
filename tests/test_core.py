@@ -56,6 +56,24 @@ def test_heavy_rewording_is_rejected_known_limit():
     assert not check_question(q, NOTES).ok
 
 
+def test_answer_in_notes_but_not_answering_question_passes_known_limit():
+    # Found in the Nov 23 R2 run (eval/r2/bio2.json): the checker proves the marked answer is in the notes,
+    # not that it answers the question. Oxygen is a by-product, not the "primary function". It still passes.
+    q = {
+        "question": "What is the primary function of the light-dependent reactions?",
+        "options": [
+            "To release oxygen as a by-product by splitting water molecules",
+            "To allow carbon dioxide to enter through the stomata",
+            "To fix carbon dioxide into sugar using ATP and NADPH",
+            "To use glucose and oxygen to release energy",
+        ],
+        "answer_index": 0,
+        "source_quote": "They use light to split water molecules, which releases oxygen as a by-product.",
+        "explanation": "",
+    }
+    assert check_question(q, NOTES).ok
+
+
 def test_basic_quiz_without_ai():
     r = make_basic_quiz(NOTES, 5)
     assert len(r["questions"]) >= 3
