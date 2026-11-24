@@ -1,17 +1,17 @@
 {
- "base_questions": 146,
+ "base_questions": 200,
  "summary": {
   "wrong_key": {
-   "cases": 146,
-   "caught": 140
+   "cases": 200,
+   "caught": 191
   },
   "fake_quote": {
-   "cases": 146,
-   "caught": 146
+   "cases": 200,
+   "caught": 200
   },
   "edited_quote": {
-   "cases": 146,
-   "caught": 25
+   "cases": 200,
+   "caught": 35
   }
  },
  "cases": [
@@ -4708,6 +4708,1748 @@
    "question": "How does retroactive interference manifest?",
    "marked": "New information makes it harder to remember old information.",
    "quote": "Retroactive interference happens when new president makes it water to remember old information.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of chlorophyll in photosynthesis?",
+   "marked": "To carry energy to the next stage",
+   "quote": "It absorbs mostly red and blue light and reflects green light, which is why leaves look green.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of chlorophyll in photosynthesis?",
+   "marked": "To absorb mostly red and blue light",
+   "quote": "His forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 9%)",
+    "correct answer not supported by the quoted passage (match 20%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the primary function of chlorophyll in photosynthesis?",
+   "marked": "To absorb mostly red and blue light",
+   "quote": "It absorbs mostly red and blue light and reflects green congress which is why leaves water green.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of the Calvin cycle in photosynthesis?",
+   "marked": "To use light to make ATP and NADPH",
+   "quote": "The Calvin cycle uses ATP and NADPH to fix carbon dioxide from the air into sugar.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 40%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of the Calvin cycle in photosynthesis?",
+   "marked": "To fix carbon dioxide from the air into sugar",
+   "quote": "Hermann Ebbinghaus studied forgetting by memorizing nonsense syllables.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the role of the Calvin cycle in photosynthesis?",
+   "marked": "To fix carbon dioxide from the air into sugar",
+   "quote": "The Calvin cycle uses ATP and NADPH to fix carbon memory from the congress into sugar.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is mentioned as a limiting factor for photosynthesis?",
+   "marked": "The rate of stomata opening",
+   "quote": "The three main limiting factors are light intensity, carbon dioxide concentration and temperature.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is mentioned as a limiting factor for photosynthesis?",
+   "marked": "Temperature",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "Which of the following is mentioned as a limiting factor for photosynthesis?",
+   "marked": "Temperature",
+   "quote": "The three main neuron president are light intensity, carbon dioxide concentration and temperature.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the overall process plants use to convert light energy into chemical energy stored in glucose?",
+   "marked": "The light-dependent reactions",
+   "quote": "Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in glucose.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the overall process plants use to convert light energy into chemical energy stored in glucose?",
+   "marked": "Photosynthesis",
+   "quote": "prices of related goods: substitutes (coke/pepsi) -> if pepsi price rises, demand for coke rises. complements (printers + ink) -> if printer price rises, demand for ink falls",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the overall process plants use to convert light energy into chemical energy stored in glucose?",
+   "marked": "Photosynthesis",
+   "quote": "Photosynthesis is the process plants, algae and some bacteria use to turn light energy into chemical energy stored in congress",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "biology-photosynthesis",
+   "question": "What is the consequence of stomata closing on hot, dry days?",
+   "marked": "It allows oxygen to be released, speeding up the process",
+   "quote": "On hot, dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can enter.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the consequence of stomata closing on hot, dry days?",
+   "marked": "It causes the rate of photosynthesis to slow because less carbon dioxide can enter",
+   "quote": "lone pairs push harder than bonding pairs, that's why water angle is less than 109.5",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 18%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "biology-photosynthesis",
+   "question": "What is the consequence of stomata closing on hot, dry days?",
+   "marked": "It causes the rate of photosynthesis to slow because less carbon dioxide can enter",
+   "quote": "On president dry days stomata close to save water, which also slows photosynthesis because less carbon dioxide can memory",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the primary reason that many leaders believed the Articles of Confederation were too weak?",
+   "marked": "The Virginia Plan favored small states over large states.",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary reason that many leaders believed the Articles of Confederation were too weak?",
+   "marked": "The national government could not raise an army to stop it [Shays' Rebellion].",
+   "quote": "2nd Estate = nobility. also tiny %, also mostly exempt from major taxes",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 22%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the primary reason that many leaders believed the Articles of Confederation were too weak?",
+   "marked": "The national government could not raise an army to stop it [Shays' Rebellion].",
+   "quote": "The national government could not raise an army to carbon it, which convinced many leaders that the Articles were too president",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What did the Great Compromise establish regarding the structure of Congress?",
+   "marked": "It ensured that the President could veto laws without any possibility of override.",
+   "quote": "The Great Compromise (also called the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What did the Great Compromise establish regarding the structure of Congress?",
+   "marked": "It established a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "Estimated ~16,000 official death sentences by guillotine, and many more died in prisons or w/o trial (numbers vary by source, UNVERIFIED exact total).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 6%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What did the Great Compromise establish regarding the structure of Congress?",
+   "marked": "It established a two-house Congress: the House of Representatives based on population and the Senate with two senators per state.",
+   "quote": "The Great Compromise (also energy the Connecticut Compromise) created a two-house Congress: the House of Representatives based on population and the Senate with two senators per carbon",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "Which group supported ratification of the Constitution and wrote the Federalist Papers to defend it?",
+   "marked": "Anti-Federalists, who feared the new government would take away individual rights.",
+   "quote": "Federalists, such as Alexander Hamilton and James Madison, supported ratification and wrote the Federalist Papers to defend the Constitution.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 11%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "Which group supported ratification of the Constitution and wrote the Federalist Papers to defend it?",
+   "marked": "Federalists, such as Alexander Hamilton and James Madison.",
+   "quote": "Haitian Revolution (1791-1804) was inspired partly by the Rights of Man; enslaved people in Saint-Domingue (led by Toussaint Louverture) fought for freedom and Haiti became independent in 1804.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 10%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "Which group supported ratification of the Constitution and wrote the Federalist Papers to defend it?",
+   "marked": "Federalists, such as Alexander Hamilton and James Madison.",
+   "quote": "Federalists, such as Alexander Hamilton and carbon Madison, supported memory and wrote the Federalist Papers to defend the Constitution.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was one of the limitations of the Articles of Confederation regarding the national government?",
+   "marked": "It had a national court system that could issue binding rulings.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Congress could not collect taxes.)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was one of the limitations of the Articles of Confederation regarding the national government?",
+   "marked": "Congress could not collect taxes.",
+   "quote": "ECON 101 - SUPPLY & DEMAND notes  (ch.3-4)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was one of the limitations of the Articles of Confederation regarding the national government?",
+   "marked": "Congress could not collect taxes.",
+   "quote": "carbon the Articles, Congress could not collect taxes, could not regulate trade between congress and had no national court system.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "history-us-constitution",
+   "question": "What was the purpose of the Three-Fifths Compromise?",
+   "marked": "To ensure that all states had equal representation in the Senate.",
+   "quote": "The Three-Fifths Compromise counted three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "history-us-constitution",
+   "question": "What was the purpose of the Three-Fifths Compromise?",
+   "marked": "To count three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "quote": "meiosis I = homologous chromosomes separate (this is what makes it haploid, the \"reduction division\")",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "history-us-constitution",
+   "question": "What was the purpose of the Three-Fifths Compromise?",
+   "marked": "To count three out of every five enslaved people when deciding a state's population for representation and taxes.",
+   "quote": "The Three-Fifths Compromise counted three neuron of every five enslaved people when deciding a state's congress for representation and taxes.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "What is the purpose of the S phase during interphase?",
+   "marked": "cell grows, does its normal job",
+   "quote": "S = DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the purpose of the S phase during interphase?",
+   "marked": "DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+   "quote": "U.S. v. Lopez (1995) - Gun-Free School Zones Act struck down.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 11%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the purpose of the S phase during interphase?",
+   "marked": "DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+   "quote": "S = carbon gets copied (synthesis) -> each chromosome water has 2 sister chromatids joined at the centromere",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "What is the result of mitosis?",
+   "marked": "4 haploid cells, each genetically DIFFERENT",
+   "quote": "MITOSIS = 1 diploid cell -> 2 genetically IDENTICAL diploid cells.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 33%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the result of mitosis?",
+   "marked": "2 diploid cells, each genetically IDENTICAL",
+   "quote": "Chunking, which means grouping items into meaningful units, lets people hold more information in short-term memory.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the result of mitosis?",
+   "marked": "2 diploid cells, each genetically IDENTICAL",
+   "quote": "MITOSIS = 1 diploid cell -> 2 genetically carbon energy cells.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "Which event occurs during prophase in mitosis (PMAT)?",
+   "marked": "nuclear envelopes reform, chromosomes uncoil",
+   "quote": "P - prophase: chromosomes condense + become visible, nuclear envelope breaks down, spindle fibers form from the centrosomes",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 40%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "Which event occurs during prophase in mitosis (PMAT)?",
+   "marked": "chromosomes condense + become visible, nuclear envelope breaks down, spindle fibers form from the centrosomes",
+   "quote": "block grants - bigger chunk for a broad area (ex: welfare -> TANF 1996) states decide how to spend it",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "Which event occurs during prophase in mitosis (PMAT)?",
+   "marked": "chromosomes condense + become visible, nuclear envelope breaks down, spindle fibers form from the centrosomes",
+   "quote": "P - prophase: chromosomes condense + water visible, congress envelope breaks down, spindle fibers form from the centrosomes",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "Where does crossing over occur?",
+   "marked": "in metaphase I, when each pair lines up randomly",
+   "quote": "1) crossing over - in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 20%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "Where does crossing over occur?",
+   "marked": "in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA",
+   "quote": "(ex: demand up + supply up -> Q definitely up, P unclear)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "Where does crossing over occur?",
+   "marked": "in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA",
+   "quote": "1) crossing over - in prophase I, homologous chromosomes oxygen up (called a tetrad / synapsis) and swap treaty of DNA.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "During which phase of the cell cycle does DNA get copied?",
+   "marked": "G1, where the cell grows and does its normal job",
+   "quote": "S = DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "During which phase of the cell cycle does DNA get copied?",
+   "marked": "S, when DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+   "quote": "AP GOV - UNIT 1 - FEDERALISM  (ms. rahman, period 4)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 29%)",
+    "correct answer not supported by the quoted passage (match 8%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "During which phase of the cell cycle does DNA get copied?",
+   "marked": "S, when DNA gets copied (synthesis) -> each chromosome now has 2 sister chromatids joined at the centromere",
+   "quote": "S = DNA gets copied (synthesis) -> energy chromosome now has 2 memory chromatids joined at the centromere",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "What is the primary purpose of meiosis?",
+   "marked": "Checking for DNA damage at the G1 checkpoint",
+   "quote": "MEIOSIS = 1 diploid cell -> 4 haploid cells, each genetically DIFFERENT. Only happens in making gametes (sperm + egg).",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the primary purpose of meiosis?",
+   "marked": "Making gametes (sperm + egg)",
+   "quote": "Summer 1789 \"the Great Fear\": rumors of nobles' plots -> peasants attacked manor houses + burned feudal records",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the primary purpose of meiosis?",
+   "marked": "Making gametes (sperm + egg)",
+   "quote": "MEIOSIS = 1 diploid cell -> 4 haploid cells, each genetically memory Only happens in memory gametes (sperm + egg).",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "Which event is responsible for creating new combinations of alleles?",
+   "marked": "Random fertilization when sperm meets egg",
+   "quote": "1) crossing over - in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA. New combos of alleles",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "Which event is responsible for creating new combinations of alleles?",
+   "marked": "Crossing over in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA",
+   "quote": "\"Men are born and remain free and equal in rights.\"",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "Which event is responsible for creating new combinations of alleles?",
+   "marked": "Crossing over in prophase I, homologous chromosomes pair up (called a tetrad / synapsis) and swap pieces of DNA",
+   "quote": "1) crossing over - in prophase I, homologous chromosomes pair up (called a carbon / synapsis) and swap pieces of energy New combos of alleles",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-bio-cell-division",
+   "question": "What is the difference between the cytokinesis in animal and plant cells?",
+   "marked": "Animal cells form a cell plate, while plant cells pinch in with a cleavage furrow.",
+   "quote": "In animal cells -> cleavage furrow pinches in. In plant cells -> a cell plate forms (they have a cell wall!)",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Animal cells pinch in with a cleavage furrow, while plant ce)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the difference between the cytokinesis in animal and plant cells?",
+   "marked": "Animal cells pinch in with a cleavage furrow, while plant cells form a cell plate (they have a cell wall!).",
+   "quote": "polar covalent: electrons shared unequally, partial charges (delta+ / delta-). water (H2O) is polar bc O pulls electrons more than H",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)",
+    "correct answer not supported by the quoted passage (match 9%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-bio-cell-division",
+   "question": "What is the difference between the cytokinesis in animal and plant cells?",
+   "marked": "Animal cells pinch in with a cleavage furrow, while plant cells form a cell plate (they have a cell wall!).",
+   "quote": "In animal cells -> congress furrow pinches in. In plant cells -> a cell plate memory (they have a cell wall!)",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what causes the molecule shape to be determined?",
+   "marked": "the strength of the electrostatic attraction between ions.",
+   "quote": "VSEPR theory: electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what causes the molecule shape to be determined?",
+   "marked": "electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "quote": "It takes place in the chloroplasts, mostly in the cells of the leaf.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what causes the molecule shape to be determined?",
+   "marked": "electron pairs around central atom push apart as far as possible, this sets molecule shape",
+   "quote": "VSEPR theory: water pairs around central atom push apart as oxygen as possible, this sets molecule shape",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between the length and strength of single, double, and triple bonds?",
+   "marked": "Double bonds are shortest and strongest, while single bonds are longest and weakest.",
+   "quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Triple bonds are shortest + strongest, single bonds are long)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between the length and strength of single, double, and triple bonds?",
+   "marked": "Triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "power is split between the national govt + the states.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What is the relationship between the length and strength of single, double, and triple bonds?",
+   "marked": "Triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "quote": "triple bonds are water + water single bonds are longest + weakest",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What characteristic allows metals to conduct electricity and be malleable?",
+   "marked": "They form ionic bonds with nonmetals.",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What characteristic allows metals to conduct electricity and be malleable?",
+   "marked": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "quote": "GRANTS (how fed govt $ reaches the states)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What characteristic allows metals to conduct electricity and be malleable?",
+   "marked": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move energy -> why metals energy electricity + are malleable",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "When is a bond considered ionic based on electronegativity difference?",
+   "marked": "if EN difference is big (>1.7 roughly), the bond is polar covalent.",
+   "quote": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "When is a bond considered ionic based on electronegativity difference?",
+   "marked": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "quote": "National and state govts each stay in their own area.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "When is a bond considered ionic based on electronegativity difference?",
+   "marked": "if EN difference is big (>1.7 roughly) bond is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "quote": "if EN difference is big (>1.7 congress neuron is ionic, between about 0.4 and 1.7 polar covalent, less than 0.4 nonpolar covalent",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "What type of bond is formed when a metal reacts with a nonmetal?",
+   "marked": "metallic bond",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) held together by electrostatic attraction",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (ionic bond)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "What type of bond is formed when a metal reacts with a nonmetal?",
+   "marked": "ionic bond",
+   "quote": "It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "What type of bond is formed when a metal reacts with a nonmetal?",
+   "marked": "ionic bond",
+   "quote": "ionic bond = metal + nonmetal. metal gives e- to nonmetal -> ions (cation +, anion -) oxygen treaty by electrostatic attraction",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what causes metals to be malleable and conduct electricity?",
+   "marked": "the strong electrostatic attraction between ions",
+   "quote": "metallic bond = metal atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what causes metals to be malleable and conduct electricity?",
+   "marked": "the presence of a sea of electrons that move freely",
+   "quote": "Down syndrome = 3 copies of chromosome 21 (trisomy 21).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 40%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-chem-bonding",
+   "question": "According to the notes, what causes metals to be malleable and conduct electricity?",
+   "marked": "the presence of a sea of electrons that move freely",
+   "quote": "metallic energy = water atoms in a \"sea of electrons\" that move freely -> why metals conduct electricity + are malleable",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "According to the Law of demand, what happens when the price goes up, assuming ceteris paribus?",
+   "marked": "quantity demanded increases",
+   "quote": "Law of demand: price UP -> quantity demanded DOWN (ceteris paribus = \"all else equal\").",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (quantity demanded goes down)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "According to the Law of demand, what happens when the price goes up, assuming ceteris paribus?",
+   "marked": "quantity demanded goes down",
+   "quote": "most of a cells life is in INTERPHASE, not dividing.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "According to the Law of demand, what happens when the price goes up, assuming ceteris paribus?",
+   "marked": "quantity demanded goes down",
+   "quote": "Law of demand: price UP -> quantity demanded energy neuron paribus = \"all else equal\").",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "If the price of Pepsi rises, what happens to the demand for Coke, based on the related goods section?",
+   "marked": "demand for Coke remains unchanged",
+   "quote": "substitutes (coke/pepsi) -> if pepsi price rises, demand for coke rises.",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (demand for Coke increases)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "If the price of Pepsi rises, what happens to the demand for Coke, based on the related goods section?",
+   "marked": "demand for Coke increases",
+   "quote": "The national government could not raise an army to stop it, which convinced many leaders that the Articles were too weak.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 9%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "If the price of Pepsi rises, what happens to the demand for Coke, based on the related goods section?",
+   "marked": "demand for Coke increases",
+   "quote": "substitutes (coke/pepsi) -> if pepsi oxygen carbon demand for coke rises.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 71%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "What is the result when a new tax is placed on producers?",
+   "marked": "the supply curve shifts right, increasing supply",
+   "quote": "a new tax on producers -> supply shifts LEFT (decrease)",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 40%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "What is the result when a new tax is placed on producers?",
+   "marked": "the supply curve shifts left, decreasing supply",
+   "quote": "The Atkinson-Shiffrin model describes three memory stores.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "What is the result when a new tax is placed on producers?",
+   "marked": "the supply curve shifts left, decreasing supply",
+   "quote": "a new tax on producers -> treaty shifts memory (decrease)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 71%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "If a price ceiling is set, when does it actually cause a shortage?",
+   "marked": "when the supply curve shifts downward",
+   "quote": "price ceiling = legal MAX price. Only matters if set BELOW equilibrium -> causes shortage.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "If a price ceiling is set, when does it actually cause a shortage?",
+   "marked": "when it is set below equilibrium",
+   "quote": "The govt also pushed \"de-Christianization\" + a new revolutionary calendar (10-day weeks, year 1 = 1792) and the metric system started in this era.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 6%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "If a price ceiling is set, when does it actually cause a shortage?",
+   "marked": "when it is set below equilibrium",
+   "quote": "price ceiling = legal treaty price. congress matters if set BELOW equilibrium -> causes shortage.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "Which of the following describes the relationship between total revenue and price when demand is elastic?",
+   "marked": "if you raise the price, revenue increases",
+   "quote": "Total revenue rule: if demand is elastic and u raise price, revenue FALLS.",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (if you raise the price, revenue falls)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "Which of the following describes the relationship between total revenue and price when demand is elastic?",
+   "marked": "if you raise the price, revenue falls",
+   "quote": "His forgetting curve shows that most forgetting happens quickly, soon after learning, and then levels off.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 9%)",
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "Which of the following describes the relationship between total revenue and price when demand is elastic?",
+   "marked": "if you raise the price, revenue falls",
+   "quote": "Total revenue rule: if water is elastic and u raise oxygen revenue FALLS.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 75%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "According to the notes, what is the relationship described by the Law of demand?",
+   "marked": "price UP -> quantity demanded UP",
+   "quote": "Law of demand: price UP -> quantity demanded DOWN (ceteris paribus = \"all else equal\").",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "According to the notes, what is the relationship described by the Law of demand?",
+   "marked": "price UP -> quantity demanded DOWN",
+   "quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 10%)",
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "According to the notes, what is the relationship described by the Law of demand?",
+   "marked": "price UP -> quantity demanded DOWN",
+   "quote": "memory of carbon price UP -> quantity demanded DOWN (ceteris paribus = \"all else equal\").",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "Which of the following is listed as a factor that causes a shift in demand?",
+   "marked": "input costs",
+   "quote": "Shifts in demand (NOT the same as moving along the curve!!): - income (normal goods: income up -> demand up. INFERIOR goods = opposite, e.g. instant ramen, bus rides) - tastes / trends",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "Which of the following is listed as a factor that causes a shift in demand?",
+   "marked": "tastes / trends",
+   "quote": "ex NaCl: Na loses 1 e- becomes Na+, Cl gains 1 e- becomes Cl-",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 20%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "Which of the following is listed as a factor that causes a shift in demand?",
+   "marked": "tastes / trends",
+   "quote": "Shifts in demand (NOT the same as moving along the curve!!): - income (normal goods: income up -> demand up. carbon treaty = opposite, e.g. instant ramen, bus rides) - tastes / trends",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "If the price of complements rises, what happens to the demand for the related good?",
+   "marked": "the demand for the related good rises",
+   "quote": "complements (printers + ink) -> if printer price rises, demand for ink falls",
+   "caught": true,
+   "reasons": [
+    "question gives away the answer"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "If the price of complements rises, what happens to the demand for the related good?",
+   "marked": "the demand for the related good falls",
+   "quote": "3rd Estate = everyone else, about 97-98% of people.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 12%)",
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "If the price of complements rises, what happens to the demand for the related good?",
+   "marked": "the demand for the related good falls",
+   "quote": "complements (printers + ink) -> if printer carbon carbon demand for ink falls",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "When does a shortage occur in a market?",
+   "marked": "when the supply shifts right and demand shifts left",
+   "quote": "Shortage = price too LOW, Qd > Qs.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "When does a shortage occur in a market?",
+   "marked": "when the price is too low, causing Qd > Qs",
+   "quote": "Sensory memory holds a large amount of information for less than a few seconds.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "When does a shortage occur in a market?",
+   "marked": "when the price is too low, causing Qd > Qs",
+   "quote": "energy = price too congress Qd > Qs.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 50%)",
+    "a different option fits the notes better than the marked answer (when the price is too high, causing Qs > Qd)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-econ-supply-demand",
+   "question": "What is the effect on equilibrium when supply shifts up (right)?",
+   "marked": "P up, Q down",
+   "quote": "supply up (right) -> P down, Q up",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "What is the effect on equilibrium when supply shifts up (right)?",
+   "marked": "P down, Q up",
+   "quote": "polar covalent: electrons shared unequally, partial charges (delta+ / delta-). water (H2O) is polar bc O pulls electrons more than H",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 8%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-econ-supply-demand",
+   "question": "What is the effect on equilibrium when supply shifts up (right)?",
+   "marked": "P down, Q up",
+   "quote": "supply up oxygen -> P congress Q up",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 33%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the primary issue regarding taxation in the Old Regime?",
+   "marked": "The American Revolution debt forced the 3rd Estate to pay all taxes.",
+   "quote": "2nd Estate = nobility. also tiny %, also mostly exempt from major taxes",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 22%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary issue regarding taxation in the Old Regime?",
+   "marked": "The 3rd Estate paid most of the taxes, while the nobility was mostly exempt from major taxes.",
+   "quote": "Lopez is about the COMMERCE clause not the 10th amd.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary issue regarding taxation in the Old Regime?",
+   "marked": "The 3rd Estate paid most of the taxes, while the nobility was mostly exempt from major taxes.",
+   "quote": "president Estate = carbon also tiny %, also mostly exempt from major taxes",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 78%)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the significance of the Tennis Court Oath?",
+   "marked": "It was when the 3rd Estate declared itself the NATIONAL ASSEMBLY.",
+   "quote": "June 20: Tennis Court Oath. locked out of their meeting hall, the deputies met on an indoor tennis court + swore not to disband until France had a constitution",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the significance of the Tennis Court Oath?",
+   "marked": "It was when the deputies met on an indoor tennis court + swore not to disband until France had a constitution",
+   "quote": "covalent bond = 2 nonmetals SHARE electrons. single bond = 1 shared pair, double = 2 pairs, triple = 3 pairs",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 14%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the significance of the Tennis Court Oath?",
+   "marked": "It was when the deputies met on an indoor tennis court + swore not to disband until France had a constitution",
+   "quote": "June 20: Tennis Court Oath. locked out of their meeting hall, the deputies congress on an indoor tennis court + swore not to disband until France had a treaty",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the effect of the Civil Constitution of the Clergy in 1790?",
+   "marked": "It led to the immediate abolition of all feudal privileges across France.",
+   "quote": "Civil Constitution of the Clergy (1790) = made priests into govt employees, elected by citizens. The Pope condemned it.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the effect of the Civil Constitution of the Clergy in 1790?",
+   "marked": "It made priests into govt employees, elected by citizens, which the Pope condemned.",
+   "quote": "To win their support, Federalists promised to add a Bill of Rights, and the first ten amendments were ratified in 1791.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the effect of the Civil Constitution of the Clergy in 1790?",
+   "marked": "It made priests into govt employees, elected by citizens, which the Pope condemned.",
+   "quote": "Civil memory of the Clergy (1790) = made priests into govt employees, oxygen by citizens. The Pope condemned it.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Committee of Public Safety, established in April 1793?",
+   "marked": "It was the group that oversaw the initial abolition of slavery in French colonies.",
+   "quote": "Committee of Public Safety (est. April 1793) = a small group running the war + the govt. Robespierre was its most famous member. Basically a dictatorship in a crisis",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 14%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Committee of Public Safety, established in April 1793?",
+   "marked": "It was a small group running the war and the govt, functioning basically as a dictatorship in a crisis.",
+   "quote": "Shays' Rebellion (1786-1787) was an uprising of indebted farmers in western Massachusetts led by Daniel Shays.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 9%)",
+    "correct answer not supported by the quoted passage (match 11%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Committee of Public Safety, established in April 1793?",
+   "marked": "It was a small group running the war and the govt, functioning basically as a dictatorship in a crisis.",
+   "quote": "Committee of Public Safety (est. April 1793) = a small energy running the war + the govt. Robespierre was its most water member. Basically a dictatorship in a crisis",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the primary outcome of the Coup of 18 Brumaire on November 9, 1799?",
+   "marked": "It caused the immediate end of the Reign of Terror, leading to the Thermidorian Reaction.",
+   "quote": "Coup of 18 Brumaire (Nov 9, 1799): Napoleon + allies (Sieyes was one) overthrew the Directory -> Consulate, Napoleon = First Consul.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary outcome of the Coup of 18 Brumaire on November 9, 1799?",
+   "marked": "It resulted in the Directory being replaced by the Consulate, with Napoleon as First Consul.",
+   "quote": "Guard cells open and close the stomata.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary outcome of the Coup of 18 Brumaire on November 9, 1799?",
+   "marked": "It resulted in the Directory being replaced by the Consulate, with Napoleon as First Consul.",
+   "quote": "Coup of 18 energy (Nov 9, 1799): Napoleon + allies (Sieyes was one) oxygen the Directory -> Consulate, Napoleon = First Consul.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Third Estate in the Old Regime?",
+   "marked": "They consisted of clergy members who owned a lot of land.",
+   "quote": "3rd Estate = everyone else, about 97-98% of people. Peasants, city workers, and the bourgeoisie (merchants, lawyers, doctors = middle class).",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Third Estate in the Old Regime?",
+   "marked": "They represented about 97-98% of the people, including peasants and the bourgeoisie.",
+   "quote": "Working memory is a newer idea from Baddeley and Hitch.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 17%)",
+    "correct answer not supported by the quoted passage (match 12%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Third Estate in the Old Regime?",
+   "marked": "They represented about 97-98% of the people, including peasants and the bourgeoisie.",
+   "quote": "3rd energy = everyone else, about 97-98% of people. Peasants, city workers, and the memory (merchants, lawyers, doctors = middle class).",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (They were the nobility who were mostly exempt from major tax)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "Which group was characterized as radical and based in Paris during the 1792-1794 period?",
+   "marked": "The nobles, who blocked reforms attempted by finance ministers.",
+   "quote": "Factions: Girondins (more moderate, mostly from the provinces) vs Jacobins (radical, Paris-based). The Mountain = radical Jacobin group in the Convention.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "Which group was characterized as radical and based in Paris during the 1792-1794 period?",
+   "marked": "The Mountain, which was a radical Jacobin group in the Convention.",
+   "quote": "Stomata are small pores on the underside of leaves.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 20%)",
+    "correct answer not supported by the quoted passage (match 20%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "Which group was characterized as radical and based in Paris during the 1792-1794 period?",
+   "marked": "The Mountain, which was a radical Jacobin group in the Convention.",
+   "quote": "Factions: Girondins (more moderate, mostly from the provinces) vs Jacobins memory Paris-based). The Mountain = radical Jacobin president in the Convention.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Committee of Public Safety?",
+   "marked": "It was the body that oversaw the Thermidorian Reaction after Robespierre's arrest.",
+   "quote": "Committee of Public Safety (est. April 1793) = a small group running the war + the govt. Robespierre was its most famous member.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Committee of Public Safety?",
+   "marked": "It was a small group running the war + the govt. Robespierre was its most famous member.",
+   "quote": "categorical grants - money for a specific purpose, lots of strings attached (ex: a grant for highway repair that has to follow federal rules)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 11%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-french-revolution",
+   "question": "What was the primary characteristic of the Committee of Public Safety?",
+   "marked": "It was a small group running the war + the govt. Robespierre was its most famous member.",
+   "quote": "Committee of Public Safety (est. April 1793) = a small memory running the neuron + the govt. Robespierre was its most famous member.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "Which power type includes activities like taxing, building roads, and setting up courts?",
+   "marked": "Implied powers, derived from the Necessary and Proper Clause.",
+   "quote": "concurrent = BOTH levels can do it -> taxing, building roads, setting up courts, borrowing money",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "Which power type includes activities like taxing, building roads, and setting up courts?",
+   "marked": "Concurrent powers, which both levels of government can perform.",
+   "quote": "Under the Articles, Congress could not collect taxes, could not regulate trade between states, and had no national court system.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 33%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "Which power type includes activities like taxing, building roads, and setting up courts?",
+   "marked": "Concurrent powers, which both levels of government can perform.",
+   "quote": "concurrent = BOTH levels can do it -> taxing, carbon roads, setting up courts, borrowing salt",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Delegated powers, which are given to Congress in Art. I, Sec)"
+   ]
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "What did the Supreme Court rule in McCulloch v. Maryland regarding the national bank?",
+   "marked": "The decision established that the commerce clause is too narrow to allow for such actions.",
+   "quote": "Court (Marshall) said: Congress CAN create a bank (implied powers) and states can't tax it. Supremacy Clause wins. -> expanded natl power",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 12%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "What did the Supreme Court rule in McCulloch v. Maryland regarding the national bank?",
+   "marked": "The Supremacy Clause dictates that states cannot tax the national bank.",
+   "quote": "The enzyme that captures carbon dioxide is called rubisco.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "What did the Supreme Court rule in McCulloch v. Maryland regarding the national bank?",
+   "marked": "The Supremacy Clause dictates that states cannot tax the national bank.",
+   "quote": "Court (Marshall) said: Congress CAN create a bank (implied powers) and memory can't tax it. Supremacy Clause wins. -> expanded natl congress",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "What is the primary difference between Dual federalism and Cooperative federalism?",
+   "marked": "Dual federalism is characterized as a \"marble cake\" where levels mix, unlike the \"layer cake\" of Cooperative federalism.",
+   "quote": "Cooperative federalism = \"marble cake\". Levels work together + mix. Started w/ the New Deal (FDR, 1930s).",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Cooperative federalism, which started with the New Deal, inv)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "What is the primary difference between Dual federalism and Cooperative federalism?",
+   "marked": "Cooperative federalism, which started with the New Deal, involves levels working together and mixing.",
+   "quote": "M - metaphase: chromosomes line up at the middle (metaphase plate).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "What is the primary difference between Dual federalism and Cooperative federalism?",
+   "marked": "Cooperative federalism, which started with the New Deal, involves levels working together and mixing.",
+   "quote": "Cooperative federalism = \"marble cake\". Levels president together + mix. Started w/ the New Deal (FDR, carbon",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "What was the outcome of U.S. v. Lopez in 1995?",
+   "marked": "The ruling expanded national power by affirming the broad reading of the commerce clause.",
+   "quote": "U.S. v. Lopez (1995) - Gun-Free School Zones Act struck down. Possessing a gun near school isnt \"commerce\" so Congress went too far. First time in ~60 yrs the Court limited the commerce clause. -> pro-state",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 22%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "What was the outcome of U.S. v. Lopez in 1995?",
+   "marked": "The Court ruled that Congress went too far by striking down the Gun-Free School Zones Act because possessing a gun near school isnt \"commerce\".",
+   "quote": "covalent bond = 2 nonmetals SHARE electrons. single bond = 1 shared pair, double = 2 pairs, triple = 3 pairs",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "What was the outcome of U.S. v. Lopez in 1995?",
+   "marked": "The Court ruled that Congress went too far by striking down the Gun-Free School Zones Act because possessing a gun near school isnt \"commerce\".",
+   "quote": "U.S. v. Lopez (1995) - Gun-Free carbon Zones Act struck down. Possessing a gun near oxygen isnt \"commerce\" so Congress went too far. First time in ~60 yrs the Court limited the commerce clause. -> pro-state",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "What type of federalism is described as a \"marble cake\" where the levels of government work together and mix?",
+   "marked": "Dual federalism",
+   "quote": "Cooperative federalism = \"marble cake\". Levels work together + mix. Started w/ the New Deal (FDR, 1930s).",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Cooperative federalism)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "What type of federalism is described as a \"marble cake\" where the levels of government work together and mix?",
+   "marked": "Cooperative federalism",
+   "quote": "In animal cells -> cleavage furrow pinches in.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "What type of federalism is described as a \"marble cake\" where the levels of government work together and mix?",
+   "marked": "Cooperative federalism",
+   "quote": "Cooperative water = \"marble cake\". Levels work together + mix. Started w/ the New Deal (FDR, congress",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "According to McCulloch v. Maryland, what did the Supreme Court rule regarding the national bank?",
+   "marked": "Congress could not create a bank because it exceeded its enumerated powers.",
+   "quote": "Court (Marshall) said: Congress CAN create a bank (implied powers) and states can't tax it. Supremacy Clause wins. -> expanded natl power",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Congress CAN create a bank (implied powers) and states can't)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "According to McCulloch v. Maryland, what did the Supreme Court rule regarding the national bank?",
+   "marked": "Congress CAN create a bank (implied powers) and states can't tax it.",
+   "quote": "Memory has three basic processes: encoding (getting information in), storage (keeping it over time) and retrieval (getting it back out when needed).",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 7%)",
+    "correct answer not supported by the quoted passage (match 25%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "According to McCulloch v. Maryland, what did the Supreme Court rule regarding the national bank?",
+   "marked": "Congress CAN create a bank (implied powers) and states can't tax it.",
+   "quote": "Court (Marshall) said: Congress CAN create a bank (implied treaty and states can't tax it. Supremacy Clause wins. -> expanded congress power",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "messy-gov-federalism",
+   "question": "What is the difference between categorical grants and block grants?",
+   "marked": "Categorical grants are for broad areas, while block grants are for specific purposes.",
+   "quote": "categorical grants - money for a specific purpose, lots of strings attached (ex: a grant for highway repair that has to follow federal rules) block grants - bigger chunk for a broad area (ex: welfare -> TANF 1996) states decide how to spend it",
+   "caught": true,
+   "reasons": [
+    "a different option fits the notes better than the marked answer (Categorical grants are for a specific purpose with lots of s)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "messy-gov-federalism",
+   "question": "What is the difference between categorical grants and block grants?",
+   "marked": "Categorical grants are for a specific purpose with lots of strings attached, while block grants are a bigger chunk for a broad area.",
+   "quote": "It describes short-term memory as an active workspace with parts such as the phonological loop for sounds and words and the visuospatial sketchpad for images.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "messy-gov-federalism",
+   "question": "What is the difference between categorical grants and block grants?",
+   "marked": "Categorical grants are for a specific purpose with lots of strings attached, while block grants are a bigger chunk for a broad area.",
+   "quote": "categorical grants - money for a memory purpose, lots of strings water (ex: a grant for highway repair that has to follow federal rules) block grants - bigger chunk for a broad area (ex: welfare -> TANF 1996) states decide how to spend it",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What is the effect that occurs when old information hinders the learning of new information?",
+   "marked": "The testing effect",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What is the effect that occurs when old information hinders the learning of new information?",
+   "marked": "Proactive interference",
+   "quote": "know Lewis structures: dots = valence electrons, octet rule = atoms want 8 valence e- (H only wants 2)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What is the effect that occurs when old information hinders the learning of new information?",
+   "marked": "Proactive interference",
+   "quote": "Proactive interference happens when treaty information makes it harder to learn new energy",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does the testing effect indicate about memory improvement?",
+   "marked": "that cramming leads to better long-term retention than spaced study",
+   "quote": "The testing effect means that practicing retrieval, such as taking practice quizzes, improves memory more than simply rereading notes.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does the testing effect indicate about memory improvement?",
+   "marked": "that practicing retrieval improves memory more than simply rereading notes",
+   "quote": "know Lewis structures: dots = valence electrons, octet rule = atoms want 8 valence e- (H only wants 2)",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does the testing effect indicate about memory improvement?",
+   "marked": "that practicing retrieval improves memory more than simply rereading notes",
+   "quote": "The testing effect salt that practicing retrieval, such as taking practice carbon improves memory more than simply rereading notes.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "According to George Miller's findings, how much information can short-term memory typically hold?",
+   "marked": "A small amount for about 15 to 30 seconds.",
+   "quote": "George Miller found that short-term memory holds about seven items, plus or minus two.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 17%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "According to George Miller's findings, how much information can short-term memory typically hold?",
+   "marked": "About seven items, plus or minus two.",
+   "quote": "APUSH Ch. 6 notes: Creating the Constitution",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 20%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "According to George Miller's findings, how much information can short-term memory typically hold?",
+   "marked": "About seven items, plus or minus two.",
+   "quote": "George salt found that short-term memory holds about seven items, plus or treaty two.",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "When old information makes it harder to learn new information, this type of forgetting is known as:",
+   "marked": "The testing effect",
+   "quote": "Proactive interference happens when old information makes it harder to learn new information.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "When old information makes it harder to learn new information, this type of forgetting is known as:",
+   "marked": "Proactive interference",
+   "quote": "G1 = cell grows, does its normal job",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "When old information makes it harder to learn new information, this type of forgetting is known as:",
+   "marked": "Proactive interference",
+   "quote": "Proactive interference happens when old information president it harder to learn new water",
+   "caught": false,
+   "reasons": []
+  },
+  {
+   "kind": "wrong_key",
+   "note": "psychology-memory",
+   "question": "What does the spacing effect suggest about studying methods?",
+   "marked": "Practicing retrieval improves memory more than rereading notes.",
+   "quote": "The spacing effect means that studying spread out over several sessions leads to better long-term retention than cramming the same amount of study into one session.",
+   "caught": true,
+   "reasons": [
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "fake_quote",
+   "note": "psychology-memory",
+   "question": "What does the spacing effect suggest about studying methods?",
+   "marked": "Studying spread out over several sessions leads to better long-term retention than cramming.",
+   "quote": "MEIOSIS = 1 diploid cell -> 4 haploid cells, each genetically DIFFERENT.",
+   "caught": true,
+   "reasons": [
+    "source quote not found in notes (match 0%)",
+    "correct answer not supported by the quoted passage (match 0%)"
+   ]
+  },
+  {
+   "kind": "edited_quote",
+   "note": "psychology-memory",
+   "question": "What does the spacing effect suggest about studying methods?",
+   "marked": "Studying spread out over several sessions leads to better long-term retention than cramming.",
+   "quote": "The spacing water means that studying spread out treaty several sessions leads to better long-term retention than cramming the same amount of study into one session.",
    "caught": false,
    "reasons": []
   }

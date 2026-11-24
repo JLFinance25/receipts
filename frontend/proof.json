@@ -25,15 +25,16 @@
   }
  ],
  "raw": {
-  "runs": 36,
-  "questions": 180,
-  "passed": 165,
-  "removed": 15,
-  "format_removed": 5,
+  "runs": 52,
+  "questions": 260,
+  "passed": 239,
+  "removed": 21,
+  "format_removed": 6,
   "files": [
    "20261122-1820",
    "20261122-2034",
-   "20261123-0644"
+   "20261123-0644",
+   "20261123-2205"
   ]
  },
  "caught": [
@@ -136,6 +137,56 @@
    "notes_say": "Big fight = voting by ORDER (each estate 1 vote -> 3rd estate always loses 2-1) vs voting by HEAD (3rd estate has way more people).",
    "reason": "a different option fits the notes better than the marked answer (Voting by head allowed the 3rd estate to always lose 2-1.)",
    "person": "not checked yet"
+  },
+  {
+   "note": "messy-bio-cell-division",
+   "run": "20261123-2205",
+   "question": "According to the comparison sheet, what is a key difference between mitosis and meiosis?",
+   "ai_answer": "Mitosis occurs in gonads while Meiosis occurs in body (somatic) cells.",
+   "quote": "Mitosis vs Meiosis cheat sheet\n # of daughter cells: 2 vs 4\n daughter chromosome #: same as parent (2n) vs half (n)\n genetically: identical vs unique\n where: body (somatic) cells vs gonads",
+   "notes_say": "",
+   "reason": "source quote not found in notes (match 67%)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-chem-bonding",
+   "run": "20261123-2205",
+   "question": "What is the characteristic of a triple bond compared to a single bond?",
+   "ai_answer": "triple bonds are shortest and strongest, while single bonds are longest and weakest",
+   "quote": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "notes_say": "triple bonds are shortest + strongest, single bonds are longest + weakest",
+   "reason": "a different option fits the notes better than the marked answer (triple bonds are the shortest, but single bonds are the stro)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-chem-bonding",
+   "run": "20261123-2205",
+   "question": "What is the primary reason the water molecule (H2O) has a bent shape and is polar?",
+   "ai_answer": "the oxygen atom pulls electrons more than hydrogen, making the molecule polar",
+   "quote": "water (H2O) is polar bc O pulls electrons more than H",
+   "notes_say": "polar covalent: electrons shared unequally, partial charges (delta+ / delta-). water (H2O) is polar bc O pulls electrons more than H",
+   "reason": "correct answer not supported by the quoted passage (match 44%)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-french-revolution",
+   "run": "20261123-2205",
+   "question": "What was the significance of the Tennis Court Oath?",
+   "ai_answer": "It was the moment the royal family was forced to move from Versailles to Paris.",
+   "quote": "June 20: Tennis Court Oath. locked out of their meeting hall, the deputies met on an indoor tennis court + swore not to disband until France had a constitution",
+   "notes_say": "June 20: Tennis Court Oath. locked out of their meeting hall, the deputies met on an indoor tennis court + swore not to disband until France had a constitution",
+   "reason": "correct answer not supported by the quoted passage (match 0%)",
+   "person": "not checked yet"
+  },
+  {
+   "note": "messy-french-revolution",
+   "run": "20261123-2205",
+   "question": "What was the outcome of the Coup of 18 Brumaire?",
+   "ai_answer": "It resulted in the abolition of slavery in French colonies by the Convention.",
+   "quote": "Coup of 18 Brumaire (Nov 9, 1799): Napoleon + allies (Sieyes was one) overthrew the Directory -> Consulate, Napoleon = First Consul.",
+   "notes_say": "Coup of 18 Brumaire (Nov 9, 1799): Napoleon + allies (Sieyes was one) overthrew the Directory -> Consulate, Napoleon = First Consul.",
+   "reason": "correct answer not supported by the quoted passage (match 0%)",
+   "person": "not checked yet"
   }
  ],
  "hand_check": {
@@ -147,16 +198,16 @@
  },
  "planted": {
   "wrong_key": {
-   "cases": 146,
-   "caught": 140
+   "cases": 200,
+   "caught": 191
   },
   "fake_quote": {
-   "cases": 146,
-   "caught": 146
+   "cases": 200,
+   "caught": 200
   },
   "edited_quote": {
-   "cases": 146,
-   "caught": 25
+   "cases": 200,
+   "caught": 35
   }
  }
 }

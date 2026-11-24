@@ -9,6 +9,14 @@ highlighted in your notes (your "receipt"), so you reread the right spot instead
 
 Built for the Global AI Builder's Challenge (Nov 21–28, 2026).
 
+![A wrong answer: the correct option, the receipt slip, and the source sentence highlighted in the notes](docs/screens/r2-biology-receipt.png)
+
+Long, messy notes work too (7,746 characters, French Revolution sample):
+
+![Quiz from long messy notes with the receipt highlighted](docs/screens/r2-french-long-notes.png)
+
+How we test it (every number comes from the files in `eval/`): open `/static/proof.html` while the app runs.
+
 ## Run it
 
 Needs: [uv](https://docs.astral.sh/uv/) (Python), [just](https://github.com/casey/just) (optional), and
