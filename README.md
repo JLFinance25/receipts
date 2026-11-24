@@ -65,7 +65,19 @@ notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON
 
 - The checker rejects quotes the AI reworded, even if the question is true (strict on purpose).
 - It checks that the correct answer is in the notes; it does not prove the wrong options are wrong.
+- It checks that the answer is in the notes, not that the question really asks for it (a true fact can be marked for the wrong question; see `tests/test_core.py`, `..._known_limit`).
+- It compares words, not meaning, so it can't see word order ("absorbs green, reflects red" vs the reverse).
+- On long notes, questions came from the first two-thirds of the notes in our test (`eval/r2/french.json`).
 - Text only (paste). No PDF or images yet.
+
+## How we test it
+
+- `just test`: 62 automated tests (no AI needed).
+- `eval/run_eval.py`: the AI writes quizzes from every sample with the checker OFF; every raw question is then scored by the checker. Results in `eval/results/`.
+- `eval/planted.py`: takes questions that passed and breaks them on purpose (wrong answer key, quote from another note, edited quote) to measure what the checker catches. No AI needed.
+- `eval/HAND-CHECK.md`: a person checks kept and removed questions against the notes.
+- The proof page (`/static/proof.html`) is built from these files by `eval/make_proof.py`.
+- `eval/tonight.sh` is a helper for the author's own setup (model on a second computer); you don't need it.
 
 ## Credits and licences
 

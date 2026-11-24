@@ -55,7 +55,7 @@ def chat_json(system: str, user: str, model: str | None = None, temperature: flo
     try:
         r = httpx.post(f"{OLLAMA_URL}/api/chat", json=body, timeout=TIMEOUT)
     except (httpx.ConnectError, httpx.ConnectTimeout, httpx.ReadTimeout, httpx.RemoteProtocolError) as e:
-        raise ServiceDown(f"Could not reach the AI model server ({type(e).__name__}).") from e
+        raise ServiceDown("Could not reach the AI model server. Is it running?") from e  # cause kept in the traceback
     if r.status_code == 404:
         raise ServiceDown(f"The AI model '{body['model']}' is not installed on the model server.")
     if r.status_code >= 500:
