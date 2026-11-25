@@ -81,6 +81,7 @@ notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON
 
 ## Credits and licences
 
+- This project's code: MIT License (see `LICENSE`).
 - [Ollama](https://github.com/ollama/ollama) (MIT) runs the model. Default model: Google **Gemma 4** (`gemma4:e4b`, Apache-2.0); also tested: Qwen3 8B (Apache-2.0), Llama 3.2 3B (Llama 3.2 Community License).
 - FastAPI, Uvicorn, httpx, python-dotenv (open-source Python libraries, see `pyproject.toml`).
 - Sample notes in `samples/` were written for this project.
