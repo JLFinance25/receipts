@@ -61,6 +61,7 @@ def quiz(body: QuizRequest):
             result = make_basic_quiz(validate_notes(body.notes), body.n)
             if not result["questions"]:
                 return JSONResponse({"error": "none_passed", "message": result["stats"]["note"], "dropped": []}, status_code=422)
+            result["notes_used"] = validate_notes(body.notes)  # highlight spans point into this exact text
             return result
         result = make_quiz(body.notes, body.n)
     except NotesProblem as e:
@@ -81,6 +82,7 @@ def quiz(body: QuizRequest):
             },
             status_code=422,
         )
+    result["notes_used"] = validate_notes(body.notes)  # highlight spans point into this exact text
     return result
 
 

@@ -78,6 +78,23 @@ def chunks(notes: str) -> list[tuple[int, str]]:
     return out or [(0, notes)]
 
 
+def _clean(q: dict) -> bool:
+    """Make every text field a string (small models sometimes send a number). False = shape too broken to use."""
+    def text(v):
+        return str(v) if isinstance(v, (str, int, float)) and not isinstance(v, bool) else None
+    for key in ("question", "source_quote", "explanation"):
+        if key in q:
+            if text(q[key]) is None:
+                return False
+            q[key] = text(q[key])
+    if isinstance(q.get("options"), list):
+        opts = [text(o) for o in q["options"]]
+        if any(o is None for o in opts):
+            return False
+        q["options"] = opts
+    return True
+
+
 def _ask(text: str, n: int, model: str | None, avoid: list[str], seed: int) -> list[dict]:
     user = f"Write {n} questions from these notes.\n"
     if avoid:
@@ -90,7 +107,7 @@ def _ask(text: str, n: int, model: str | None, avoid: list[str], seed: int) -> l
         data = llm.chat_json(SYSTEM, user, model=model, temperature=0.2)
     out = []
     for q in data["questions"]:
-        if not isinstance(q, dict):
+        if not isinstance(q, dict) or not _clean(q):
             continue
         opts, idx = q.get("options"), q.get("answer_index")
         # small models sometimes add a 5th option; keep the marked one plus the first 3 others
@@ -112,10 +129,15 @@ def make_quiz(notes: str, n: int = 5, model: str | None = None, verify: bool = T
     kept: list[dict] = []
     dropped: list[dict] = []
     seen: set[str] = set()
+    spares: list[dict] = []  # passing questions beyond a chunk's share; used only to fill gaps
     raw_total = 0
 
     for rnd in range(2):  # round 2 only runs if the checker threw too many out
         need = n - len(kept)
+        if need > 0 and spares:  # fill gaps from spares first, before asking the AI again
+            kept.extend(spares[:need])
+            del spares[:need]
+            need = n - len(kept)
         if need <= 0:
             break
         # spread the questions over the chunks of the notes
@@ -124,7 +146,8 @@ def make_quiz(notes: str, n: int = 5, model: str | None = None, verify: bool = T
             if k == 0:
                 continue
             ask_for = k + (1 if verify else 0)  # ask for a spare in case one fails the check
-            for q in _ask(text, ask_for, model, [x["question"] for x in kept], rnd):
+            chunk_kept = 0  # keep at most k from each chunk, so early chunks can't fill the whole quiz
+            for q in _ask(text, ask_for, model, [x["question"] for x in kept + spares], rnd):
                 raw_total += 1
                 key = norm(str(q.get("question", "")))
                 if key in seen:
@@ -140,13 +163,19 @@ def make_quiz(notes: str, n: int = 5, model: str | None = None, verify: bool = T
                     "answer_match": round(c.answer_score, 3),
                 }
                 if c.ok or not verify:
-                    kept.append(q)
+                    if chunk_kept < k:
+                        kept.append(q)
+                        chunk_kept += 1
+                    else:
+                        spares.append(q)
                 else:
                     dropped.append({"question": q.get("question", ""), "reasons": c.reasons})
         kept = kept[:n] if not verify else kept
         if not verify:
             break
 
+    if len(kept) < n and spares:
+        kept.extend(spares[: n - len(kept)])
     kept = kept[:n]
     # shuffle option order so the correct answer isn't always in the same slot (fixes a known small-model habit)
     rng = random.Random(len(notes))
@@ -164,7 +193,8 @@ def make_quiz(notes: str, n: int = 5, model: str | None = None, verify: bool = T
             "asked": n,
             "returned": len(kept),
             "generated": raw_total,
-            "removed_by_checker": len(dropped),
+            "removed_by_checker": sum(1 for d in dropped if d["reasons"] != ["duplicate question"]),
+            "duplicates": sum(1 for d in dropped if d["reasons"] == ["duplicate question"]),
             "seconds": round(time.time() - t0, 1),
             "model": model or llm.DEFAULT_MODEL,
             "chunks": len(parts),

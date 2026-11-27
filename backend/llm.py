@@ -54,14 +54,20 @@ def chat_json(system: str, user: str, model: str | None = None, temperature: flo
         body["options"]["num_gpu"] = int(os.environ["QUIZ_NUM_GPU"])
     try:
         r = httpx.post(f"{OLLAMA_URL}/api/chat", json=body, timeout=TIMEOUT)
-    except (httpx.ConnectError, httpx.ConnectTimeout, httpx.ReadTimeout, httpx.RemoteProtocolError) as e:
+    except httpx.HTTPError as e:  # connect/read/write/pool timeouts, dropped connections, protocol errors
         raise ServiceDown("Could not reach the AI model server. Is it running?") from e  # cause kept in the traceback
     if r.status_code == 404:
         raise ServiceDown(f"The AI model '{body['model']}' is not installed on the model server.")
-    if r.status_code >= 500:
+    if r.status_code >= 400:
         raise ServiceDown(f"The AI model server had an error (HTTP {r.status_code}).")
-    r.raise_for_status()
-    content = r.json().get("message", {}).get("content", "")
+    try:
+        reply = r.json()
+    except ValueError as e:
+        raise BadOutput("The AI model server sent a reply that was not JSON.") from e
+    msg = reply.get("message") if isinstance(reply, dict) else None
+    content = msg.get("content", "") if isinstance(msg, dict) else ""
+    if not isinstance(content, str):
+        raise BadOutput("The AI reply had no text in it.")
     try:
         data = json.loads(content)
     except json.JSONDecodeError as e:

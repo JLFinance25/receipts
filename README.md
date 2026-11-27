@@ -42,7 +42,7 @@ If Ollama runs on another computer, set `OLLAMA_URL` in `.env`.
 
 ```
 notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON schema output)
-      ──> checker (backend/verify.py, no AI): quote found in notes? answer supported by that passage?
+      ──> checker (backend/verify.py, no AI): quote found in notes? answer supported by that passage? no other option fits it better?
             ├─ pass  -> shown to the student, with the passage position for highlighting
             └─ fail  -> removed (listed under "removed by the checker"); one extra round if too few pass
 ```
@@ -63,7 +63,7 @@ notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON
 
 ## Limits (known)
 
-- The checker rejects quotes the AI reworded, even if the question is true (strict on purpose).
+- The checker rejects heavily reworded quotes (small rewordings can pass), even if the question is true (strict on purpose).
 - It checks that the correct answer is in the notes; it does not prove the wrong options are wrong.
 - It checks that the answer is in the notes, not that the question really asks for it (a true fact can be marked for the wrong question; see `tests/test_core.py`, `..._known_limit`).
 - It compares words, not meaning, so it can't see word order ("absorbs green, reflects red" vs the reverse).
@@ -72,17 +72,16 @@ notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON
 
 ## How we test it
 
-- `just test`: 62 automated tests (no AI needed).
+- `just test`: 82 automated tests (no AI needed).
 - `eval/run_eval.py`: the AI writes quizzes from every sample with the checker OFF; every raw question is then scored by the checker. Results in `eval/results/`.
 - `eval/planted.py`: takes questions that passed and breaks them on purpose (wrong answer key, quote from another note, edited quote) to measure what the checker catches. No AI needed.
 - `eval/HAND-CHECK.md`: a person checks kept and removed questions against the notes.
 - The proof page (`/static/proof.html`) is built from these files by `eval/make_proof.py`.
-- `eval/tonight.sh` is a helper for the author's own setup (model on a second computer); you don't need it.
 
 ## Credits and licences
 
 - This project's code: MIT License (see `LICENSE`).
-- [Ollama](https://github.com/ollama/ollama) (MIT) runs the model. Default model: Google **Gemma 4** (`gemma4:e4b`, Apache-2.0); also tested: Qwen3 8B (Apache-2.0), Llama 3.2 3B (Llama 3.2 Community License).
+- [Ollama](https://github.com/ollama/ollama) (MIT) runs the model. Default model: Google **Gemma 4** (`gemma4:e4b`, Apache-2.0); also tested: Llama 3.2 3B (Llama 3.2 Community License), and in an older run Qwen3 8B (Apache-2.0).
 - FastAPI, Uvicorn, httpx, python-dotenv (open-source Python libraries, see `pyproject.toml`).
-- Sample notes in `samples/` were written for this project.
-- Built with help from Claude Code (AI coding assistant), directed and checked by Jayden. See the Devpost page for the AI-use disclosure.
+- Sample notes in `samples/` were written by Claude for this project.
+- Most of the code was written by Claude Code (AI coding assistant), directed and checked by Jayden. See the Devpost page for the AI-use disclosure.

@@ -1,39 +1,29 @@
 {
  "model": "gemma4:e4b",
- "comparison_run": "20261122-1820",
+ "comparison_run": "20261123-2205",
  "models": [
   {
    "model": "gemma4:e4b",
-   "questions": 40,
-   "passed": 37,
-   "seconds": 5.3,
+   "questions": 80,
+   "passed": 74,
+   "seconds": 5.9,
    "chosen": true
   },
   {
    "model": "llama3.2:latest",
-   "questions": 40,
-   "passed": 25,
+   "questions": 68,
+   "passed": 40,
    "seconds": 5.9,
-   "chosen": false
-  },
-  {
-   "model": "qwen3:8b",
-   "questions": 40,
-   "passed": 33,
-   "seconds": 48.8,
    "chosen": false
   }
  ],
  "raw": {
-  "runs": 52,
-  "questions": 260,
-  "passed": 239,
-  "removed": 21,
-  "format_removed": 6,
+  "runs": 16,
+  "questions": 80,
+  "passed": 74,
+  "removed": 6,
+  "format_removed": 1,
   "files": [
-   "20261122-1820",
-   "20261122-2034",
-   "20261123-0644",
    "20261123-2205"
   ]
  },
@@ -194,7 +184,10 @@
   "kept_marked": 0,
   "kept_right": 0,
   "removed_marked": 0,
-  "removed_right": 0
+  "removed_right": 0,
+  "removed_marked_c": 0,
+  "removed_right_c": 0,
+  "kept_total": 24
  },
  "planted": {
   "wrong_key": {

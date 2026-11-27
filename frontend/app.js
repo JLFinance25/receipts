@@ -6,13 +6,19 @@ let quiz = null;      // { questions, dropped, stats }
 let order = [];       // question indexes for this round
 let pos = 0;          // position in order
 let answers = {};     // question index -> chosen option index
-let notesAtQuiz = ""; // the exact notes the quiz was made from (spans point into this)
+let notesAtQuiz = "";
+let lastBasic = false; // so "Try again" repeats the same kind of quiz // the exact notes the quiz was made from (spans point into this)
 let timer = null;
 
 function show(view) {
   for (const v of ["v-start", "v-loading", "v-quiz", "v-results"]) $(v).classList.toggle("hidden", v !== view);
 }
-function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+function esc(s) { return String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+// The server counts positions in whole characters; JavaScript counts an emoji as two. This slices the server's way.
+function cut(t, a, b) { return Array.from(t).slice(a, b).join(""); }
+// questions the checker removed (repeats are not removals), used by both screens so the counts match
+function removedList() { return (quiz.dropped || []).filter((x) => !(x.reasons.length === 1 && x.reasons[0] === "duplicate question")); }
 
 // ---------- notes box: autosave so nothing is lost ----------
 function updateCount() { $("count").textContent = `${notesEl.value.length.toLocaleString()} characters`; }
@@ -29,7 +35,7 @@ function lockNotes(span) {
   $("edit-notes").classList.remove("hidden");
   const t = notesAtQuiz;
   if (span) {
-    viewEl.innerHTML = esc(t.slice(0, span[0])) + "<mark id='hl'>" + esc(t.slice(span[0], span[1])) + "</mark>" + esc(t.slice(span[1]));
+    viewEl.innerHTML = esc(cut(t, 0, span[0])) + "<mark id='hl'>" + esc(cut(t, span[0], span[1])) + "</mark>" + esc(cut(t, span[1]));
     const hl = $("hl");
     if (hl) hl.scrollIntoView({ block: "center", behavior: "smooth" });
   } else {
@@ -73,7 +79,7 @@ function showError(msg, kind) {
   box.innerHTML = `<strong>That didn't work.</strong> ${esc(msg)}<div class="alert-actions"></div>`;
   const acts = box.querySelector(".alert-actions");
   if (kind === "service" || kind === "ai_output" || kind === "none_passed") {
-    const retry = document.createElement("button"); retry.textContent = "Try again"; retry.onclick = () => makeQuiz(false);
+    const retry = document.createElement("button"); retry.textContent = "Try again"; retry.onclick = () => makeQuiz(lastBasic);
     acts.appendChild(retry);
   }
   if (kind === "service") {
@@ -85,6 +91,7 @@ function showError(msg, kind) {
 }
 
 async function makeQuiz(basic) {
+  lastBasic = !!basic;
   $("error").classList.add("hidden");
   const notes = notesEl.value;
   show("v-loading");
@@ -109,7 +116,7 @@ async function makeQuiz(basic) {
   clearInterval(timer);
   checkStatus();
   if (!res.ok) return showError(data.message || "Unknown error.", data.error);
-  quiz = data; notesAtQuiz = notes; answers = {};
+  quiz = data; notesAtQuiz = data.notes_used || notes; answers = {};
   order = quiz.questions.map((_, i) => i);
   start();
 }
@@ -125,7 +132,7 @@ function renderQ() {
   const ok = q.check && q.check.ok, basic = quiz.stats && quiz.stats.basic;
   $("q-check").className = "badge " + (ok ? "ok" : "warn");
   $("q-check").textContent = basic ? "Basic quiz (no AI)" : ok ? "Checked against your notes" : "Not verified";
-  const nd = (quiz.dropped || []).length;
+  const nd = removedList().length;
   $("q-removed").classList.toggle("hidden", nd === 0);
   $("q-removed").textContent = nd ? `The checker removed ${nd} question${nd === 1 ? "" : "s"} it couldn't back up with your notes. See them on the results screen.` : "";
   $("q-text").textContent = q.question;
@@ -156,8 +163,8 @@ function choose(i) {
   $("fb-expl").textContent = q.explanation || "";
   const sp = q.check && q.check.span;
   // show the real sentence from the notes, not the AI's copy of it, so the receipt is always true
-  $("fb-quote").textContent = sp ? notesAtQuiz.slice(sp[0], sp[1]).trim() : q.source_quote;
-  const para = sp ? notesAtQuiz.slice(0, sp[0]).split(/\n\s*\n/).length : 0;
+  $("fb-quote").textContent = sp ? cut(notesAtQuiz, sp[0], sp[1]).trim() : q.source_quote;
+  const para = sp ? cut(notesAtQuiz, 0, sp[0]).split(/\n\s*\n/).length : 0;
   $("fb-where").textContent = sp ? `Highlighted in your notes · paragraph ${para}` : "Not found in your notes";
   $("next").textContent = pos + 1 < order.length ? "Next question" : "See results";
   $("feedback").classList.remove("hidden");
@@ -181,7 +188,7 @@ function results() {
   const missed = order.filter((qi) => answers[qi] !== quiz.questions[qi].answer_index);
   $("score").textContent = `${right.length} / ${order.length}`;
   $("score-note").textContent = missed.length
-    ? `Reread the ${missed.length} highlighted part${missed.length > 1 ? "s" : ""} of your notes below, then retry.`
+    ? `Tap "Show in my notes" on each one you missed and reread that sentence, then retry.`
     : "All correct. Try a new quiz later to space out your practice.";
   $("retry-missed").classList.toggle("hidden", missed.length === 0);
   $("retry-missed").textContent = `Retry the ${missed.length} I missed`;
@@ -199,7 +206,7 @@ function results() {
     li.appendChild(b);
     ul.appendChild(li);
   }
-  const d = quiz.dropped || [];
+  const d = removedList();
   $("dropped-box").classList.toggle("hidden", d.length === 0);
   $("dropped-sum").textContent = `${d.length} question${d.length === 1 ? " was" : "s were"} removed by the checker before you saw ${d.length === 1 ? "it" : "them"}`;
   $("dropped").innerHTML = d.map((x) => `<li>${esc(x.question || "(blank)")} <em>(${esc(x.reasons.join("; "))})</em></li>`).join("");

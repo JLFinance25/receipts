@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Receipts</title>
-<link rel="stylesheet" href="/static/style.css?v=6">
+<link rel="stylesheet" href="/static/fonts/fonts.css">
+<link rel="stylesheet" href="/static/style.css?v=8">
 </head>
 <body>
 <header class="top">
   <div class="brand">
-    <span class="logo" aria-hidden="true">R</span>
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h18v26l-3-2-3 2-3-2-3 2-3-2-3 2z" fill="var(--accent)"/><rect x="11" y="9" width="10" height="2" rx="1" fill="#fff" opacity=".7"/><rect x="10" y="14" width="12" height="4" rx="1" fill="var(--mark)"/><rect x="11" y="21" width="7" height="2" rx="1" fill="#fff" opacity=".7"/></svg>
     <div>
       <h1>Receipts</h1>
       <p class="tag">Practice quizzes from your own notes. Every answer shows where it came from.</p>
@@ -49,6 +50,14 @@
       </label>
       <button id="go" class="primary" type="button">Make my quiz</button>
       <div id="error" class="alert hidden" role="alert"></div>
+      <figure class="example" aria-label="Example of a receipt">
+        <figcaption>Every answer comes with its receipt</figcaption>
+        <div class="receipt">
+          <span class="receipt-label">Receipt · from your notes</span>
+          <blockquote><mark>Chlorophyll is the green pigment inside chloroplasts.</mark></blockquote>
+          <span class="muted small">Example from the biology sample notes</span>
+        </div>
+      </figure>
     </div>
 
     <!-- loading -->
@@ -103,6 +112,6 @@
   </section>
 </main>
 <footer class="foot muted small">Runs on a local open AI model. Your notes are not sent to any company. AI can still be wrong: check the receipt.</footer>
-<script src="/static/app.js?v=6"></script>
+<script src="/static/app.js?v=7"></script>
 </body>
 </html>

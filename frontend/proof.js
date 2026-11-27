@@ -7,7 +7,7 @@ const NAMES = { wrong_key: "Marked answer moved to a wrong option", fake_quote: 
 fetch("/static/proof.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
   const raw = d.raw;
   $("s-raw").textContent = raw.questions;
-  $("s-raw-note").textContent = `${raw.runs} quizzes from ${d.model}`;
+  $("s-raw-note").textContent = `${raw.runs} quizzes from ${d.model}, latest run (${d.comparison_run})`;
   $("s-removed").textContent = raw.removed;
   $("s-removed-note").textContent = `${pct(raw.removed, raw.questions)} of raw questions` + (raw.format_removed ? `, ${raw.format_removed} for broken format` : "");
 
@@ -27,7 +27,10 @@ fetch("/static/proof.json", { cache: "no-store" }).then((r) => r.json()).then((d
   const h = d.hand_check;
   if (h && h.kept_marked) {
     $("s-hand").textContent = `${h.kept_right} / ${h.kept_marked}`;
-    $("s-hand-note").textContent = `kept questions marked right by a person`;
+    const total = h.kept_total || h.kept_marked;
+    $("s-hand-note").textContent = h.kept_marked < total
+      ? `marked right by a person (only ${h.kept_marked} of ${total} kept questions marked so far)`
+      : `kept questions marked right by a person`;
   } else {
     $("s-hand").textContent = "Pending";
     $("s-hand-note").textContent = "a person has not marked the sheet yet";
@@ -40,8 +43,10 @@ fetch("/static/proof.json", { cache: "no-store" }).then((r) => r.json()).then((d
   $("caught").innerHTML = d.caught.length ? d.caught.map((c) => `
     <article class="caught-item">
       <p class="cq">${esc(c.question)}</p>
-      <p class="ai-said"><span class="lbl">AI's answer</span> <s>${esc(c.ai_answer)}</s></p>
+      <p class="lbl">Test run ${esc(c.run)}</p>
+      <p class="ai-said"><span class="lbl">AI's answer</span> ${c.person === "right to remove" ? `<s>${esc(c.ai_answer)}</s>` : esc(c.ai_answer)}</p>
+      <p class="lbl">Checker's reason: ${esc(c.reason)}</p>
       <p class="lbl">Person's check: ${esc(c.person)}</p>
-      <div class="receipt"><span class="receipt-label">What the notes say · ${esc(c.note)}</span><blockquote>${esc(c.notes_say || c.quote)}</blockquote></div>
+      <div class="receipt"><span class="receipt-label">What the notes say · ${esc(c.note)}</span><blockquote>${esc(c.notes_say || "No matching passage was found in the notes.")}</blockquote></div>
     </article>`).join("") : `<p class="muted">No questions were removed in these runs.</p>`;
 }).catch(() => { $("caught").innerHTML = `<p class="muted">Could not load proof.json. Run <code>uv run python eval/make_proof.py</code>.</p>`; });

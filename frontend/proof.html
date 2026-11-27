@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Receipts: how we test it</title>
-<link rel="stylesheet" href="/static/style.css?v=6">
+<link rel="stylesheet" href="/static/fonts/fonts.css">
+<link rel="stylesheet" href="/static/style.css?v=8">
 </head>
 <body>
 <header class="top">
   <div class="brand">
-    <span class="logo" aria-hidden="true">R</span>
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 3h18v26l-3-2-3 2-3-2-3 2-3-2-3 2z" fill="var(--accent)"/><rect x="11" y="9" width="10" height="2" rx="1" fill="#fff" opacity=".7"/><rect x="10" y="14" width="12" height="4" rx="1" fill="var(--mark)"/><rect x="11" y="21" width="7" height="2" rx="1" fill="#fff" opacity=".7"/></svg>
     <div>
       <h1>How we test the checker</h1>
       <p class="tag">Every number on this page is computed from the test files in the repo (<code>eval/</code>). Nothing is typed in by hand.</p>
@@ -27,8 +28,8 @@
   </section>
 
   <section class="card">
-    <h2>Removed: questions a student would have seen without the checker</h2>
-    <p class="muted small">The AI marked the struck-out answer as correct. The checker compared it with the sentence the notes actually contain and removed the question. A person then marks whether each removal was right.</p>
+    <h2>Removed by the checker</h2>
+    <p class="muted small">The checker removed each of these because the AI's marked answer was not backed by the sentence in the notes. It is strict on purpose, so some removed questions were actually fine: a removal is not proof the AI was wrong. The numbers at the top count the latest run only. The cards below come from all saved test runs, and each is labelled with its run. A person marks each card; the answer is struck out only when the person agrees the removal was right.</p>
     <div id="caught" class="caught"></div>
   </section>
 
@@ -57,6 +58,6 @@
   </section>
 </main>
 <footer class="foot muted small">Test files: <code>eval/results/</code>, <code>eval/planted.json</code>, <code>eval/HAND-CHECK.md</code>. Rebuild this page's data with <code>uv run python eval/make_proof.py</code>.</footer>
-<script src="/static/proof.js?v=6"></script>
+<script src="/static/proof.js?v=8"></script>
 </body>
 </html>
