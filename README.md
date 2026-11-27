@@ -67,7 +67,7 @@ notes ──> AI writes questions + a word-for-word quote for each (Ollama, JSON
 - It checks that the correct answer is in the notes; it does not prove the wrong options are wrong.
 - It checks that the answer is in the notes, not that the question really asks for it (a true fact can be marked for the wrong question; see `tests/test_core.py`, `..._known_limit`).
 - It compares words, not meaning, so it can't see word order ("absorbs green, reflects red" vs the reverse).
-- On long notes, questions came from the first two-thirds of the notes in our test (`eval/r2/french.json`).
+- On long notes, an earlier test drew no questions from the last third (`eval/r2/french.json`). Fixed Nov 27: each part of the notes now gets its share. In one live run after the fix, questions reached 84% of the way through.
 - Text only (paste). No PDF or images yet.
 
 ## How we test it
